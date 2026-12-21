@@ -1,0 +1,2126 @@
+ROM analizada: 960 objetos con nombre legible
+Nombres de catálogo asociados por nombre inglés: 722
+Nombres traducidos/corregidos: 952 (incluye 8 entradas manuales y 238 prefijos MT/MO)
+Nombres plurales escritos: 446
+Campos plurales vacíos válidos detectados: 283
+Descripciones españolas escritas: 241 (incluye 8 adaptaciones manuales)
+Descripciones omitidas porque el inglés no coincide: 481
+Descripciones no disponibles en la fuente española: 0
+Nombres TM/HM cambiados a MT/MO: 238
+MT/MO que conservan descripciones provisionales: 230
+Objetos no encontrados en los catálogos: 0
+Avisos técnicos reales: 2
+Descripciones verificadas tras escribir: 241
+Espacio libre utilizado: 0x1F33A98–0x1F36750
+
+La unión se ha hecho por el nombre inglés del objeto, no por el ID físico.
+Las descripciones solo se sustituyen cuando coincide el texto inglés de referencia o existe una regla manual específica. Los objetos no reconocidos y los textos no verificables permanecen intactos.
+
+Objetos sin coincidencia:
+
+
+Avisos técnicos:
+ID físico 852: nombre no decodificable; se deja intacto.
+ID físico 956 «Twice-Spiced Radish»: plural omitido: «Twice-Spiced Radishes» ocupa 22 bytes y el campo solo admite 20.
+
+Vista previa:
+ID 1: Poké Ball -> Poké Ball
+Descripción española enlazada
+Herramienta para
+capturar Pokémon
+salvajes.
+
+ID 2: Great Ball -> Super Ball
+Descripción española enlazada
+Buena para atrapar
+Pokémon con mayor
+índice de captura.
+
+ID 3: Ultra Ball -> Ultra Ball
+Descripción española enlazada
+Mejor para atrapar
+Pokémon con mayor
+índice de captura.
+
+ID 4: Master Ball -> Master Ball
+Descripción española enlazada
+La mejor para
+atrapar Pokémon
+sin fallar.
+
+ID 5: Premier Ball -> Honor Ball
+Descripción española enlazada
+Rara, creada en
+conmemoración de
+algún evento.
+
+ID 6: Heal Ball -> Sana Ball
+Descripción española enlazada
+Una Poké Ball que
+cura al Pokémon
+atrapado.
+
+ID 7: Net Ball -> Malla Ball
+Descripción española enlazada
+Funciona bien
+con Pokémon de
+tipo Agua y Bicho.
+
+ID 8: Nest Ball -> Nido Ball
+Descripción española enlazada
+Una Poké Ball que
+funciona mejor con
+Pokémon más débiles.
+
+ID 9: Dive Ball -> Buceo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 10: Dusk Ball -> Ocaso Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 11: Timer Ball -> Turno Ball
+Descripción española enlazada
+Aumenta efectividad
+con el paso de los
+turnos.
+
+ID 12: Quick Ball -> Veloz Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 13: Repeat Ball -> Acopio Ball
+Descripción española enlazada
+Funciona mejor si
+ya habías capturado
+a ese Pokémon.
+
+ID 14: Luxury Ball -> Lujo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 15: Level Ball -> Nivel Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 16: Lure Ball -> Cebo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 17: Moon Ball -> Luna Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 18: Friend Ball -> Amigo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 19: Love Ball -> Amor Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 20: Fast Ball -> Rapid Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 21: Heavy Ball -> Peso Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 22: Dream Ball -> Ensueño Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 23: Safari Ball -> Safari Ball
+Descripción española enlazada
+Poké Ball especial
+de la Zona Safari.
+No se usa fuera.
+
+ID 24: Sport Ball -> Competi Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 25: Park Ball -> Parque Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 26: Beast Ball -> Ente Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 27: Cherish Ball -> Gloria Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 28: Potion -> Poción
+Descripción española enlazada
+Restaura PS de
+un Pokémon en
+20 puntos.
+
+ID 29: Super Potion -> Superpoción
+Texto inglés distinto; se deja intacta
+
+
+ID 30: Hyper Potion -> Hiperpoción
+Texto inglés distinto; se deja intacta
+
+
+ID 31: Max Potion -> Poción máxima
+Descripción española enlazada
+Restaura totalmente
+PS de un Pokémon.
+
+ID 32: Full Restore -> Restaurar todo
+Descripción española enlazada
+Restaura totalmente
+los PS y el estado de
+un Pokémon.
+
+ID 33: Revive -> Revivir
+Descripción española enlazada
+Revive a un Pokémon
+derrotado con 50% de
+sus PS.
+
+ID 34: Max Revive -> Revivir máximo
+Descripción española enlazada
+Revive a un Pokémon
+debilitado con todos
+sus PS.
+
+ID 35: Fresh Water -> Agua fresca
+Texto inglés distinto; se deja intacta
+
+
+ID 36: Soda Pop -> Soda
+Texto inglés distinto; se deja intacta
+
+
+ID 37: Lemonade -> Limonada
+Texto inglés distinto; se deja intacta
+
+
+ID 38: Moomoo Milk -> Leche Moomoo
+Descripción española enlazada
+Una leche nutritiva
+que restaura PS en
+100 puntos.
+
+ID 39: Energy Powder -> Polvo energía
+Texto inglés distinto; se deja intacta
+
+
+ID 40: Energy Root -> Raíz energía
+Texto inglés distinto; se deja intacta
+
+
+ID 41: Heal Powder -> Polvo curación
+Descripción española enlazada
+Un polvo amargo que
+cura todos los
+problemas de estado.
+
+ID 42: Revival Herb -> Hierba revivir
+Descripción española enlazada
+Hierba muy amarga
+que revive a un
+Pokémon derrotado.
+
+ID 43: Antidote -> Antídoto
+Descripción española enlazada
+Cura a un Pokémon
+envenenado.
+
+ID 44: Paralyze Heal -> Antiparalizador
+Descripción española enlazada
+Cura a un Pokémon
+paralizado.
+
+ID 45: Burn Heal -> Antiquemar
+Descripción española enlazada
+Cura al Pokémon
+de una quemadura.
+
+ID 46: Ice Heal -> Antihielo
+Texto inglés distinto; se deja intacta
+
+
+ID 47: Awakening -> Despertar
+Descripción española enlazada
+Despierta al Pokémon
+dormido.
+
+ID 48: Full Heal -> Cura total
+Descripción española enlazada
+Cura todos los
+problemas de estado
+de un Pokémon.
+
+ID 49: Ether -> Éter
+Descripción española enlazada
+Restaura los PP de
+un movimiento en 10.
+
+ID 50: Max Ether -> Éter máximo
+Descripción española enlazada
+Restaura al 100% los
+PP de un ataque.
+
+ID 51: Elixir -> Elixir
+Descripción española enlazada
+Restaura los PP de
+todos los ataques
+en 10.
+
+ID 52: Max Elixir -> Elixir máximo
+Descripción española enlazada
+Restaura al 100% los
+PP de ataques de
+un Pokémon.
+
+ID 53: Berry Juice -> Zumo de baya
+Descripción española enlazada
+Un jugo 100% puro
+que restaura PS en
+20 puntos.
+
+ID 54: Sacred Ash -> Ceniza sagrada
+Descripción española enlazada
+Revive y restaura
+completamente a
+todos los Pokémon.
+
+ID 55: Sweet Heart -> Corazón dulce
+Descripción española enlazada
+Dulce de chocolate
+que restaura PS en
+20 puntos.
+
+ID 56: Max Honey -> Maxipanal
+Descripción española enlazada (localización española de Maxipanal)
+Panal construido por Vespiquen Dinamax cuya densa miel suaviza el sabor de la Maxisopa. También tiene el mismo efecto que un Revivir Máximo.
+
+ID 57: Pewter Crunchies -> Rokikos
+Texto inglés distinto; se deja intacta
+
+
+ID 58: Rage Candy Bar -> Caramelo furia
+Texto inglés distinto; se deja intacta
+
+
+ID 59: Lava Cookie -> Galleta lava
+Descripción española enlazada
+Especialidad local
+que cura todos los
+problemas de estado.
+
+ID 60: Old Gateau -> Barrita plus
+Texto inglés distinto; se deja intacta
+
+
+ID 61: Casteliacone -> Porcehelado
+Texto inglés distinto; se deja intacta
+
+
+ID 62: Lumiose Galette -> Crepe Luminalia
+Texto inglés distinto; se deja intacta
+
+
+ID 63: Shalour Sable -> Galleta Yantra
+Texto inglés distinto; se deja intacta
+
+
+ID 64: Big Malasada -> Malasada maxi
+Texto inglés distinto; se deja intacta
+
+
+ID 65: HP Up -> Más PS
+Descripción española enlazada
+Aumenta PS base de
+un Pokémon.
+
+ID 66: Protein -> Proteína
+Descripción española enlazada
+Aumenta Ataque base
+de un Pokémon.
+
+ID 67: Iron -> Hierro
+Descripción española enlazada
+Aumenta Defensa
+base de un Pokémon.
+
+ID 68: Calcium -> Calcio
+Descripción española enlazada
+Sube Ataque Especial
+base de un Pokémon.
+
+ID 69: Zinc -> Zinc
+Descripción española enlazada
+Sube Defensa
+Especial base
+de un Pokémon.
+
+ID 70: Carbos -> Carburante
+Descripción española enlazada
+Sube Velocidad base
+de un Pokémon.
+
+ID 71: PP Up -> Más PP
+Descripción española enlazada
+Aumenta máximo de
+los PP de un ataque.
+
+ID 72: PP Max -> PP máximos
+Descripción española enlazada
+Aumenta los PP de un
+movimiento al máximo.
+
+ID 73: Health Feather -> Pluma vigor
+Texto inglés distinto; se deja intacta
+
+
+ID 74: Muscle Feather -> Pluma músculo
+Texto inglés distinto; se deja intacta
+
+
+ID 75: Resist Feather -> Pluma aguante
+Texto inglés distinto; se deja intacta
+
+
+ID 76: Genius Feather -> Pluma intelecto
+Texto inglés distinto; se deja intacta
+
+
+ID 77: Clever Feather -> Pluma mente
+Texto inglés distinto; se deja intacta
+
+
+ID 78: Swift Feather -> Pluma ímpetu
+Texto inglés distinto; se deja intacta
+
+
+ID 79: Ability Capsule -> Cápsula habilidad
+Texto inglés distinto; se deja intacta
+
+
+ID 80: Ability Patch -> Parche habilidad
+Texto inglés distinto; se deja intacta
+
+
+ID 81: Lonely Mint -> Menta huraña
+Texto inglés distinto; se deja intacta
+
+
+ID 82: Adamant Mint -> Menta firme
+Texto inglés distinto; se deja intacta
+
+
+ID 83: Naughty Mint -> Menta pícara
+Texto inglés distinto; se deja intacta
+
+
+ID 84: Brave Mint -> Menta audaz
+Texto inglés distinto; se deja intacta
+
+
+ID 85: Bold Mint -> Menta osada
+Texto inglés distinto; se deja intacta
+
+
+ID 86: Impish Mint -> Menta agitada
+Texto inglés distinto; se deja intacta
+
+
+ID 87: Lax Mint -> Menta floja
+Texto inglés distinto; se deja intacta
+
+
+ID 88: Relaxed Mint -> Menta relajada
+Texto inglés distinto; se deja intacta
+
+
+ID 89: Modest Mint -> Menta modesta
+Texto inglés distinto; se deja intacta
+
+
+ID 90: Mild Mint -> Menta afable
+Texto inglés distinto; se deja intacta
+
+
+ID 91: Rash Mint -> Menta alocada
+Texto inglés distinto; se deja intacta
+
+
+ID 92: Quiet Mint -> Menta mansa
+Texto inglés distinto; se deja intacta
+
+
+ID 93: Calm Mint -> Menta serena
+Texto inglés distinto; se deja intacta
+
+
+ID 94: Gentle Mint -> Menta amable
+Texto inglés distinto; se deja intacta
+
+
+ID 95: Careful Mint -> Menta cauta
+Texto inglés distinto; se deja intacta
+
+
+ID 96: Sassy Mint -> Menta grosera
+Texto inglés distinto; se deja intacta
+
+
+ID 97: Timid Mint -> Menta miedosa
+Texto inglés distinto; se deja intacta
+
+
+ID 98: Hasty Mint -> Menta activa
+Texto inglés distinto; se deja intacta
+
+
+ID 99: Jolly Mint -> Menta alegre
+Texto inglés distinto; se deja intacta
+
+
+ID 100: Naive Mint -> Menta ingenua
+Texto inglés distinto; se deja intacta
+
+
+ID 101: Serious Mint -> Menta seria
+Texto inglés distinto; se deja intacta
+
+
+ID 102: Rare Candy -> Caramelo raro
+Descripción española enlazada
+Aumenta el nivel
+de un Pokémon.
+
+ID 103: Exp. Candy XS -> Caramelo exp. XS
+Texto inglés distinto; se deja intacta
+
+
+ID 104: Exp. Candy S -> Caramelo exp. S
+Texto inglés distinto; se deja intacta
+
+
+ID 105: Exp. Candy M -> Caramelo exp. M
+Texto inglés distinto; se deja intacta
+
+
+ID 106: Exp. Candy L -> Caramelo exp. L
+Texto inglés distinto; se deja intacta
+
+
+ID 107: Exp. Candy XL -> Caramelo exp. XL
+Texto inglés distinto; se deja intacta
+
+
+ID 108: Dynamax Candy -> Caramelo Dynamax
+Descripción española enlazada
+Sube el nivel
+Dynamax de un
+Pokémon.
+
+ID 109: Blue Flute -> Flauta azul
+Descripción española enlazada
+Una flauta de vidrio
+que despierta a los
+Pokémon dormidos.
+
+ID 110: Yellow Flute -> Flauta amarilla
+Descripción española enlazada
+Una flauta de vidrio
+que cura confusión
+de los Pokémon.
+
+ID 111: Red Flute -> Flauta roja
+Descripción española enlazada
+Una flauta de vidrio
+que cura atracción
+de los Pokémon.
+
+ID 112: Black Flute -> Flauta negra
+Descripción española enlazada
+Una flauta de vidrio
+que ahuyenta a los
+Pokémon salvajes.
+
+ID 113: White Flute -> Flauta blanca
+Descripción española enlazada
+Una flauta de vidrio
+que atrae a los
+Pokémon salvajes.
+
+ID 114: Repel -> Repelente
+Descripción española enlazada
+Repele Pokémon
+salvajes débiles por
+100 pasos.
+
+ID 115: Super Repel -> Superrepelente
+Descripción española enlazada
+Repele Pokémon
+salvajes débiles por
+200 pasos.
+
+ID 116: Max Repel -> Repelente máximo
+Descripción española enlazada
+Repele Pokémon
+salvajes débiles por
+250 pasos.
+
+ID 117: Lure -> Colonia
+Descripción española enlazada
+Hace a los Pokémon
+más propensos durante
+100 pasos.
+
+ID 118: Super Lure -> Supercolonia
+Descripción española enlazada
+Hace a los Pokémon
+más propensos durante
+200 pasos.
+
+ID 119: Max Lure -> Colonia máxima
+Descripción española enlazada
+Hace a los Pokémon
+más propensos durante
+250 pasos.
+
+ID 120: Escape Rope -> Cuerda huida
+Descripción española enlazada
+Úsala para escapar
+instantáneamente de
+cuevas o calabozos.
+
+ID 121: X Attack -> Ataque X
+Texto inglés distinto; se deja intacta
+
+
+ID 122: X Defense -> Defensa X
+Texto inglés distinto; se deja intacta
+
+
+ID 123: X Sp. Atk -> Ataque Especial X
+Texto inglés distinto; se deja intacta
+
+
+ID 124: X Sp. Def -> Defensa Especial X
+Texto inglés distinto; se deja intacta
+
+
+ID 125: X Speed -> Velocidad X
+Texto inglés distinto; se deja intacta
+
+
+ID 126: X Accuracy -> Precisión X
+Texto inglés distinto; se deja intacta
+
+
+ID 127: Dire Hit -> Directo
+Descripción española enlazada
+Aumenta ratio de
+críticos durante
+una batalla.
+
+ID 128: Guard Spec. -> Guardia especial
+Texto inglés distinto; se deja intacta
+
+
+ID 129: Poké Doll -> Poké muñeco
+Descripción española enlazada
+Usar para huir de
+cualquier batalla con
+un Pokémon salvaje.
+
+ID 130: Fluffy Tail -> Cola Skitty
+Descripción española enlazada
+Usar para huir de
+cualquier batalla con
+un Pokémon salvaje.
+
+ID 131: Poké Toy -> Pokéseñuelo
+Descripción española enlazada
+Usar para huir de
+cualquier batalla con
+un Pokémon salvaje.
+
+ID 132: Max Mushrooms -> Maxiseta
+Texto inglés distinto; se deja intacta
+
+
+ID 133: Bottle Cap -> Chapa plateada
+Descripción española enlazada
+Aumenta una stat
+de Pokémon al 100
+como si tuviera 31 IVs.
+
+ID 134: Gold Bottle Cap -> Chapa dorada
+Descripción española enlazada
+Aumenta stats
+de Pokémon al 100
+como si tuviera 31 IVs.
+
+ID 135: Nugget -> Pepita
+Descripción española enlazada
+Una pepita de oro
+puro. Se puede vender
+a un alto precio.
+
+ID 136: Big Nugget -> Maxipepita
+Texto inglés distinto; se deja intacta
+
+
+ID 137: Tiny Mushroom -> Miniseta
+Descripción española enlazada
+Una seta común
+que se vendería
+a un precio bajo.
+
+ID 138: Big Mushroom -> Seta grande
+Descripción española enlazada
+Un hongo raro que
+se vendería a un
+precio alto.
+
+ID 139: Balm Mushroom -> Seta aroma
+Texto inglés distinto; se deja intacta
+
+
+ID 140: Pearl -> Perla
+Descripción española enlazada
+Una hermosa perla
+que se vendería
+a un precio bajo.
+
+ID 141: Big Pearl -> Perla grande
+Descripción española enlazada
+Hermosa perla grande
+que se vendería
+a un precio alto.
+
+ID 142: Pearl String -> Sarta de perlas
+Descripción española enlazada
+Cadenas de perlas
+que se vendería
+a un precio alto.
+
+ID 143: Shiny Dust -> Polvo irisado
+Descripción española enlazada (adaptación para objeto exclusivo del hack)
+Polvo brillante que se puede utilizar con un Pokémon.
+
+ID 144: Star Piece -> Pieza estelar
+Descripción española enlazada
+Un fragmento de gema
+roja. Se vendería a
+un precio muy alto.
+
+ID 145: Comet Shard -> Fragmento cometa
+Texto inglés distinto; se deja intacta
+
+
+ID 146: Shoal Salt -> Sal cardumen
+Descripción española enlazada
+Sal obtenida de
+lo profundo de la
+Cueva Cardumen.
+
+ID 147: Shoal Shell -> Concha cardumen
+Descripción española enlazada
+Una concha obtenida
+de lo profundo de
+la Cueva Cardumen.
+
+ID 148: Red Shard -> Parte roja
+Descripción española enlazada
+Están muy cotizadas
+tanto en el mercado
+como por buscatesoros.
+
+ID 149: Blue Shard -> Parte azul
+Descripción española enlazada
+Están muy cotizadas
+tanto en el mercado
+como por buscatesoros.
+
+ID 150: Yellow Shard -> Parte amarilla
+Descripción española enlazada
+Están muy cotizadas
+tanto en el mercado
+como por buscatesoros.
+
+ID 151: Green Shard -> Parte verde
+Descripción española enlazada
+Un fragmento de un
+objeto antiguo. Se
+puede vender a bajo precio.
+
+ID 152: Heart Scale -> Escama corazón
+Descripción española enlazada
+Escama preciosa
+muy codiciada entre
+los coleccionistas.
+
+ID 153: Honey -> Miel
+Texto inglés distinto; se deja intacta
+
+
+ID 154: Rare Bone -> Hueso raro
+Texto inglés distinto; se deja intacta
+
+
+ID 155: Odd Keystone -> Piedra espíritu
+Texto inglés distinto; se deja intacta
+
+
+ID 156: Pretty Feather -> Pluma bella
+Texto inglés distinto; se deja intacta
+
+
+ID 157: Relic Copper -> Real de cobre
+Texto inglés distinto; se deja intacta
+
+
+ID 158: Relic Silver -> Real de plata
+Texto inglés distinto; se deja intacta
+
+
+ID 159: Relic Gold -> Real de oro
+Texto inglés distinto; se deja intacta
+
+
+ID 160: Relic Vase -> Ánfora antigua
+Texto inglés distinto; se deja intacta
+
+
+ID 161: Relic Band -> Brazal antiguo
+Texto inglés distinto; se deja intacta
+
+
+ID 162: Relic Statue -> Efigie antigua
+Texto inglés distinto; se deja intacta
+
+
+ID 163: Relic Crown -> Corona antigua
+Texto inglés distinto; se deja intacta
+
+
+ID 164: Strange Souvenir -> Estatuilla rara
+Descripción española enlazada
+Un adorno que
+representa a un Pokémon
+de Alola.
+
+ID 165: Helix Fossil -> Fósil hélix
+Descripción española enlazada
+Un fragmento de una
+concha de un antiguo
+Pokémon marino.
+
+ID 166: Dome Fossil -> Fósil domo
+Descripción española enlazada
+Un fragmento de una
+concha de un antiguo
+Pokémon marino.
+
+ID 167: Old Amber -> Ámbar viejo
+Descripción española enlazada
+Una piedra que contiene
+los genes de un antiguo
+Pokémon.
+
+ID 168: Root Fossil -> Fósil raíz
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+habitante del fondo marino.
+
+ID 169: Claw Fossil -> Fósil garra
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+habitante del fondo marino.
+
+ID 170: Armor Fossil -> Fósil coraza
+Texto inglés distinto; se deja intacta
+
+
+ID 171: Skull Fossil -> Fósil cráneo
+Texto inglés distinto; se deja intacta
+
+
+ID 172: Cover Fossil -> Fósil tapa
+Texto inglés distinto; se deja intacta
+
+
+ID 173: Plume Fossil -> Fósil pluma
+Texto inglés distinto; se deja intacta
+
+
+ID 174: Jaw Fossil -> Fósil mandíbula
+Texto inglés distinto; se deja intacta
+
+
+ID 175: Sail Fossil -> Fósil aleta
+Texto inglés distinto; se deja intacta
+
+
+ID 176: Fossilized Bird -> Ornitofósil
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo que
+volaba por el cielo.
+
+ID 177: Fossilized Fish -> Ictiofósil
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+que vivía en el mar.
+
+ID 178: Fossilized Drake -> Dracofósil
+Descripción española enlazada
+Un fósil de un Pokémon
+antiguo que vagaba por
+la tierra.
+
+ID 179: Fossilized Dino -> Plesiofósil
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+que vivía en el mar.
+
+ID 180: Growth Mulch -> Abono rápido
+Texto inglés distinto; se deja intacta
+
+
+ID 181: Damp Mulch -> Abono lento
+Texto inglés distinto; se deja intacta
+
+
+ID 182: Stable Mulch -> Abono fijador
+Texto inglés distinto; se deja intacta
+
+
+ID 183: Gooey Mulch -> Abono brote
+Texto inglés distinto; se deja intacta
+
+
+ID 184: Rich Mulch -> Abono fértil
+Texto inglés distinto; se deja intacta
+
+
+ID 185: Surprise Mulch -> Abono sorpresa
+Texto inglés distinto; se deja intacta
+
+
+ID 186: Boost Mulch -> Abono fructífero
+Texto inglés distinto; se deja intacta
+
+
+ID 187: Amaze Mulch -> Abono insólito
+Texto inglés distinto; se deja intacta
+
+
+ID 188: Red Apricorn -> Bonguri rojo
+Descripción española enlazada
+Un Bonguri rojo.
+Te asalta con su
+olor.
+
+ID 189: Blue Apricorn -> Bonguri azul
+Descripción española enlazada
+Un Bonguri azul.
+Huele un poco
+a hierba.
+
+ID 190: Yellow Apricorn -> Bonguri amarillo
+Texto inglés distinto; se deja intacta
+
+
+ID 191: Green Apricorn -> Bonguri verde
+Texto inglés distinto; se deja intacta
+
+
+ID 192: Pink Apricorn -> Bonguri rosa
+Descripción española enlazada
+Un Bonguri rosa.
+Tiene un aroma
+agradable y dulce.
+
+ID 193: White Apricorn -> Bonguri blanco
+Descripción española enlazada
+Un Bonguri blanco.
+No huele a nada.
+
+ID 194: Black Apricorn -> Bonguri negro
+Texto inglés distinto; se deja intacta
+
+
+ID 195: Wishing Piece -> Trozo deseo
+Texto inglés distinto; se deja intacta
+
+
+ID 196: Galarica Twig -> Rama de galanuez
+Texto inglés distinto; se deja intacta
+
+
+ID 197: Armorite Ore -> Duralium
+Texto inglés distinto; se deja intacta
+
+
+ID 198: Dynite Ore -> Maxinium
+Texto inglés distinto; se deja intacta
+
+
+ID 199: Orange Mail -> Carta naranja
+Descripción española enlazada
+Tiene la imagen de
+Zigzagoon.
+
+ID 200: Harbor Mail -> Carta puerto
+Descripción española enlazada
+Tiene la imagen de
+Wingull.
+
+ID 201: Glitter Mail -> Carta brillante
+Descripción española enlazada
+Tiene la imagen de
+Pikachu.
+
+ID 202: Mech Mail -> Carta imán
+Descripción española enlazada
+Tiene la imagen de
+Magnemite.
+
+ID 203: Wood Mail -> Carta madera
+Descripción española enlazada
+Tiene la imagen de
+Slakoth.
+
+ID 204: Wave Mail -> Carta ola
+Descripción española enlazada
+Tiene la imagen de
+Wailmer.
+
+ID 205: Bead Mail -> Carta imagen
+Descripción española enlazada
+Carta con un
+dibujo del Pokémon
+que lo sostiene.
+
+ID 206: Shadow Mail -> Carta sombra
+Descripción española enlazada
+Tiene la imagen de
+Duskull.
+
+ID 207: Tropic Mail -> Carta tropical
+Descripción española enlazada
+Tiene la imagen de
+Bellossom.
+
+ID 208: Dream Mail -> Carta sueño
+Descripción española enlazada
+Carta con un
+dibujo del Pokémon
+que lo sostiene.
+
+ID 209: Fab Mail -> Carta fabulosa
+Descripción española enlazada
+Tiene un dibujo
+fabuloso y muy
+extravagante.
+
+ID 210: Retro Mail -> Carta retro
+Descripción española enlazada
+Un Carta con dibujos
+de tres Pokémon.
+
+ID 211: Fire Stone -> Piedra fuego
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 212: Water Stone -> Piedra agua
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 213: Thunder Stone -> Piedra trueno
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 214: Leaf Stone -> Piedra hoja
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 215: Ice Stone -> Piedra hielo
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 216: Sun Stone -> Piedra solar
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 217: Moon Stone -> Piedra lunar
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 218: Shiny Stone -> Piedra día
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 219: Dusk Stone -> Piedra noche
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 220: Dawn Stone -> Piedra alba
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 221: Sweet Apple -> Manzana dulce
+Texto inglés distinto; se deja intacta
+
+
+ID 222: Tart Apple -> Manzana ácida
+Texto inglés distinto; se deja intacta
+
+
+ID 223: Cracked Pot -> Tetera agrietada
+Texto inglés distinto; se deja intacta
+
+
+ID 224: Chipped Pot -> Tetera rota
+Texto inglés distinto; se deja intacta
+
+
+ID 225: Galarica Cuff -> Brazal galanuez
+Texto inglés distinto; se deja intacta
+
+
+ID 226: Galarica Wreath -> Corona galanuez
+Texto inglés distinto; se deja intacta
+
+
+ID 227: Dragon Scale -> Escama dragón
+Descripción española enlazada
+Una extraña escama
+sostenida por Pokémon
+de tipo Dragón.
+
+ID 228: Upgrade -> Mejora
+Descripción española enlazada
+Una caja peculiar hecha
+por Silph Co.
+
+ID 229: Protector -> Protector
+Texto inglés distinto; se deja intacta
+
+
+ID 230: Electirizer -> Electrificador
+Texto inglés distinto; se deja intacta
+
+
+ID 231: Magmarizer -> Magmatizador
+Texto inglés distinto; se deja intacta
+
+
+ID 232: Dubious Disc -> Disco extraño
+Texto inglés distinto; se deja intacta
+
+
+ID 233: Reaper Cloth -> Tela terrible
+Texto inglés distinto; se deja intacta
+
+
+ID 234: Prism Scale -> Escama bella
+Texto inglés distinto; se deja intacta
+
+
+ID 235: Whipped Dream -> Dulce de nata
+Descripción española enlazada
+Un dulce suave y
+dulce amado por
+cierto Pokémon.
+
+ID 236: Sachet -> Saquito fragante
+Texto inglés distinto; se deja intacta
+
+
+ID 237: Oval Stone -> Piedra oval
+Texto inglés distinto; se deja intacta
+
+
+ID 238: Strawberry Sweet -> Confite fresa
+Texto inglés distinto; se deja intacta
+
+
+ID 239: Love Sweet -> Confite corazón
+Texto inglés distinto; se deja intacta
+
+
+ID 240: Berry Sweet -> Confite fruto
+Texto inglés distinto; se deja intacta
+
+
+ID 582: TM01 -> MT01
+Prefijo de máquina traducido
+
+
+ID 583: TM02 -> MT02
+Prefijo de máquina traducido
+
+
+ID 584: TM03 -> MT03
+Prefijo de máquina traducido
+
+
+ID 585: TM04 -> MT04
+Prefijo de máquina traducido
+
+
+ID 586: TM05 -> MT05
+Prefijo de máquina traducido
+
+
+ID 587: TM06 -> MT06
+Prefijo de máquina traducido
+
+
+ID 588: TM07 -> MT07
+Prefijo de máquina traducido
+
+
+ID 589: TM08 -> MT08
+Prefijo de máquina traducido
+
+
+ID 590: TM09 -> MT09
+Prefijo de máquina traducido
+
+
+ID 591: TM10 -> MT10
+Prefijo de máquina traducido
+
+
+ID 592: TM11 -> MT11
+Prefijo de máquina traducido
+
+
+ID 593: TM12 -> MT12
+Prefijo de máquina traducido
+
+
+ID 594: TM13 -> MT13
+Prefijo de máquina traducido
+
+
+ID 595: TM14 -> MT14
+Prefijo de máquina traducido
+
+
+ID 596: TM15 -> MT15
+Prefijo de máquina traducido
+
+
+ID 597: TM16 -> MT16
+Prefijo de máquina traducido
+
+
+ID 598: TM17 -> MT17
+Prefijo de máquina traducido
+
+
+ID 599: TM18 -> MT18
+Prefijo de máquina traducido
+
+
+ID 600: TM19 -> MT19
+Prefijo de máquina traducido
+
+
+ID 601: TM20 -> MT20
+Prefijo de máquina traducido
+
+
+ID 602: TM21 -> MT21
+Prefijo de máquina traducido
+
+
+ID 603: TM22 -> MT22
+Prefijo de máquina traducido
+
+
+ID 604: TM23 -> MT23
+Prefijo de máquina traducido
+
+
+ID 605: TM24 -> MT24
+Prefijo de máquina traducido
+
+
+ID 606: TM25 -> MT25
+Prefijo de máquina traducido
+
+
+ID 607: TM26 -> MT26
+Prefijo de máquina traducido
+
+
+ID 608: TM27 -> MT27
+Prefijo de máquina traducido
+
+
+ID 609: TM28 -> MT28
+Prefijo de máquina traducido
+
+
+ID 610: TM29 -> MT29
+Prefijo de máquina traducido
+
+
+ID 611: TM30 -> MT30
+Prefijo de máquina traducido
+
+
+ID 612: TM31 -> MT31
+Prefijo de máquina traducido
+
+
+ID 613: TM32 -> MT32
+Prefijo de máquina traducido
+
+
+ID 614: TM33 -> MT33
+Prefijo de máquina traducido
+
+
+ID 615: TM34 -> MT34
+Prefijo de máquina traducido
+
+
+ID 616: TM35 -> MT35
+Prefijo de máquina traducido
+
+
+ID 617: TM36 -> MT36
+Prefijo de máquina traducido
+
+
+ID 618: TM37 -> MT37
+Prefijo de máquina traducido
+
+
+ID 619: TM38 -> MT38
+Prefijo de máquina traducido
+
+
+ID 620: TM39 -> MT39
+Prefijo de máquina traducido
+
+
+ID 621: TM40 -> MT40
+Prefijo de máquina traducido
+
+
+ID 622: TM41 -> MT41
+Prefijo de máquina traducido
+
+
+ID 623: TM42 -> MT42
+Prefijo de máquina traducido
+
+
+ID 624: TM43 -> MT43
+Prefijo de máquina traducido
+
+
+ID 625: TM44 -> MT44
+Prefijo de máquina traducido
+
+
+ID 626: TM45 -> MT45
+Prefijo de máquina traducido
+
+
+ID 627: TM46 -> MT46
+Prefijo de máquina traducido
+
+
+ID 628: TM47 -> MT47
+Prefijo de máquina traducido
+
+
+ID 629: TM48 -> MT48
+Prefijo de máquina traducido
+
+
+ID 630: TM49 -> MT49
+Prefijo de máquina traducido
+
+
+ID 631: TM50 -> MT50
+Prefijo de máquina traducido
+
+
+ID 632: TM51 -> MT51
+Prefijo de máquina traducido
+
+
+ID 633: TM52 -> MT52
+Prefijo de máquina traducido
+
+
+ID 634: TM53 -> MT53
+Prefijo de máquina traducido
+
+
+ID 635: TM54 -> MT54
+Prefijo de máquina traducido
+
+
+ID 636: TM55 -> MT55
+Prefijo de máquina traducido
+
+
+ID 637: TM56 -> MT56
+Prefijo de máquina traducido
+
+
+ID 638: TM57 -> MT57
+Prefijo de máquina traducido
+
+
+ID 639: TM58 -> MT58
+Prefijo de máquina traducido
+
+
+ID 640: TM59 -> MT59
+Prefijo de máquina traducido
+
+
+ID 641: TM60 -> MT60
+Prefijo de máquina traducido
+
+
+ID 642: TM61 -> MT61
+Prefijo de máquina traducido
+
+
+ID 643: TM62 -> MT62
+Prefijo de máquina traducido
+
+
+ID 644: TM63 -> MT63
+Prefijo de máquina traducido
+
+
+ID 645: TM64 -> MT64
+Prefijo de máquina traducido
+
+
+ID 646: TM65 -> MT65
+Prefijo de máquina traducido
+
+
+ID 647: TM66 -> MT66
+Prefijo de máquina traducido
+
+
+ID 648: TM67 -> MT67
+Prefijo de máquina traducido
+
+
+ID 649: TM68 -> MT68
+Prefijo de máquina traducido
+
+
+ID 650: TM69 -> MT69
+Prefijo de máquina traducido
+
+
+ID 651: TM70 -> MT70
+Prefijo de máquina traducido
+
+
+ID 652: TM71 -> MT71
+Prefijo de máquina traducido
+
+
+ID 653: TM72 -> MT72
+Prefijo de máquina traducido
+
+
+ID 654: TM73 -> MT73
+Prefijo de máquina traducido
+
+
+ID 655: TM74 -> MT74
+Prefijo de máquina traducido
+
+
+ID 656: TM75 -> MT75
+Prefijo de máquina traducido
+
+
+ID 657: TM76 -> MT76
+Prefijo de máquina traducido
+
+
+ID 658: TM77 -> MT77
+Prefijo de máquina traducido
+
+
+ID 659: TM78 -> MT78
+Prefijo de máquina traducido
+
+
+ID 660: TM79 -> MT79
+Prefijo de máquina traducido
+
+
+ID 661: TM80 -> MT80
+Prefijo de máquina traducido
+
+
+ID 662: TM81 -> MT81
+Prefijo de máquina traducido
+
+
+ID 663: TM82 -> MT82
+Prefijo de máquina traducido
+
+
+ID 664: TM83 -> MT83
+Prefijo de máquina traducido
+
+
+ID 665: TM84 -> MT84
+Prefijo de máquina traducido
+
+
+ID 666: TM85 -> MT85
+Prefijo de máquina traducido
+
+
+ID 667: TM86 -> MT86
+Prefijo de máquina traducido
+
+
+ID 668: TM87 -> MT87
+Prefijo de máquina traducido
+
+
+ID 669: TM88 -> MT88
+Prefijo de máquina traducido
+
+
+ID 670: TM89 -> MT89
+Prefijo de máquina traducido
+
+
+ID 671: TM90 -> MT90
+Prefijo de máquina traducido
+
+
+ID 672: TM91 -> MT91
+Prefijo de máquina traducido
+
+
+ID 673: TM92 -> MT92
+Prefijo de máquina traducido
+
+
+ID 674: TM93 -> MT93
+Prefijo de máquina traducido
+
+
+ID 675: TM94 -> MT94
+Prefijo de máquina traducido
+
+
+ID 676: TM95 -> MT95
+Prefijo de máquina traducido
+
+
+ID 677: TM96 -> MT96
+Prefijo de máquina traducido
+
+
+ID 678: TM97 -> MT97
+Prefijo de máquina traducido
+
+
+ID 679: TM98 -> MT98
+Prefijo de máquina traducido
+
+
+ID 680: TM99 -> MT99
+Prefijo de máquina traducido
+
+
+ID 681: TM100 -> MT100
+Prefijo de máquina traducido
+
+
+ID 682: TM101 -> MT101
+Prefijo de máquina traducido
+
+
+ID 683: TM102 -> MT102
+Prefijo de máquina traducido
+
+
+ID 684: TM103 -> MT103
+Prefijo de máquina traducido
+
+
+ID 685: TM104 -> MT104
+Prefijo de máquina traducido
+
+
+ID 686: TM105 -> MT105
+Prefijo de máquina traducido
+
+
+ID 687: TM106 -> MT106
+Prefijo de máquina traducido
+
+
+ID 688: TM107 -> MT107
+Prefijo de máquina traducido
+
+
+ID 689: TM108 -> MT108
+Prefijo de máquina traducido
+
+
+ID 690: TM109 -> MT109
+Prefijo de máquina traducido
+
+
+ID 691: TM110 -> MT110
+Prefijo de máquina traducido
+
+
+ID 692: TM111 -> MT111
+Prefijo de máquina traducido
+
+
+ID 693: TM112 -> MT112
+Prefijo de máquina traducido
+
+
+ID 694: TM113 -> MT113
+Prefijo de máquina traducido
+
+
+ID 695: TM114 -> MT114
+Prefijo de máquina traducido
+
+
+ID 696: TM115 -> MT115
+Prefijo de máquina traducido
+
+
+ID 697: TM116 -> MT116
+Prefijo de máquina traducido
+
+
+ID 698: TM117 -> MT117
+Prefijo de máquina traducido
+
+
+ID 699: TM118 -> MT118
+Prefijo de máquina traducido
+
+
+ID 700: TM119 -> MT119
+Prefijo de máquina traducido
+
+
+ID 701: TM120 -> MT120
+Prefijo de máquina traducido
+
+
+ID 702: TM121 -> MT121
+Prefijo de máquina traducido
+
+
+ID 703: TM122 -> MT122
+Prefijo de máquina traducido
+
+
+ID 704: TM123 -> MT123
+Prefijo de máquina traducido
+
+
+ID 705: TM124 -> MT124
+Prefijo de máquina traducido
+
+
+ID 706: TM125 -> MT125
+Prefijo de máquina traducido
+
+
+ID 707: TM126 -> MT126
+Prefijo de máquina traducido
+
+
+ID 708: TM127 -> MT127
+Prefijo de máquina traducido
+
+
+ID 709: TM128 -> MT128
+Prefijo de máquina traducido
+
+
+ID 710: TM129 -> MT129
+Prefijo de máquina traducido
+
+
+ID 711: TM130 -> MT130
+Prefijo de máquina traducido
+
+
+ID 712: TM131 -> MT131
+Prefijo de máquina traducido
+
+
+ID 713: TM132 -> MT132
+Prefijo de máquina traducido
+
+
+ID 714: TM133 -> MT133
+Prefijo de máquina traducido
+
+
+ID 715: TM134 -> MT134
+Prefijo de máquina traducido
+
+
+ID 716: TM135 -> MT135
+Prefijo de máquina traducido
+
+
+ID 717: TM136 -> MT136
+Prefijo de máquina traducido
+
+
+ID 718: TM137 -> MT137
+Prefijo de máquina traducido
+
+
+ID 719: TM138 -> MT138
+Prefijo de máquina traducido
+
+
+ID 720: TM139 -> MT139
+Prefijo de máquina traducido
+
+
+ID 721: TM140 -> MT140
+Prefijo de máquina traducido
+
+
+ID 722: TM141 -> MT141
+Prefijo de máquina traducido
+
+
+ID 723: TM142 -> MT142
+Prefijo de máquina traducido
+
+
+ID 724: TM143 -> MT143
+Prefijo de máquina traducido
+
+
+ID 725: TM144 -> MT144
+Prefijo de máquina traducido
+
+
+ID 726: TM145 -> MT145
+Prefijo de máquina traducido
+
+
+ID 727: TM146 -> MT146
+Prefijo de máquina traducido
+
+
+ID 728: TM147 -> MT147
+Prefijo de máquina traducido
+
+
+ID 729: TM148 -> MT148
+Prefijo de máquina traducido
+
+
+ID 730: TM149 -> MT149
+Prefijo de máquina traducido
+
+
+ID 731: TM150 -> MT150
+Prefijo de máquina traducido
+
+
+ID 732: TM151 -> MT151
+Prefijo de máquina traducido
+
+
+ID 733: TM152 -> MT152
+Prefijo de máquina traducido
+
+
+ID 734: TM153 -> MT153
+Prefijo de máquina traducido
+
+
+ID 735: TM154 -> MT154
+Prefijo de máquina traducido
+
+
+ID 736: TM155 -> MT155
+Prefijo de máquina traducido
+
+
+ID 737: TM156 -> MT156
+Prefijo de máquina traducido
+
+
+ID 738: TM157 -> MT157
+Prefijo de máquina traducido
+
+
+ID 739: TM158 -> MT158
+Prefijo de máquina traducido
+
+
+ID 740: TM159 -> MT159
+Prefijo de máquina traducido
+
+
+ID 741: TM160 -> MT160
+Prefijo de máquina traducido
+
+
+ID 742: TM161 -> MT161
+Prefijo de máquina traducido
+
+
+ID 743: TM162 -> MT162
+Prefijo de máquina traducido
+
+
+ID 744: TM163 -> MT163
+Prefijo de máquina traducido
+
+
+ID 745: TM164 -> MT164
+Prefijo de máquina traducido
+
+
+ID 746: TM165 -> MT165
+Prefijo de máquina traducido
+
+
+ID 747: TM166 -> MT166
+Prefijo de máquina traducido
+
+
+ID 748: TM167 -> MT167
+Prefijo de máquina traducido
+
+
+ID 749: TM168 -> MT168
+Prefijo de máquina traducido
+
+
+ID 750: TM169 -> MT169
+Prefijo de máquina traducido
+
+
+ID 751: TM170 -> MT170
+Prefijo de máquina traducido
+
+
+ID 752: TM171 -> MT171
+Prefijo de máquina traducido
+
+
+ID 753: TM172 -> MT172
+Prefijo de máquina traducido
+
+
+ID 754: TM173 -> MT173
+Prefijo de máquina traducido
+
+
+ID 755: TM174 -> MT174
+Prefijo de máquina traducido
+
+
+ID 756: TM175 -> MT175
+Prefijo de máquina traducido
+
+
+ID 757: TM176 -> MT176
+Prefijo de máquina traducido
+
+
+ID 758: TM177 -> MT177
+Prefijo de máquina traducido
+
+
+ID 759: TM178 -> MT178
+Prefijo de máquina traducido
+
+
+ID 760: TM179 -> MT179
+Prefijo de máquina traducido
+
+
+ID 761: TM180 -> MT180
+Prefijo de máquina traducido
+
+
+ID 762: TM181 -> MT181
+Prefijo de máquina traducido
+
+
+ID 763: TM182 -> MT182
+Prefijo de máquina traducido
+
+
+ID 764: TM183 -> MT183
+Prefijo de máquina traducido
+
+
+ID 765: TM184 -> MT184
+Prefijo de máquina traducido
+
+
+ID 766: TM185 -> MT185
+Prefijo de máquina traducido
+
+
+ID 767: TM186 -> MT186
+Prefijo de máquina traducido
+
+
+ID 768: TM187 -> MT187
+Prefijo de máquina traducido
+
+
+ID 769: TM188 -> MT188
+Prefijo de máquina traducido
+
+
+ID 770: TM189 -> MT189
+Prefijo de máquina traducido
+
+
+ID 771: TM190 -> MT190
+Prefijo de máquina traducido
+
+
+ID 772: TM191 -> MT191
+Prefijo de máquina traducido
+
+
+ID 773: TM192 -> MT192
+Prefijo de máquina traducido
+
+
+ID 774: TM193 -> MT193
+Prefijo de máquina traducido
+
+
+ID 775: TM194 -> MT194
+Prefijo de máquina traducido
+
+
+ID 776: TM195 -> MT195
+Prefijo de máquina traducido
+
+
+ID 777: TM196 -> MT196
+Prefijo de máquina traducido
+
+
+ID 778: TM197 -> MT197
+Prefijo de máquina traducido
+
+
+ID 779: TM198 -> MT198
+Prefijo de máquina traducido
+
+
+ID 780: TM199 -> MT199
+Prefijo de máquina traducido
+
+
+ID 781: TM200 -> MT200
+Prefijo de máquina traducido
+
+
+ID 782: TM201 -> MT201
+Prefijo de máquina traducido
+
+
+ID 783: TM202 -> MT202
+Prefijo de máquina traducido
+
+
+ID 784: TM203 -> MT203
+Prefijo de máquina traducido
+
+
+ID 785: TM204 -> MT204
+Prefijo de máquina traducido
+
+
+ID 786: TM205 -> MT205
+Prefijo de máquina traducido
+
+
+ID 787: TM206 -> MT206
+Prefijo de máquina traducido
+
+
+ID 788: TM207 -> MT207
+Prefijo de máquina traducido
+
+
+ID 789: TM208 -> MT208
+Prefijo de máquina traducido
+
+
+ID 790: TM209 -> MT209
+Prefijo de máquina traducido
+
+
+ID 791: TM210 -> MT210
+Prefijo de máquina traducido
+
+
+ID 792: TM211 -> MT211
+Prefijo de máquina traducido
+
+
+ID 793: TM212 -> MT212
+Prefijo de máquina traducido
+
+
+ID 794: TM213 -> MT213
+Prefijo de máquina traducido
+
+
+ID 795: TM214 -> MT214
+Prefijo de máquina traducido
+
+
+ID 796: TM215 -> MT215
+Prefijo de máquina traducido
+
+
+ID 797: TM216 -> MT216
+Prefijo de máquina traducido
+
+
+ID 798: TM217 -> MT217
+Prefijo de máquina traducido
+
+
+ID 799: TM218 -> MT218
+Prefijo de máquina traducido
+
+
+ID 800: TM219 -> MT219
+Prefijo de máquina traducido
+
+
+ID 801: TM220 -> MT220
+Prefijo de máquina traducido
+
+
+ID 802: TM221 -> MT221
+Prefijo de máquina traducido
+
+
+ID 803: TM222 -> MT222
+Prefijo de máquina traducido
+
+
+ID 804: TM223 -> MT223
+Prefijo de máquina traducido
+
+
+ID 805: TM224 -> MT224
+Prefijo de máquina traducido
+
+
+ID 806: TM225 -> MT225
+Prefijo de máquina traducido
+
+
+ID 807: TM226 -> MT226
+Prefijo de máquina traducido
+
+
+ID 808: TM227 -> MT227
+Prefijo de máquina traducido
+
+
+ID 809: TM228 -> MT228
+Prefijo de máquina traducido
+
+
+ID 810: TM229 -> MT229
+Prefijo de máquina traducido
+
+
+ID 811: TM230 -> MT230
+Prefijo de máquina traducido
+
+
+ID 812: HM01 -> MO01
+Prefijo de máquina traducido
+
+
+ID 813: HM02 -> MO02
+Prefijo de máquina traducido
+
+
+ID 814: HM03 -> MO03
+Prefijo de máquina traducido
+
+
+ID 815: HM04 -> MO04
+Prefijo de máquina traducido
+
+
+ID 816: HM05 -> MO05
+Prefijo de máquina traducido
+
+
+ID 817: HM06 -> MO06
+Prefijo de máquina traducido
+
+
+ID 818: HM07 -> MO07
+Prefijo de máquina traducido
+
+
+ID 819: HM08 -> MO08
+Prefijo de máquina traducido
