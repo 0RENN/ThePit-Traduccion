@@ -1,0 +1,2292 @@
+ROM analizada: 960 objetos con nombre legible
+Nombres de catálogo asociados por nombre inglés: 722
+Nombres traducidos/corregidos: 952 (incluye 14 entradas manuales y 238 prefijos MT/MO)
+Nombres plurales escritos: 447
+Campos plurales vacíos válidos detectados: 283
+Verificación de plurales manuales: ID 28: esperado «Pociones»; leído «Pociones»; CORRECTO; 9 bytes | ID 29: esperado «Superpociones»; leído «Superpociones»; CORRECTO; 14 bytes | ID 30: esperado «Hiperpociones»; leído «Hiperpociones»; CORRECTO; 14 bytes | ID 31: esperado «Pociones máximas»; leído «Pociones máximas»; CORRECTO; 17 bytes | ID 32: esperado «Restaurar todo»; leído «Restaurar todo»; CORRECTO; 15 bytes | ID 33: esperado «Revivir»; leído «Revivir»; CORRECTO; 8 bytes | ID 34: esperado «Revivir máximo»; leído «Revivir máximo»; CORRECTO; 15 bytes | ID 35: esperado «Aguas frescas»; leído «Aguas frescas»; CORRECTO; 14 bytes | ID 38: esperado «Leches Moomoo»; leído «Leches Moomoo»; CORRECTO; 14 bytes | ID 39: esperado «Polvos energía»; leído «Polvos energía»; CORRECTO; 15 bytes | ID 40: esperado «Raíces energía»; leído «Raíces energía»; CORRECTO; 15 bytes | ID 41: esperado «Polvos curación»; leído «Polvos curación»; CORRECTO; 16 bytes | ID 42: esperado «Hierbas revivir»; leído «Hierbas revivir»; CORRECTO; 16 bytes | ID 44: esperado «Antiparalizadores»; leído «Antiparalizadores»; CORRECTO; 18 bytes | ID 45: esperado «Antiquemar»; leído «Antiquemar»; CORRECTO; 11 bytes | ID 46: esperado «Antihielos»; leído «Antihielos»; CORRECTO; 11 bytes | ID 47: esperado «Despertares»; leído «Despertares»; CORRECTO; 12 bytes | ID 48: esperado «Curas totales»; leído «Curas totales»; CORRECTO; 14 bytes | ID 49: esperado «Éteres»; leído «Éteres»; CORRECTO; 7 bytes | ID 50: esperado «Éteres máximos»; leído «Éteres máximos»; CORRECTO; 15 bytes | ID 51: esperado «Elixires»; leído «Elixires»; CORRECTO; 9 bytes | ID 52: esperado «Elixires máximos»; leído «Elixires máximos»; CORRECTO; 17 bytes | ID 53: esperado «Zumos de baya»; leído «Zumos de baya»; CORRECTO; 14 bytes | ID 54: esperado «Cenizas sagradas»; leído «Cenizas sagradas»; CORRECTO; 17 bytes | ID 55: esperado «Corazones dulces»; leído «Corazones dulces»; CORRECTO; 17 bytes | ID 56: esperado «Maxipanales»; leído «Maxipanales»; CORRECTO; 12 bytes | ID 57: esperado «Rokikos»; leído «Rokikos»; CORRECTO; 8 bytes | ID 58: esperado «Caramelos furia»; leído «Caramelos furia»; CORRECTO; 16 bytes | ID 59: esperado «Galletas lava»; leído «Galletas lava»; CORRECTO; 14 bytes | ID 60: esperado «Barritas plus»; leído «Barritas plus»; CORRECTO; 14 bytes | ID 62: esperado «Crepes Luminalia»; leído «Crepes Luminalia»; CORRECTO; 17 bytes | ID 63: esperado «Galletas Yantra»; leído «Galletas Yantra»; CORRECTO; 16 bytes | ID 64: esperado «Malasadas maxi»; leído «Malasadas maxi»; CORRECTO; 15 bytes | ID 65: esperado «Más PS»; leído «Más PS»; CORRECTO; 7 bytes | ID 71: esperado «Más PP»; leído «Más PP»; CORRECTO; 7 bytes | ID 72: esperado «PP máximos»; leído «PP máximos»; CORRECTO; 11 bytes | ID 73: esperado «Plumas vigor»; leído «Plumas vigor»; CORRECTO; 13 bytes | ID 74: esperado «Plumas músculo»; leído «Plumas músculo»; CORRECTO; 15 bytes | ID 75: esperado «Plumas aguante»; leído «Plumas aguante»; CORRECTO; 15 bytes | ID 76: esperado «Plumas intelecto»; leído «Plumas intelecto»; CORRECTO; 17 bytes | ID 77: esperado «Plumas mente»; leído «Plumas mente»; CORRECTO; 13 bytes | ID 78: esperado «Plumas ímpetu»; leído «Plumas ímpetu»; CORRECTO; 14 bytes | ID 79: esperado «Cápsulas habilidad»; leído «Cápsulas habilidad»; CORRECTO; 19 bytes | ID 80: esperado «Parches habilidad»; leído «Parches habilidad»; CORRECTO; 18 bytes | ID 81: esperado «Mentas hurañas»; leído «Mentas hurañas»; CORRECTO; 15 bytes | ID 82: esperado «Mentas firmes»; leído «Mentas firmes»; CORRECTO; 14 bytes | ID 83: esperado «Mentas pícaras»; leído «Mentas pícaras»; CORRECTO; 15 bytes | ID 84: esperado «Mentas audaces»; leído «Mentas audaces»; CORRECTO; 15 bytes | ID 85: esperado «Mentas osadas»; leído «Mentas osadas»; CORRECTO; 14 bytes | ID 86: esperado «Mentas agitadas»; leído «Mentas agitadas»; CORRECTO; 16 bytes | ID 87: esperado «Mentas flojas»; leído «Mentas flojas»; CORRECTO; 14 bytes | ID 88: esperado «Mentas relajadas»; leído «Mentas relajadas»; CORRECTO; 17 bytes | ID 89: esperado «Mentas modestas»; leído «Mentas modestas»; CORRECTO; 16 bytes | ID 90: esperado «Mentas afables»; leído «Mentas afables»; CORRECTO; 15 bytes | ID 91: esperado «Mentas alocadas»; leído «Mentas alocadas»; CORRECTO; 16 bytes | ID 92: esperado «Mentas mansas»; leído «Mentas mansas»; CORRECTO; 14 bytes | ID 93: esperado «Mentas serenas»; leído «Mentas serenas»; CORRECTO; 15 bytes | ID 94: esperado «Mentas amables»; leído «Mentas amables»; CORRECTO; 15 bytes | ID 95: esperado «Mentas cautas»; leído «Mentas cautas»; CORRECTO; 14 bytes | ID 96: esperado «Mentas groseras»; leído «Mentas groseras»; CORRECTO; 16 bytes | ID 97: esperado «Mentas miedosas»; leído «Mentas miedosas»; CORRECTO; 16 bytes | ID 98: esperado «Mentas activas»; leído «Mentas activas»; CORRECTO; 15 bytes | ID 99: esperado «Mentas alegres»; leído «Mentas alegres»; CORRECTO; 15 bytes | ID 100: esperado «Mentas ingenuas»; leído «Mentas ingenuas»; CORRECTO; 16 bytes | ID 101: esperado «Mentas serias»; leído «Mentas serias»; CORRECTO; 14 bytes | ID 102: esperado «Caramelos raros»; leído «Caramelos raros»; CORRECTO; 16 bytes | ID 103: esperado «Caramelos exp. XS»; leído «Caramelos exp. XS»; CORRECTO; 18 bytes | ID 104: esperado «Caramelos exp. S»; leído «Caramelos exp. S»; CORRECTO; 17 bytes | ID 105: esperado «Caramelos exp. M»; leído «Caramelos exp. M»; CORRECTO; 17 bytes | ID 106: esperado «Caramelos exp. L»; leído «Caramelos exp. L»; CORRECTO; 17 bytes | ID 107: esperado «Caramelos exp. XL»; leído «Caramelos exp. XL»; CORRECTO; 18 bytes | ID 108: esperado «Caramelos Dynamax»; leído «Caramelos Dynamax»; CORRECTO; 18 bytes | ID 109: esperado «Flautas azules»; leído «Flautas azules»; CORRECTO; 15 bytes | ID 110: esperado «Flautas amarillas»; leído «Flautas amarillas»; CORRECTO; 18 bytes | ID 111: esperado «Flautas rojas»; leído «Flautas rojas»; CORRECTO; 14 bytes | ID 112: esperado «Flautas negras»; leído «Flautas negras»; CORRECTO; 15 bytes | ID 113: esperado «Flautas blancas»; leído «Flautas blancas»; CORRECTO; 16 bytes | ID 116: esperado «Repelentes máximos»; leído «Repelentes máximos»; CORRECTO; 19 bytes | ID 119: esperado «Colonias máximas»; leído «Colonias máximas»; CORRECTO; 17 bytes | ID 120: esperado «Cuerdas huida»; leído «Cuerdas huida»; CORRECTO; 14 bytes | ID 121: esperado «Ataques X»; leído «Ataques X»; CORRECTO; 10 bytes | ID 122: esperado «Defensas X»; leído «Defensas X»; CORRECTO; 11 bytes | ID 123: esperado «Ataques Especial X»; leído «Ataques Especial X»; CORRECTO; 19 bytes | ID 124: esperado «Defensas Especial X»; leído «Defensas Especial X»; CORRECTO; 20 bytes | ID 125: esperado «Velocidades X»; leído «Velocidades X»; CORRECTO; 14 bytes | ID 126: esperado «Precisiones X»; leído «Precisiones X»; CORRECTO; 14 bytes | ID 128: esperado «Guardias especiales»; leído «Guardias especiales»; CORRECTO; 20 bytes | ID 130: esperado «Colas Skitty»; leído «Colas Skitty»; CORRECTO; 13 bytes | ID 133: esperado «Chapas plateadas»; leído «Chapas plateadas»; CORRECTO; 17 bytes | ID 134: esperado «Chapas doradas»; leído «Chapas doradas»; CORRECTO; 15 bytes | ID 138: esperado «Setas grandes»; leído «Setas grandes»; CORRECTO; 14 bytes | ID 139: esperado «Setas aroma»; leído «Setas aroma»; CORRECTO; 12 bytes | ID 141: esperado «Perlas grandes»; leído «Perlas grandes»; CORRECTO; 15 bytes | ID 143: esperado «Polvos irisados»; leído «Polvos irisados»; CORRECTO; 16 bytes | ID 144: esperado «Piezas estelares»; leído «Piezas estelares»; CORRECTO; 17 bytes | ID 147: esperado «Conchas cardumen»; leído «Conchas cardumen»; CORRECTO; 17 bytes | ID 148: esperado «Partes rojas»; leído «Partes rojas»; CORRECTO; 13 bytes | ID 149: esperado «Partes azules»; leído «Partes azules»; CORRECTO; 14 bytes | ID 150: esperado «Partes amarillas»; leído «Partes amarillas»; CORRECTO; 17 bytes | ID 151: esperado «Partes verdes»; leído «Partes verdes»; CORRECTO; 14 bytes | ID 152: esperado «Escamas corazón»; leído «Escamas corazón»; CORRECTO; 16 bytes | ID 153: esperado «Mieles»; leído «Mieles»; CORRECTO; 7 bytes | ID 154: esperado «Huesos raros»; leído «Huesos raros»; CORRECTO; 13 bytes | ID 155: esperado «Piedras espíritu»; leído «Piedras espíritu»; CORRECTO; 17 bytes | ID 156: esperado «Plumas bellas»; leído «Plumas bellas»; CORRECTO; 14 bytes | ID 157: esperado «Reales de cobre»; leído «Reales de cobre»; CORRECTO; 16 bytes | ID 158: esperado «Reales de plata»; leído «Reales de plata»; CORRECTO; 16 bytes | ID 159: esperado «Reales de oro»; leído «Reales de oro»; CORRECTO; 14 bytes | ID 160: esperado «Ánforas antiguas»; leído «Ánforas antiguas»; CORRECTO; 17 bytes | ID 161: esperado «Brazales antiguos»; leído «Brazales antiguos»; CORRECTO; 18 bytes | ID 162: esperado «Efigies antiguas»; leído «Efigies antiguas»; CORRECTO; 17 bytes | ID 163: esperado «Coronas antiguas»; leído «Coronas antiguas»; CORRECTO; 17 bytes | ID 164: esperado «Estatuillas raras»; leído «Estatuillas raras»; CORRECTO; 18 bytes | ID 165: esperado «Fósiles hélix»; leído «Fósiles hélix»; CORRECTO; 14 bytes | ID 166: esperado «Fósiles domo»; leído «Fósiles domo»; CORRECTO; 13 bytes | ID 167: esperado «Ámbares viejos»; leído «Ámbares viejos»; CORRECTO; 15 bytes | ID 168: esperado «Fósiles raíz»; leído «Fósiles raíz»; CORRECTO; 13 bytes | ID 169: esperado «Fósiles garra»; leído «Fósiles garra»; CORRECTO; 14 bytes | ID 170: esperado «Fósiles coraza»; leído «Fósiles coraza»; CORRECTO; 15 bytes | ID 171: esperado «Fósiles cráneo»; leído «Fósiles cráneo»; CORRECTO; 15 bytes | ID 172: esperado «Fósiles tapa»; leído «Fósiles tapa»; CORRECTO; 13 bytes | ID 173: esperado «Fósiles pluma»; leído «Fósiles pluma»; CORRECTO; 14 bytes | ID 174: esperado «Fósiles mandíbula»; leído «Fósiles mandíbula»; CORRECTO; 18 bytes | ID 175: esperado «Fósiles aleta»; leído «Fósiles aleta»; CORRECTO; 14 bytes | ID 176: esperado «Ornitofósiles»; leído «Ornitofósiles»; CORRECTO; 14 bytes | ID 177: esperado «Ictiofósiles»; leído «Ictiofósiles»; CORRECTO; 13 bytes | ID 178: esperado «Dracofósiles»; leído «Dracofósiles»; CORRECTO; 13 bytes | ID 179: esperado «Plesiofósiles»; leído «Plesiofósiles»; CORRECTO; 14 bytes | ID 180: esperado «Abonos rápidos»; leído «Abonos rápidos»; CORRECTO; 15 bytes | ID 181: esperado «Abonos lentos»; leído «Abonos lentos»; CORRECTO; 14 bytes | ID 182: esperado «Abonos fijadores»; leído «Abonos fijadores»; CORRECTO; 17 bytes | ID 183: esperado «Abonos brote»; leído «Abonos brote»; CORRECTO; 13 bytes | ID 184: esperado «Abonos fértiles»; leído «Abonos fértiles»; CORRECTO; 16 bytes | ID 185: esperado «Abonos sorpresa»; leído «Abonos sorpresa»; CORRECTO; 16 bytes | ID 186: esperado «Abonos fructíferos»; leído «Abonos fructíferos»; CORRECTO; 19 bytes | ID 187: esperado «Abonos insólitos»; leído «Abonos insólitos»; CORRECTO; 17 bytes | ID 195: esperado «Trozos deseo»; leído «Trozos deseo»; CORRECTO; 13 bytes | ID 196: esperado «Ramas de galanuez»; leído «Ramas de galanuez»; CORRECTO; 18 bytes | ID 199: esperado «Cartas naranjas»; leído «Cartas naranjas»; CORRECTO; 16 bytes | ID 200: esperado «Cartas puerto»; leído «Cartas puerto»; CORRECTO; 14 bytes | ID 201: esperado «Cartas brillantes»; leído «Cartas brillantes»; CORRECTO; 18 bytes | ID 202: esperado «Cartas imán»; leído «Cartas imán»; CORRECTO; 12 bytes | ID 203: esperado «Cartas madera»; leído «Cartas madera»; CORRECTO; 14 bytes | ID 204: esperado «Cartas ola»; leído «Cartas ola»; CORRECTO; 11 bytes | ID 205: esperado «Cartas imagen»; leído «Cartas imagen»; CORRECTO; 14 bytes | ID 206: esperado «Cartas sombra»; leído «Cartas sombra»; CORRECTO; 14 bytes | ID 207: esperado «Cartas tropicales»; leído «Cartas tropicales»; CORRECTO; 18 bytes | ID 208: esperado «Cartas sueño»; leído «Cartas sueño»; CORRECTO; 13 bytes | ID 209: esperado «Cartas fabulosas»; leído «Cartas fabulosas»; CORRECTO; 17 bytes | ID 210: esperado «Cartas retro»; leído «Cartas retro»; CORRECTO; 13 bytes | ID 211: esperado «Piedras fuego»; leído «Piedras fuego»; CORRECTO; 14 bytes | ID 212: esperado «Piedras agua»; leído «Piedras agua»; CORRECTO; 13 bytes | ID 213: esperado «Piedras trueno»; leído «Piedras trueno»; CORRECTO; 15 bytes | ID 214: esperado «Piedras hoja»; leído «Piedras hoja»; CORRECTO; 13 bytes | ID 215: esperado «Piedras hielo»; leído «Piedras hielo»; CORRECTO; 14 bytes | ID 216: esperado «Piedras solares»; leído «Piedras solares»; CORRECTO; 16 bytes | ID 218: esperado «Piedras día»; leído «Piedras día»; CORRECTO; 12 bytes | ID 219: esperado «Piedras noche»; leído «Piedras noche»; CORRECTO; 14 bytes | ID 220: esperado «Piedras alba»; leído «Piedras alba»; CORRECTO; 13 bytes | ID 221: esperado «Manzanas dulces»; leído «Manzanas dulces»; CORRECTO; 16 bytes | ID 222: esperado «Manzanas ácidas»; leído «Manzanas ácidas»; CORRECTO; 16 bytes | ID 223: esperado «Teteras agrietadas»; leído «Teteras agrietadas»; CORRECTO; 19 bytes | ID 224: esperado «Teteras rotas»; leído «Teteras rotas»; CORRECTO; 14 bytes | ID 225: esperado «Brazales galanuez»; leído «Brazales galanuez»; CORRECTO; 18 bytes | ID 226: esperado «Coronas galanuez»; leído «Coronas galanuez»; CORRECTO; 17 bytes | ID 227: esperado «Escamas dragón»; leído «Escamas dragón»; CORRECTO; 15 bytes | ID 229: esperado «Protectores»; leído «Protectores»; CORRECTO; 12 bytes | ID 230: esperado «Electrificadores»; leído «Electrificadores»; CORRECTO; 17 bytes | ID 231: esperado «Magmatizadores»; leído «Magmatizadores»; CORRECTO; 15 bytes | ID 232: esperado «Discos extraños»; leído «Discos extraños»; CORRECTO; 16 bytes | ID 233: esperado «Telas terribles»; leído «Telas terribles»; CORRECTO; 16 bytes | ID 234: esperado «Escamas bellas»; leído «Escamas bellas»; CORRECTO; 15 bytes | ID 235: esperado «Dulces de nata»; leído «Dulces de nata»; CORRECTO; 15 bytes | ID 236: esperado «Saquitos fragantes»; leído «Saquitos fragantes»; CORRECTO; 19 bytes | ID 237: esperado «Piedras ovales»; leído «Piedras ovales»; CORRECTO; 15 bytes | ID 238: esperado «Confites fresa»; leído «Confites fresa»; CORRECTO; 15 bytes | ID 239: esperado «Confites corazón»; leído «Confites corazón»; CORRECTO; 17 bytes | ID 240: esperado «Confites fruto»; leído «Confites fruto»; CORRECTO; 15 bytes | ID 241: esperado «Confites trébol»; leído «Confites trébol»; CORRECTO; 16 bytes | ID 242: esperado «Confites flor»; leído «Confites flor»; CORRECTO; 14 bytes | ID 243: esperado «Confites estrella»; leído «Confites estrella»; CORRECTO; 18 bytes | ID 244: esperado «Confites lazo»; leído «Confites lazo»; CORRECTO; 14 bytes | ID 245: esperado «Piedras eternas»; leído «Piedras eternas»; CORRECTO; 16 bytes | ID 246: esperado «Néctares rojos»; leído «Néctares rojos»; CORRECTO; 15 bytes | ID 247: esperado «Néctares amarillos»; leído «Néctares amarillos»; CORRECTO; 19 bytes | ID 248: esperado «Néctares rosas»; leído «Néctares rosas»; CORRECTO; 15 bytes | ID 249: esperado «Néctares morados»; leído «Néctares morados»; CORRECTO; 17 bytes | ID 250: esperado «Tablas llama»; leído «Tablas llama»; CORRECTO; 13 bytes | ID 251: esperado «Tablas linfa»; leído «Tablas linfa»; CORRECTO; 13 bytes | ID 252: esperado «Tablas trueno»; leído «Tablas trueno»; CORRECTO; 14 bytes | ID 253: esperado «Tablas pradal»; leído «Tablas pradal»; CORRECTO; 14 bytes | ID 254: esperado «Tablas heladas»; leído «Tablas heladas»; CORRECTO; 15 bytes | ID 255: esperado «Tablas fuertes»; leído «Tablas fuertes»; CORRECTO; 15 bytes | ID 256: esperado «Tablas tóxicas»; leído «Tablas tóxicas»; CORRECTO; 15 bytes | ID 257: esperado «Tablas terrax»; leído «Tablas terrax»; CORRECTO; 14 bytes | ID 258: esperado «Tablas cielo»; leído «Tablas cielo»; CORRECTO; 13 bytes | ID 259: esperado «Tablas mentales»; leído «Tablas mentales»; CORRECTO; 16 bytes | ID 260: esperado «Tablas bicho»; leído «Tablas bicho»; CORRECTO; 13 bytes | ID 261: esperado «Tablas pétreas»; leído «Tablas pétreas»; CORRECTO; 15 bytes | ID 262: esperado «Tablas terror»; leído «Tablas terror»; CORRECTO; 14 bytes | ID 263: esperado «Tablas draco»; leído «Tablas draco»; CORRECTO; 13 bytes | ID 264: esperado «Tablas oscuras»; leído «Tablas oscuras»; CORRECTO; 15 bytes | ID 265: esperado «Tablas acero»; leído «Tablas acero»; CORRECTO; 13 bytes | ID 266: esperado «Tablas duende»; leído «Tablas duende»; CORRECTO; 14 bytes | ID 271: esperado «Discos fuego»; leído «Discos fuego»; CORRECTO; 13 bytes | ID 272: esperado «Discos agua»; leído «Discos agua»; CORRECTO; 12 bytes | ID 273: esperado «Discos elécrico»; leído «Discos elécrico»; CORRECTO; 16 bytes | ID 274: esperado «Discos planta»; leído «Discos planta»; CORRECTO; 14 bytes | ID 275: esperado «Discos hielo»; leído «Discos hielo»; CORRECTO; 13 bytes | ID 276: esperado «Discos lucha»; leído «Discos lucha»; CORRECTO; 13 bytes | ID 277: esperado «Discos veneno»; leído «Discos veneno»; CORRECTO; 14 bytes | ID 278: esperado «Discos tierra»; leído «Discos tierra»; CORRECTO; 14 bytes | ID 279: esperado «Discos volador»; leído «Discos volador»; CORRECTO; 15 bytes | ID 280: esperado «Discos psíquico»; leído «Discos psíquico»; CORRECTO; 16 bytes | ID 281: esperado «Discos bicho»; leído «Discos bicho»; CORRECTO; 13 bytes | ID 282: esperado «Discos roca»; leído «Discos roca»; CORRECTO; 12 bytes | ID 283: esperado «Discos fantasma»; leído «Discos fantasma»; CORRECTO; 16 bytes | ID 284: esperado «Discos dragón»; leído «Discos dragón»; CORRECTO; 14 bytes | ID 285: esperado «Discos siniestro»; leído «Discos siniestro»; CORRECTO; 17 bytes | ID 286: esperado «Discos acero»; leído «Discos acero»; CORRECTO; 13 bytes | ID 287: esperado «Discos hada»; leído «Discos hada»; CORRECTO; 12 bytes | ID 288: esperado «Espadas oxidadas»; leído «Espadas oxidadas»; CORRECTO; 17 bytes | ID 289: esperado «Escudos oxidados»; leído «Escudos oxidados»; CORRECTO; 17 bytes | ID 290: esperado «Orbes rojos»; leído «Orbes rojos»; CORRECTO; 12 bytes | ID 291: esperado «Orbes azules»; leído «Orbes azules»; CORRECTO; 13 bytes | ID 293: esperado «Charizarditas X»; leído «Charizarditas X»; CORRECTO; 16 bytes | ID 294: esperado «Charizarditas Y»; leído «Charizarditas Y»; CORRECTO; 16 bytes | ID 305: esperado «Mewtwonitas X»; leído «Mewtwonitas X»; CORRECTO; 14 bytes | ID 357: esperado «Normastales Z»; leído «Normastales Z»; CORRECTO; 14 bytes | ID 358: esperado «Pirostales Z»; leído «Pirostales Z»; CORRECTO; 13 bytes | ID 359: esperado «Hidrostales Z»; leído «Hidrostales Z»; CORRECTO; 14 bytes | ID 360: esperado «Electrostales Z»; leído «Electrostales Z»; CORRECTO; 16 bytes | ID 361: esperado «Fitostales Z»; leído «Fitostales Z»; CORRECTO; 13 bytes | ID 362: esperado «Criostales Z»; leído «Criostales Z»; CORRECTO; 13 bytes | ID 363: esperado «Lizastales Z»; leído «Lizastales Z»; CORRECTO; 13 bytes | ID 364: esperado «Toxistales Z»; leído «Toxistales Z»; CORRECTO; 13 bytes | ID 365: esperado «Geostales Z»; leído «Geostales Z»; CORRECTO; 12 bytes | ID 366: esperado «Aerostales Z»; leído «Aerostales Z»; CORRECTO; 13 bytes | ID 367: esperado «Psicostales Z»; leído «Psicostales Z»; CORRECTO; 14 bytes | ID 368: esperado «Insectostales Z»; leído «Insectostales Z»; CORRECTO; 16 bytes | ID 369: esperado «Litostales Z»; leído «Litostales Z»; CORRECTO; 13 bytes | ID 370: esperado «Espectrostales Z»; leído «Espectrostales Z»; CORRECTO; 17 bytes | ID 371: esperado «Dracostales Z»; leído «Dracostales Z»; CORRECTO; 14 bytes | ID 372: esperado «Nictostales Z»; leído «Nictostales Z»; CORRECTO; 14 bytes | ID 373: esperado «Metalostales Z»; leído «Metalostales Z»; CORRECTO; 15 bytes | ID 374: esperado «Feeristales Z»; leído «Feeristales Z»; CORRECTO; 14 bytes | ID 375: esperado «Pikastales Z»; leído «Pikastales Z»; CORRECTO; 13 bytes | ID 376: esperado «Eeveestales Z»; leído «Eeveestales Z»; CORRECTO; 14 bytes | ID 377: esperado «Snorlastales Z»; leído «Snorlastales Z»; CORRECTO; 15 bytes | ID 378: esperado «Mewstales Z»; leído «Mewstales Z»; CORRECTO; 12 bytes | ID 379: esperado «Dueyestales Z»; leído «Dueyestales Z»; CORRECTO; 14 bytes | ID 380: esperado «Incinostales Z»; leído «Incinostales Z»; CORRECTO; 15 bytes | ID 381: esperado «Primastales Z»; leído «Primastales Z»; CORRECTO; 14 bytes | ID 382: esperado «Lycanrostales Z»; leído «Lycanrostales Z»; CORRECTO; 16 bytes | ID 383: esperado «Mimikyustales Z»; leído «Mimikyustales Z»; CORRECTO; 16 bytes | ID 384: esperado «Kommostales Z»; leído «Kommostales Z»; CORRECTO; 14 bytes | ID 385: esperado «Tapistales Z»; leído «Tapistales Z»; CORRECTO; 13 bytes | ID 386: esperado «Solgastales Z»; leído «Solgastales Z»; CORRECTO; 14 bytes | ID 387: esperado «Lunalastales Z»; leído «Lunalastales Z»; CORRECTO; 15 bytes | ID 388: esperado «Marshastales Z»; leído «Marshastales Z»; CORRECTO; 15 bytes | ID 389: esperado «Alo-Raistales Z»; leído «Alo-Raistales Z»; CORRECTO; 16 bytes | ID 390: esperado «Ash-Pikastales Z»; leído «Ash-Pikastales Z»; CORRECTO; 17 bytes | ID 391: esperado «Ultranecrostales Z»; leído «Ultranecrostales Z»; CORRECTO; 19 bytes | ID 392: esperado «Bolas luminosas»; leído «Bolas luminosas»; CORRECTO; 16 bytes | ID 394: esperado «Huesos gruesos»; leído «Huesos gruesos»; CORRECTO; 15 bytes | ID 395: esperado «Puños suerte»; leído «Puños suerte»; CORRECTO; 13 bytes | ID 398: esperado «Escamas marinas»; leído «Escamas marinas»; CORRECTO; 16 bytes | ID 399: esperado «Dientes marinos»; leído «Dientes marinos»; CORRECTO; 16 bytes | ID 400: esperado «Rocíos bondad»; leído «Rocíos bondad»; CORRECTO; 14 bytes | ID 404: esperado «Inciensos marinos»; leído «Inciensos marinos»; CORRECTO; 18 bytes | ID 405: esperado «Inciensos suaves»; leído «Inciensos suaves»; CORRECTO; 17 bytes | ID 406: esperado «Inciensos raros»; leído «Inciensos raros»; CORRECTO; 16 bytes | ID 407: esperado «Inciensos roca»; leído «Inciensos roca»; CORRECTO; 15 bytes | ID 408: esperado «Inciensos lentos»; leído «Inciensos lentos»; CORRECTO; 17 bytes | ID 409: esperado «Inciensos acua»; leído «Inciensos acua»; CORRECTO; 15 bytes | ID 410: esperado «Inciensos florales»; leído «Inciensos florales»; CORRECTO; 19 bytes | ID 411: esperado «Inciensos duplo»; leído «Inciensos duplo»; CORRECTO; 16 bytes | ID 412: esperado «Inciensos puros»; leído «Inciensos puros»; CORRECTO; 16 bytes | ID 413: esperado «Pañuelos rojos»; leído «Pañuelos rojos»; CORRECTO; 15 bytes | ID 414: esperado «Pañuelos azules»; leído «Pañuelos azules»; CORRECTO; 16 bytes | ID 415: esperado «Pañuelos rosas»; leído «Pañuelos rosas»; CORRECTO; 15 bytes | ID 416: esperado «Pañuelos verdes»; leído «Pañuelos verdes»; CORRECTO; 16 bytes | ID 417: esperado «Pañuelos amarillos»; leído «Pañuelos amarillos»; CORRECTO; 19 bytes | ID 418: esperado «Brazales firmes»; leído «Brazales firmes»; CORRECTO; 16 bytes | ID 419: esperado «Pesas recias»; leído «Pesas recias»; CORRECTO; 13 bytes | ID 420: esperado «Brazales recios»; leído «Brazales recios»; CORRECTO; 16 bytes | ID 421: esperado «Cintos recios»; leído «Cintos recios»; CORRECTO; 14 bytes | ID 422: esperado «Lentes recias»; leído «Lentes recias»; CORRECTO; 14 bytes | ID 423: esperado «Bandas recias»; leído «Bandas recias»; CORRECTO; 14 bytes | ID 424: esperado «Franjas recias»; leído «Franjas recias»; CORRECTO; 15 bytes | ID 425: esperado «Pañuelos de seda»; leído «Pañuelos de seda»; CORRECTO; 17 bytes | ID 433: esperado «Arenas finas»; leído «Arenas finas»; CORRECTO; 13 bytes | ID 440: esperado «Gafas oscuras»; leído «Gafas oscuras»; CORRECTO; 14 bytes | ID 443: esperado «Gafas elección»; leído «Gafas elección»; CORRECTO; 15 bytes | ID 444: esperado «Bufandas elección»; leído «Bufandas elección»; CORRECTO; 18 bytes | ID 451: esperado «Semillas electro»; leído «Semillas electro»; CORRECTO; 17 bytes | ID 452: esperado «Semillas psique»; leído «Semillas psique»; CORRECTO; 16 bytes | ID 453: esperado «Semillas bruma»; leído «Semillas bruma»; CORRECTO; 15 bytes | ID 454: esperado «Semillas hierba»; leído «Semillas hierba»; CORRECTO; 16 bytes | ID 457: esperado «Musgos brillantes»; leído «Musgos brillantes»; CORRECTO; 18 bytes | ID 461: esperado «Repartir exp.»; leído «Repartir exp.»; CORRECTO; 14 bytes | ID 470: esperado «Huevos suerte»; leído «Huevos suerte»; CORRECTO; 14 bytes | ID 472: esperado «Restos»; leído «Restos»; CORRECTO; 7 bytes | ID 476: esperado «Gafas especiales»; leído «Gafas especiales»; CORRECTO; 17 bytes | ID 481: esperado «Bandas aguante»; leído «Bandas aguante»; CORRECTO; 15 bytes | ID 502: esperado «Seguros debilidad»; leído «Seguros debilidad»; CORRECTO; 18 bytes | ID 503: esperado «Chalecos asalto»; leído «Chalecos asalto»; CORRECTO; 16 bytes | ID 504: esperado «Gafas protectoras»; leído «Gafas protectoras»; CORRECTO; 18 bytes | ID 506: esperado «Cubresuelos»; leído «Cubresuelos»; CORRECTO; 12 bytes | ID 507: esperado «Paracontactos»; leído «Paracontactos»; CORRECTO; 14 bytes | ID 508: esperado «Esprays bucales»; leído «Esprays bucales»; CORRECTO; 16 bytes | ID 509: esperado «Mochilas escape»; leído «Mochilas escape»; CORRECTO; 16 bytes | ID 510: esperado «Botas gruesas»; leído «Botas gruesas»; CORRECTO; 14 bytes | ID 511: esperado «Seguros fallo»; leído «Seguros fallo»; CORRECTO; 14 bytes | ID 512: esperado «Servicios raros»; leído «Servicios raros»; CORRECTO; 16 bytes | ID 513: esperado «Parasoles multiusos»; leído «Parasoles multiusos»; CORRECTO; 20 bytes | ID 514: esperado «Bayas Ziuela»; leído «Bayas Ziuela»; CORRECTO; 13 bytes | ID 515: esperado «Bayas Atania»; leído «Bayas Atania»; CORRECTO; 13 bytes | ID 516: esperado «Bayas Meloc»; leído «Bayas Meloc»; CORRECTO; 12 bytes | ID 517: esperado «Bayas Safre»; leído «Bayas Safre»; CORRECTO; 12 bytes | ID 518: esperado «Bayas Perasi»; leído «Bayas Perasi»; CORRECTO; 13 bytes | ID 519: esperado «Bayas Zanama»; leído «Bayas Zanama»; CORRECTO; 13 bytes | ID 520: esperado «Bayas Aranja»; leído «Bayas Aranja»; CORRECTO; 13 bytes | ID 521: esperado «Bayas Caquic»; leído «Bayas Caquic»; CORRECTO; 13 bytes | ID 522: esperado «Bayas Ziuela»; leído «Bayas Ziuela»; CORRECTO; 13 bytes | ID 523: esperado «Bayas Zidra»; leído «Bayas Zidra»; CORRECTO; 12 bytes | ID 524: esperado «Bayas Higog»; leído «Bayas Higog»; CORRECTO; 12 bytes | ID 525: esperado «Bayas Wiki»; leído «Bayas Wiki»; CORRECTO; 11 bytes | ID 526: esperado «Bayas Ango»; leído «Bayas Ango»; CORRECTO; 11 bytes | ID 527: esperado «Bayas Guaya»; leído «Bayas Guaya»; CORRECTO; 12 bytes | ID 528: esperado «Bayas Pabaya»; leído «Bayas Pabaya»; CORRECTO; 13 bytes | ID 529: esperado «Bayas Latano»; leído «Bayas Latano»; CORRECTO; 13 bytes | ID 530: esperado «Bayas Oram»; leído «Bayas Oram»; CORRECTO; 11 bytes | ID 531: esperado «Bayas Nanab»; leído «Bayas Nanab»; CORRECTO; 12 bytes | ID 532: esperado «Bayas Peragu»; leído «Bayas Peragu»; CORRECTO; 13 bytes | ID 533: esperado «Bayas Pinia»; leído «Bayas Pinia»; CORRECTO; 12 bytes | ID 534: esperado «Bayas Grana»; leído «Bayas Grana»; CORRECTO; 12 bytes | ID 535: esperado «Bayas Algama»; leído «Bayas Algama»; CORRECTO; 13 bytes | ID 536: esperado «Bayas Ispero»; leído «Bayas Ispero»; CORRECTO; 13 bytes | ID 537: esperado «Bayas Meluce»; leído «Bayas Meluce»; CORRECTO; 13 bytes | ID 538: esperado «Bayas Uvav»; leído «Bayas Uvav»; CORRECTO; 11 bytes | ID 539: esperado «Bayas Tamate»; leído «Bayas Tamate»; CORRECTO; 13 bytes | ID 540: esperado «Bayas Mais»; leído «Bayas Mais»; CORRECTO; 11 bytes | ID 541: esperado «Bayas Aostan»; leído «Bayas Aostan»; CORRECTO; 13 bytes | ID 542: esperado «Bayas Rautan»; leído «Bayas Rautan»; CORRECTO; 13 bytes | ID 543: esperado «Bayas Monli»; leído «Bayas Monli»; CORRECTO; 12 bytes | ID 544: esperado «Bayas Wikano»; leído «Bayas Wikano»; CORRECTO; 13 bytes | ID 545: esperado «Bayas Plama»; leído «Bayas Plama»; CORRECTO; 12 bytes | ID 546: esperado «Bayas Sambia»; leído «Bayas Sambia»; CORRECTO; 13 bytes | ID 547: esperado «Bayas Rudion»; leído «Bayas Rudion»; CORRECTO; 13 bytes | ID 548: esperado «Bayas Andano»; leído «Bayas Andano»; CORRECTO; 13 bytes | ID 549: esperado «Bayas Chilan»; leído «Bayas Chilan»; CORRECTO; 13 bytes | ID 550: esperado «Bayas Caoca»; leído «Bayas Caoca»; CORRECTO; 12 bytes | ID 551: esperado «Bayas Pasio»; leído «Bayas Pasio»; CORRECTO; 12 bytes | ID 552: esperado «Bayas Gualot»; leído «Bayas Gualot»; CORRECTO; 13 bytes | ID 553: esperado «Bayas Tamar»; leído «Bayas Tamar»; CORRECTO; 12 bytes | ID 554: esperado «Bayas Rimoya»; leído «Bayas Rimoya»; CORRECTO; 13 bytes | ID 555: esperado «Bayas Pomaro»; leído «Bayas Pomaro»; CORRECTO; 13 bytes | ID 556: esperado «Bayas Kebia»; leído «Bayas Kebia»; CORRECTO; 12 bytes | ID 557: esperado «Bayas Acardo»; leído «Bayas Acardo»; CORRECTO; 13 bytes | ID 558: esperado «Bayas Kouba»; leído «Bayas Kouba»; CORRECTO; 12 bytes | ID 559: esperado «Bayas Payapa»; leído «Bayas Payapa»; CORRECTO; 13 bytes | ID 560: esperado «Bayas Yecana»; leído «Bayas Yecana»; CORRECTO; 13 bytes | ID 561: esperado «Bayas Alcho»; leído «Bayas Alcho»; CORRECTO; 12 bytes | ID 562: esperado «Bayas Drasi»; leído «Bayas Drasi»; CORRECTO; 12 bytes | ID 563: esperado «Bayas Anjiro»; leído «Bayas Anjiro»; CORRECTO; 13 bytes | ID 564: esperado «Bayas Dillo»; leído «Bayas Dillo»; CORRECTO; 12 bytes | ID 565: esperado «Bayas Baribá»; leído «Bayas Baribá»; CORRECTO; 13 bytes | ID 566: esperado «Bayas Hibis»; leído «Bayas Hibis»; CORRECTO; 12 bytes | ID 567: esperado «Bayas Lichi»; leído «Bayas Lichi»; CORRECTO; 12 bytes | ID 568: esperado «Bayas Gonlan»; leído «Bayas Gonlan»; CORRECTO; 13 bytes | ID 569: esperado «Bayas Aslac»; leído «Bayas Aslac»; CORRECTO; 12 bytes | ID 570: esperado «Bayas Yapati»; leído «Bayas Yapati»; CORRECTO; 13 bytes | ID 571: esperado «Bayas Aricoc»; leído «Bayas Aricoc»; CORRECTO; 13 bytes | ID 572: esperado «Bayas Zonlan»; leído «Bayas Zonlan»; CORRECTO; 13 bytes | ID 573: esperado «Bayas Arabol»; leído «Bayas Arabol»; CORRECTO; 13 bytes | ID 574: esperado «Bayas Enigma»; leído «Bayas Enigma»; CORRECTO; 13 bytes | ID 575: esperado «Bayas Lagro»; leído «Bayas Lagro»; CORRECTO; 12 bytes | ID 576: esperado «Bayas Chiri»; leído «Bayas Chiri»; CORRECTO; 12 bytes | ID 577: esperado «Bayas Jaboca»; leído «Bayas Jaboca»; CORRECTO; 13 bytes | ID 578: esperado «Bayas Magua»; leído «Bayas Magua»; CORRECTO; 12 bytes | ID 579: esperado «Bayas Biglia»; leído «Bayas Biglia»; CORRECTO; 13 bytes | ID 580: esperado «Bayas Maranga»; leído «Bayas Maranga»; CORRECTO; 14 bytes | ID 581: esperado «Bayas Enigma»; leído «Bayas Enigma»; CORRECTO; 13 bytes | ID 888: esperado «Cápsulas habilidad»; leído «Cápsulas habilidad»; CORRECTO; 19 bytes | ID 889: esperado «Amuletos puros»; leído «Amuletos puros»; CORRECTO; 15 bytes | ID 890: esperado «Guantes de boxeo»; leído «Guantes de boxeo»; CORRECTO; 17 bytes | ID 891: esperado «Capas furtivas»; leído «Capas furtivas»; CORRECTO; 15 bytes | ID 892: esperado «Dados trucados»; leído «Dados trucados»; CORRECTO; 15 bytes | ID 893: esperado «Armaduras auspicio»; leído «Armaduras auspicio»; CORRECTO; 19 bytes | ID 894: esperado «Energías pot.»; leído «Energías pot.»; CORRECTO; 14 bytes | ID 895: esperado «Bambúes grandes»; leído «Bambúes grandes»; CORRECTO; 16 bytes | ID 896: esperado «Monedas Gimmighoul»; leído «Monedas Gimmighoul»; CORRECTO; 19 bytes | ID 897: esperado «Distintivo de líder»; leído «Distintivo de líder»; CORRECTO; 20 bytes | ID 898: esperado «Armaduras malditas»; leído «Armaduras malditas»; CORRECTO; 19 bytes | ID 899: esperado «Hierbas copia»; leído «Hierbas copia»; CORRECTO; 14 bytes | ID 903: esperado «Bambúes pequeños»; leído «Bambúes pequeños»; CORRECTO; 17 bytes | ID 904: esperado «Teralitos bicho»; leído «Teralitos bicho»; CORRECTO; 16 bytes | ID 905: esperado «Teralitos siniestro»; leído «Teralitos siniestro»; CORRECTO; 20 bytes | ID 906: esperado «Teralitos dragón»; leído «Teralitos dragón»; CORRECTO; 17 bytes | ID 907: esperado «Teralitos eléctrico»; leído «Teralitos eléctrico»; CORRECTO; 20 bytes | ID 908: esperado «Teralitos hada»; leído «Teralitos hada»; CORRECTO; 15 bytes | ID 909: esperado «Teralitos lucha»; leído «Teralitos lucha»; CORRECTO; 16 bytes | ID 910: esperado «Teralitos fuego»; leído «Teralitos fuego»; CORRECTO; 16 bytes | ID 911: esperado «Teralitos volador»; leído «Teralitos volador»; CORRECTO; 18 bytes | ID 912: esperado «Teralitos fantasma»; leído «Teralitos fantasma»; CORRECTO; 19 bytes | ID 913: esperado «Teralitos planta»; leído «Teralitos planta»; CORRECTO; 17 bytes | ID 914: esperado «Teralitos tierra»; leído «Teralitos tierra»; CORRECTO; 17 bytes | ID 915: esperado «Teralitos hielo»; leído «Teralitos hielo»; CORRECTO; 16 bytes | ID 916: esperado «Teralitos normal»; leído «Teralitos normal»; CORRECTO; 17 bytes | ID 917: esperado «Teralitos veneno»; leído «Teralitos veneno»; CORRECTO; 17 bytes | ID 918: esperado «Teralitos psíquico»; leído «Teralitos psíquico»; CORRECTO; 19 bytes | ID 919: esperado «Teralitos roca»; leído «Teralitos roca»; CORRECTO; 15 bytes | ID 920: esperado «Teralitos acero»; leído «Teralitos acero»; CORRECTO; 16 bytes | ID 921: esperado «Teralitos agua»; leído «Teralitos agua»; CORRECTO; 15 bytes | ID 925: esperado «Minerales negros»; leído «Minerales negros»; CORRECTO; 17 bytes | ID 926: esperado «Cordones unión»; leído «Cordones unión»; CORRECTO; 15 bytes | ID 927: esperado «Bloques de turba»; leído «Bloques de turba»; CORRECTO; 17 bytes | ID 928: esperado «Genes locos»; leído «Genes locos»; CORRECTO; 12 bytes | ID 929: esperado «Plumas feéricas»; leído «Plumas feéricas»; CORRECTO; 16 bytes | ID 930: esperado «Manzanas melosas»; leído «Manzanas melosas»; CORRECTO; 17 bytes | ID 931: esperado «Cuencos mediocres»; leído «Cuencos mediocres»; CORRECTO; 18 bytes | ID 932: esperado «Cuencos exquisitos»; leído «Cuencos exquisitos»; CORRECTO; 19 bytes | ID 933: esperado «Máscaras cimiento»; leído «Máscaras cimiento»; CORRECTO; 18 bytes | ID 934: esperado «Máscaras fuente»; leído «Máscaras fuente»; CORRECTO; 16 bytes | ID 935: esperado «Máscaras horno»; leído «Máscaras horno»; CORRECTO; 15 bytes | ID 936: esperado «Mochis vigor»; leído «Mochis vigor»; CORRECTO; 13 bytes | ID 937: esperado «Mochis músculo»; leído «Mochis músculo»; CORRECTO; 15 bytes | ID 938: esperado «Mochis aguante»; leído «Mochis aguante»; CORRECTO; 15 bytes | ID 939: esperado «Mochis intelecto»; leído «Mochis intelecto»; CORRECTO; 17 bytes | ID 940: esperado «Mochis mente»; leído «Mochis mente»; CORRECTO; 13 bytes | ID 941: esperado «Mochis ímpetu»; leído «Mochis ímpetu»; CORRECTO; 14 bytes | ID 942: esperado «Mochis reinicio»; leído «Mochis reinicio»; CORRECTO; 16 bytes | ID 944: esperado «Metales compuestos»; leído «Metales compuestos»; CORRECTO; 19 bytes | ID 945: esperado «Teralitos astrales»; leído «Teralitos astrales»; CORRECTO; 19 bytes | ID 946: esperado «Bizcochos Jubileo»; leído «Bizcochos Jubileo»; CORRECTO; 18 bytes | ID 947: esperado «Remedies»; leído «Remedies»; CORRECTO; 9 bytes | ID 948: esperado «Fine Remedies»; leído «Fine Remedies»; CORRECTO; 14 bytes | ID 949: esperado «Superb Remedies»; leído «Superb Remedies»; CORRECTO; 16 bytes | ID 950: esperado «Grageas evasivas»; leído «Grageas evasivas»; CORRECTO; 17 bytes | ID 951: esperado «Grageas defensivas»; leído «Grageas defensivas»; CORRECTO; 19 bytes | ID 952: esperado «Grageas ofensivas»; leído «Grageas ofensivas»; CORRECTO; 18 bytes | ID 953: esperado «Grageas multi»; leído «Grageas multi»; CORRECTO; 14 bytes | ID 954: esperado «Aperitivos elección»; leído «Aperitivos elección»; CORRECTO; 20 bytes | ID 955: esperado «Bocaditos inversión»; leído «Bocaditos inversión»; CORRECTO; 20 bytes | ID 956: esperado «Rábanos sazonados»; leído «Rábanos sazonados»; CORRECTO; 18 bytes | ID 959: esperado «Perlas arcoíris»; leído «Perlas arcoíris»; CORRECTO; 16 bytes
+Descripciones españolas escritas: 241 (incluye 7 adaptaciones manuales)
+Descripciones omitidas porque el inglés no coincide: 481
+Descripciones no disponibles en la fuente española: 0
+Nombres TM/HM cambiados a MT/MO: 238
+MT/MO que conservan descripciones provisionales: 230
+Objetos no encontrados en los catálogos: 0
+Avisos técnicos reales: 1
+Descripciones verificadas tras escribir: 241
+Revisiones semánticas pendientes: 1
+Espacio libre utilizado: 0x1F33A98–0x1F367B8
+
+La unión se ha hecho por el nombre inglés del objeto, no por el ID físico.
+Las descripciones solo se sustituyen cuando coincide el texto inglés de referencia o existe una regla manual específica. Los objetos no reconocidos y los textos no verificables permanecen intactos.
+
+Objetos sin coincidencia:
+
+
+Avisos técnicos:
+ID físico 852: nombre no decodificable; se deja intacto.
+
+Vista previa:
+ID 1: Poké Ball -> Poké Ball
+Descripción española enlazada
+Herramienta para
+capturar Pokémon
+salvajes.
+
+ID 2: Great Ball -> Super Ball
+Descripción española enlazada
+Buena para atrapar
+Pokémon con mayor
+índice de captura.
+
+ID 3: Ultra Ball -> Ultra Ball
+Descripción española enlazada
+Mejor para atrapar
+Pokémon con mayor
+índice de captura.
+
+ID 4: Master Ball -> Master Ball
+Descripción española enlazada
+La mejor para
+atrapar Pokémon
+sin fallar.
+
+ID 5: Premier Ball -> Honor Ball
+Descripción española enlazada
+Rara, creada en
+conmemoración de
+algún evento.
+
+ID 6: Heal Ball -> Sana Ball
+Descripción española enlazada
+Una Poké Ball que
+cura al Pokémon
+atrapado.
+
+ID 7: Net Ball -> Malla Ball
+Descripción española enlazada
+Funciona bien
+con Pokémon de
+tipo Agua y Bicho.
+
+ID 8: Nest Ball -> Nido Ball
+Descripción española enlazada
+Una Poké Ball que
+funciona mejor con
+Pokémon más débiles.
+
+ID 9: Dive Ball -> Buceo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 10: Dusk Ball -> Ocaso Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 11: Timer Ball -> Turno Ball
+Descripción española enlazada
+Aumenta efectividad
+con el paso de los
+turnos.
+
+ID 12: Quick Ball -> Veloz Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 13: Repeat Ball -> Acopio Ball
+Descripción española enlazada
+Funciona mejor si
+ya habías capturado
+a ese Pokémon.
+
+ID 14: Luxury Ball -> Lujo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 15: Level Ball -> Nivel Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 16: Lure Ball -> Cebo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 17: Moon Ball -> Luna Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 18: Friend Ball -> Amigo Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 19: Love Ball -> Amor Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 20: Fast Ball -> Rapid Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 21: Heavy Ball -> Peso Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 22: Dream Ball -> Ensueño Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 23: Safari Ball -> Safari Ball
+Descripción española enlazada
+Poké Ball especial
+de la Zona Safari.
+No se usa fuera.
+
+ID 24: Sport Ball -> Competi Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 25: Park Ball -> Parque Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 26: Beast Ball -> Ente Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 27: Cherish Ball -> Gloria Ball
+Texto inglés distinto; se deja intacta
+
+
+ID 28: Potion -> Poción
+Descripción española enlazada
+Restaura PS de
+un Pokémon en
+20 puntos.
+
+ID 29: Super Potion -> Superpoción
+Texto inglés distinto; se deja intacta
+
+
+ID 30: Hyper Potion -> Hiperpoción
+Texto inglés distinto; se deja intacta
+
+
+ID 31: Max Potion -> Poción máxima
+Descripción española enlazada
+Restaura totalmente
+PS de un Pokémon.
+
+ID 32: Full Restore -> Restaurar todo
+Descripción española enlazada
+Restaura totalmente
+los PS y el estado de
+un Pokémon.
+
+ID 33: Revive -> Revivir
+Descripción española enlazada
+Revive a un Pokémon
+derrotado con 50% de
+sus PS.
+
+ID 34: Max Revive -> Revivir máximo
+Descripción española enlazada
+Revive a un Pokémon
+debilitado con todos
+sus PS.
+
+ID 35: Fresh Water -> Agua fresca
+Texto inglés distinto; se deja intacta
+
+
+ID 36: Soda Pop -> Refresco
+Texto inglés distinto; se deja intacta
+
+
+ID 37: Lemonade -> Limonada
+Texto inglés distinto; se deja intacta
+
+
+ID 38: Moomoo Milk -> Leche Mu-mu
+Descripción española enlazada
+Una leche nutritiva
+que restaura PS en
+100 puntos.
+
+ID 39: Energy Powder -> Polvo energía
+Texto inglés distinto; se deja intacta
+
+
+ID 40: Energy Root -> Raíz energía
+Texto inglés distinto; se deja intacta
+
+
+ID 41: Heal Powder -> Polvo curación
+Descripción española enlazada
+Un polvo amargo que
+cura todos los
+problemas de estado.
+
+ID 42: Revival Herb -> Hierba revivir
+Descripción española enlazada
+Hierba muy amarga
+que revive a un
+Pokémon derrotado.
+
+ID 43: Antidote -> Antídoto
+Descripción española enlazada
+Cura a un Pokémon
+envenenado.
+
+ID 44: Paralyze Heal -> Antiparalizador
+Descripción española enlazada
+Cura a un Pokémon
+paralizado.
+
+ID 45: Burn Heal -> Antiquemar
+Descripción española enlazada
+Cura al Pokémon
+de una quemadura.
+
+ID 46: Ice Heal -> Antihielo
+Texto inglés distinto; se deja intacta
+
+
+ID 47: Awakening -> Despertar
+Descripción española enlazada
+Despierta al Pokémon
+dormido.
+
+ID 48: Full Heal -> Cura total
+Descripción española enlazada
+Cura todos los
+problemas de estado
+de un Pokémon.
+
+ID 49: Ether -> Éter
+Descripción española enlazada
+Restaura los PP de
+un movimiento en 10.
+
+ID 50: Max Ether -> Éter máximo
+Descripción española enlazada
+Restaura al 100% los
+PP de un ataque.
+
+ID 51: Elixir -> Elixir
+Descripción española enlazada
+Restaura los PP de
+todos los ataques
+en 10.
+
+ID 52: Max Elixir -> Elixir máximo
+Descripción española enlazada
+Restaura al 100% los
+PP de ataques de
+un Pokémon.
+
+ID 53: Berry Juice -> Zumo de baya
+Descripción española enlazada
+Un jugo 100% puro
+que restaura PS en
+20 puntos.
+
+ID 54: Sacred Ash -> Ceniza sagrada
+Descripción española enlazada
+Revive y restaura
+completamente a
+todos los Pokémon.
+
+ID 55: Sweet Heart -> Corazón dulce
+Descripción española enlazada
+Dulce de chocolate
+que restaura PS en
+20 puntos.
+
+ID 56: Max Honey -> Maxipanal
+Descripción española enlazada
+Revive a un Pokémon
+debilitado con todos
+sus PS.
+
+ID 57: Pewter Crunchies -> Rokikos
+Texto inglés distinto; se deja intacta
+
+
+ID 58: Rage Candy Bar -> Caramelo furia
+Texto inglés distinto; se deja intacta
+
+
+ID 59: Lava Cookie -> Galleta lava
+Descripción española enlazada
+Especialidad local
+que cura todos los
+problemas de estado.
+
+ID 60: Old Gateau -> Barrita plus
+Texto inglés distinto; se deja intacta
+
+
+ID 61: Casteliacone -> Porcehelado
+Texto inglés distinto; se deja intacta
+
+
+ID 62: Lumiose Galette -> Crepe Luminalia
+Texto inglés distinto; se deja intacta
+
+
+ID 63: Shalour Sable -> Galleta Yantra
+Texto inglés distinto; se deja intacta
+
+
+ID 64: Big Malasada -> Malasada maxi
+Texto inglés distinto; se deja intacta
+
+
+ID 65: HP Up -> Más PS
+Descripción española enlazada
+Aumenta PS base de
+un Pokémon.
+
+ID 66: Protein -> Proteína
+Descripción española enlazada
+Aumenta Ataque base
+de un Pokémon.
+
+ID 67: Iron -> Hierro
+Descripción española enlazada
+Aumenta Defensa
+base de un Pokémon.
+
+ID 68: Calcium -> Calcio
+Descripción española enlazada
+Sube Ataque Especial
+base de un Pokémon.
+
+ID 69: Zinc -> Zinc
+Descripción española enlazada
+Sube Defensa
+Especial base
+de un Pokémon.
+
+ID 70: Carbos -> Carburante
+Descripción española enlazada
+Sube Velocidad base
+de un Pokémon.
+
+ID 71: PP Up -> Más PP
+Descripción española enlazada
+Aumenta máximo de
+los PP de un ataque.
+
+ID 72: PP Max -> PP máximos
+Descripción española enlazada
+Aumenta los PP de un
+movimiento al máximo.
+
+ID 73: Health Feather -> Pluma vigor
+Texto inglés distinto; se deja intacta
+
+
+ID 74: Muscle Feather -> Pluma músculo
+Texto inglés distinto; se deja intacta
+
+
+ID 75: Resist Feather -> Pluma aguante
+Texto inglés distinto; se deja intacta
+
+
+ID 76: Genius Feather -> Pluma intelecto
+Texto inglés distinto; se deja intacta
+
+
+ID 77: Clever Feather -> Pluma mente
+Texto inglés distinto; se deja intacta
+
+
+ID 78: Swift Feather -> Pluma ímpetu
+Texto inglés distinto; se deja intacta
+
+
+ID 79: Ability Capsule -> Cápsula habilidad
+Texto inglés distinto; se deja intacta
+
+
+ID 80: Ability Patch -> Parche habilidad
+Texto inglés distinto; se deja intacta
+
+
+ID 81: Lonely Mint -> Menta huraña
+Texto inglés distinto; se deja intacta
+
+
+ID 82: Adamant Mint -> Menta firme
+Texto inglés distinto; se deja intacta
+
+
+ID 83: Naughty Mint -> Menta pícara
+Texto inglés distinto; se deja intacta
+
+
+ID 84: Brave Mint -> Menta audaz
+Texto inglés distinto; se deja intacta
+
+
+ID 85: Bold Mint -> Menta osada
+Texto inglés distinto; se deja intacta
+
+
+ID 86: Impish Mint -> Menta agitada
+Texto inglés distinto; se deja intacta
+
+
+ID 87: Lax Mint -> Menta floja
+Texto inglés distinto; se deja intacta
+
+
+ID 88: Relaxed Mint -> Menta relajada
+Texto inglés distinto; se deja intacta
+
+
+ID 89: Modest Mint -> Menta modesta
+Texto inglés distinto; se deja intacta
+
+
+ID 90: Mild Mint -> Menta afable
+Texto inglés distinto; se deja intacta
+
+
+ID 91: Rash Mint -> Menta alocada
+Texto inglés distinto; se deja intacta
+
+
+ID 92: Quiet Mint -> Menta mansa
+Texto inglés distinto; se deja intacta
+
+
+ID 93: Calm Mint -> Menta serena
+Texto inglés distinto; se deja intacta
+
+
+ID 94: Gentle Mint -> Menta amable
+Texto inglés distinto; se deja intacta
+
+
+ID 95: Careful Mint -> Menta cauta
+Texto inglés distinto; se deja intacta
+
+
+ID 96: Sassy Mint -> Menta grosera
+Texto inglés distinto; se deja intacta
+
+
+ID 97: Timid Mint -> Menta miedosa
+Texto inglés distinto; se deja intacta
+
+
+ID 98: Hasty Mint -> Menta activa
+Texto inglés distinto; se deja intacta
+
+
+ID 99: Jolly Mint -> Menta alegre
+Texto inglés distinto; se deja intacta
+
+
+ID 100: Naive Mint -> Menta ingenua
+Texto inglés distinto; se deja intacta
+
+
+ID 101: Serious Mint -> Menta seria
+Texto inglés distinto; se deja intacta
+
+
+ID 102: Rare Candy -> Caramelo raro
+Descripción española enlazada
+Aumenta el nivel
+de un Pokémon.
+
+ID 103: Exp. Candy XS -> Caramelo exp. XS
+Texto inglés distinto; se deja intacta
+
+
+ID 104: Exp. Candy S -> Caramelo exp. S
+Texto inglés distinto; se deja intacta
+
+
+ID 105: Exp. Candy M -> Caramelo exp. M
+Texto inglés distinto; se deja intacta
+
+
+ID 106: Exp. Candy L -> Caramelo exp. L
+Texto inglés distinto; se deja intacta
+
+
+ID 107: Exp. Candy XL -> Caramelo exp. XL
+Texto inglés distinto; se deja intacta
+
+
+ID 108: Dynamax Candy -> Caramelo Dinamax
+Descripción española enlazada
+Aumenta en uno el nivel Dinamax de un Pokémon.
+
+ID 109: Blue Flute -> Flauta azul
+Descripción española enlazada
+Una flauta de vidrio
+que despierta a los
+Pokémon dormidos.
+
+ID 110: Yellow Flute -> Flauta amarilla
+Descripción española enlazada
+Una flauta de vidrio
+que cura confusión
+de los Pokémon.
+
+ID 111: Red Flute -> Flauta roja
+Descripción española enlazada
+Una flauta de vidrio
+que cura atracción
+de los Pokémon.
+
+ID 112: Black Flute -> Flauta negra
+Descripción española enlazada
+Una flauta de vidrio
+que ahuyenta a los
+Pokémon salvajes.
+
+ID 113: White Flute -> Flauta blanca
+Descripción española enlazada
+Una flauta de vidrio
+que atrae a los
+Pokémon salvajes.
+
+ID 114: Repel -> Repelente
+Descripción española enlazada
+Repele Pokémon
+salvajes débiles por
+100 pasos.
+
+ID 115: Super Repel -> Superrepelente
+Descripción española enlazada
+Repele Pokémon
+salvajes débiles por
+200 pasos.
+
+ID 116: Max Repel -> Repelente máximo
+Descripción española enlazada
+Repele Pokémon
+salvajes débiles por
+250 pasos.
+
+ID 117: Lure -> Colonia
+Descripción española enlazada
+Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 100 pasos.
+
+ID 118: Super Lure -> Supercolonia
+Descripción española enlazada
+Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 200 pasos.
+
+ID 119: Max Lure -> Colonia máxima
+Descripción española enlazada
+Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 250 pasos.
+
+ID 120: Escape Rope -> Cuerda huida
+Descripción española enlazada
+Úsala para escapar
+instantáneamente de
+cuevas o calabozos.
+
+ID 121: X Attack -> Ataque X
+Texto inglés distinto; se deja intacta
+
+
+ID 122: X Defense -> Defensa X
+Texto inglés distinto; se deja intacta
+
+
+ID 123: X Sp. Atk -> Ataque Especial X
+Texto inglés distinto; se deja intacta
+
+
+ID 124: X Sp. Def -> Defensa Especial X
+Texto inglés distinto; se deja intacta
+
+
+ID 125: X Speed -> Velocidad X
+Texto inglés distinto; se deja intacta
+
+
+ID 126: X Accuracy -> Precisión X
+Texto inglés distinto; se deja intacta
+
+
+ID 127: Dire Hit -> Crítico X
+Descripción española enlazada
+Aumenta ratio de
+críticos durante
+una batalla.
+
+ID 128: Guard Spec. -> Guardia especial
+Texto inglés distinto; se deja intacta
+
+
+ID 129: Poké Doll -> Pokémuñeco
+Descripción española enlazada
+Usar para huir de
+cualquier batalla con
+un Pokémon salvaje.
+
+ID 130: Fluffy Tail -> Cola Skitty
+Descripción española enlazada
+Usar para huir de
+cualquier batalla con
+un Pokémon salvaje.
+
+ID 131: Poké Toy -> Pokéseñuelo
+Descripción española enlazada
+Usar para huir de
+cualquier batalla con
+un Pokémon salvaje.
+
+ID 132: Max Mushrooms -> Maxiseta
+Texto inglés distinto; se deja intacta
+
+
+ID 133: Bottle Cap -> Chapa plateada
+Descripción española enlazada
+Aumenta una estadística de un Pokémon al 100, como si tuviera 31 IV.
+
+ID 134: Gold Bottle Cap -> Chapa dorada
+Descripción española enlazada
+Aumenta las estadísticas de un Pokémon al 100, como si tuviera 31 IV.
+
+ID 135: Nugget -> Pepita
+Descripción española enlazada
+Una pepita de oro
+puro. Se puede vender
+a un alto precio.
+
+ID 136: Big Nugget -> Maxipepita
+Texto inglés distinto; se deja intacta
+
+
+ID 137: Tiny Mushroom -> Miniseta
+Descripción española enlazada
+Una seta común
+que se vendería
+a un precio bajo.
+
+ID 138: Big Mushroom -> Seta grande
+Descripción española enlazada
+Un hongo raro que
+se vendería a un
+precio alto.
+
+ID 139: Balm Mushroom -> Seta aroma
+Texto inglés distinto; se deja intacta
+
+
+ID 140: Pearl -> Perla
+Descripción española enlazada
+Una hermosa perla
+que se vendería
+a un precio bajo.
+
+ID 141: Big Pearl -> Perla grande
+Descripción española enlazada
+Hermosa perla grande
+que se vendería
+a un precio alto.
+
+ID 142: Pearl String -> Sarta de perlas
+Descripción española enlazada
+Sarta de perlas de gran tamaño que se venden a un precio elevado.
+
+ID 143: Shiny Dust -> Polvo irisado
+Descripción española enlazada (adaptación para objeto exclusivo del hack)
+Polvo brillante que se puede utilizar con un Pokémon.
+
+ID 144: Star Piece -> Pieza estelar
+Descripción española enlazada
+Un fragmento de gema
+roja. Se vendería a
+un precio muy alto.
+
+ID 145: Comet Shard -> Fragmento cometa
+Texto inglés distinto; se deja intacta
+
+
+ID 146: Shoal Salt -> Sal cardumen
+Descripción española enlazada
+Sal obtenida de
+lo profundo de la
+Cueva Cardumen.
+
+ID 147: Shoal Shell -> Concha cardumen
+Descripción española enlazada
+Una concha obtenida
+de lo profundo de
+la Cueva Cardumen.
+
+ID 148: Red Shard -> Parte roja
+Descripción española enlazada
+Están muy cotizadas
+tanto en el mercado
+como por buscatesoros.
+
+ID 149: Blue Shard -> Parte azul
+Descripción española enlazada
+Están muy cotizadas
+tanto en el mercado
+como por buscatesoros.
+
+ID 150: Yellow Shard -> Parte amarilla
+Descripción española enlazada
+Están muy cotizadas
+tanto en el mercado
+como por buscatesoros.
+
+ID 151: Green Shard -> Parte verde
+Descripción española enlazada
+Un fragmento de un
+objeto antiguo. Se
+puede vender a bajo precio.
+
+ID 152: Heart Scale -> Escama corazón
+Descripción española enlazada
+Escama preciosa
+muy codiciada entre
+los coleccionistas.
+
+ID 153: Honey -> Miel
+Texto inglés distinto; se deja intacta
+
+
+ID 154: Rare Bone -> Hueso raro
+Texto inglés distinto; se deja intacta
+
+
+ID 155: Odd Keystone -> Piedra espíritu
+Texto inglés distinto; se deja intacta
+
+
+ID 156: Pretty Feather -> Pluma bella
+Texto inglés distinto; se deja intacta
+
+
+ID 157: Relic Copper -> Real de cobre
+Texto inglés distinto; se deja intacta
+
+
+ID 158: Relic Silver -> Real de plata
+Texto inglés distinto; se deja intacta
+
+
+ID 159: Relic Gold -> Real de oro
+Texto inglés distinto; se deja intacta
+
+
+ID 160: Relic Vase -> Ánfora antigua
+Texto inglés distinto; se deja intacta
+
+
+ID 161: Relic Band -> Brazal antiguo
+Texto inglés distinto; se deja intacta
+
+
+ID 162: Relic Statue -> Efigie antigua
+Texto inglés distinto; se deja intacta
+
+
+ID 163: Relic Crown -> Corona antigua
+Texto inglés distinto; se deja intacta
+
+
+ID 164: Strange Souvenir -> Estatuilla rara
+Descripción española enlazada
+Un adorno que
+representa a un Pokémon
+de Alola.
+
+ID 165: Helix Fossil -> Fósil hélix
+Descripción española enlazada
+Un fragmento de una
+concha de un antiguo
+Pokémon marino.
+
+ID 166: Dome Fossil -> Fósil domo
+Descripción española enlazada
+Un fragmento de una
+concha de un antiguo
+Pokémon marino.
+
+ID 167: Old Amber -> Ámbar viejo
+Descripción española enlazada
+Una piedra que contiene
+los genes de un antiguo
+Pokémon.
+
+ID 168: Root Fossil -> Fósil raíz
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+habitante del fondo marino.
+
+ID 169: Claw Fossil -> Fósil garra
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+habitante del fondo marino.
+
+ID 170: Armor Fossil -> Fósil coraza
+Texto inglés distinto; se deja intacta
+
+
+ID 171: Skull Fossil -> Fósil cráneo
+Texto inglés distinto; se deja intacta
+
+
+ID 172: Cover Fossil -> Fósil tapa
+Texto inglés distinto; se deja intacta
+
+
+ID 173: Plume Fossil -> Fósil pluma
+Texto inglés distinto; se deja intacta
+
+
+ID 174: Jaw Fossil -> Fósil mandíbula
+Texto inglés distinto; se deja intacta
+
+
+ID 175: Sail Fossil -> Fósil aleta
+Texto inglés distinto; se deja intacta
+
+
+ID 176: Fossilized Bird -> Ornitofósil
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo que
+volaba por el cielo.
+
+ID 177: Fossilized Fish -> Ictiofósil
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+que vivía en el mar.
+
+ID 178: Fossilized Drake -> Dracofósil
+Descripción española enlazada
+Un fósil de un Pokémon
+antiguo que vagaba por
+la tierra.
+
+ID 179: Fossilized Dino -> Plesiofósil
+Descripción española enlazada
+Un fósil de un
+Pokémon antiguo
+que vivía en el mar.
+
+ID 180: Growth Mulch -> Abono rápido
+Texto inglés distinto; se deja intacta
+
+
+ID 181: Damp Mulch -> Abono lento
+Texto inglés distinto; se deja intacta
+
+
+ID 182: Stable Mulch -> Abono fijador
+Texto inglés distinto; se deja intacta
+
+
+ID 183: Gooey Mulch -> Abono brote
+Texto inglés distinto; se deja intacta
+
+
+ID 184: Rich Mulch -> Abono fértil
+Texto inglés distinto; se deja intacta
+
+
+ID 185: Surprise Mulch -> Abono sorpresa
+Texto inglés distinto; se deja intacta
+
+
+ID 186: Boost Mulch -> Abono fructífero
+Texto inglés distinto; se deja intacta
+
+
+ID 187: Amaze Mulch -> Abono insólito
+Texto inglés distinto; se deja intacta
+
+
+ID 188: Red Apricorn -> Bonguri rojo
+Descripción española enlazada
+Un Bonguri rojo.
+Te asalta con su
+olor.
+
+ID 189: Blue Apricorn -> Bonguri azul
+Descripción española enlazada
+Un Bonguri azul.
+Huele un poco
+a hierba.
+
+ID 190: Yellow Apricorn -> Bonguri amarillo
+Texto inglés distinto; se deja intacta
+
+
+ID 191: Green Apricorn -> Bonguri verde
+Texto inglés distinto; se deja intacta
+
+
+ID 192: Pink Apricorn -> Bonguri rosa
+Descripción española enlazada
+Un Bonguri rosa.
+Tiene un aroma
+agradable y dulce.
+
+ID 193: White Apricorn -> Bonguri blanco
+Descripción española enlazada
+Un Bonguri blanco.
+No huele a nada.
+
+ID 194: Black Apricorn -> Bonguri negro
+Texto inglés distinto; se deja intacta
+
+
+ID 195: Wishing Piece -> Trozo deseo
+Texto inglés distinto; se deja intacta
+
+
+ID 196: Galarica Twig -> Rama de galanuez
+Texto inglés distinto; se deja intacta
+
+
+ID 197: Armorite Ore -> Duralium
+Texto inglés distinto; se deja intacta
+
+
+ID 198: Dynite Ore -> Maxinium
+Texto inglés distinto; se deja intacta
+
+
+ID 199: Orange Mail -> Carta naranja
+Descripción española enlazada
+Tiene la imagen de
+Zigzagoon.
+
+ID 200: Harbor Mail -> Carta puerto
+Descripción española enlazada
+Tiene la imagen de
+Wingull.
+
+ID 201: Glitter Mail -> Carta brillante
+Descripción española enlazada
+Tiene la imagen de
+Pikachu.
+
+ID 202: Mech Mail -> Carta imán
+Descripción española enlazada
+Tiene la imagen de
+Magnemite.
+
+ID 203: Wood Mail -> Carta madera
+Descripción española enlazada
+Tiene la imagen de
+Slakoth.
+
+ID 204: Wave Mail -> Carta ola
+Descripción española enlazada
+Tiene la imagen de
+Wailmer.
+
+ID 205: Bead Mail -> Carta imagen
+Descripción española enlazada
+Carta con un
+dibujo del Pokémon
+que lo sostiene.
+
+ID 206: Shadow Mail -> Carta sombra
+Descripción española enlazada
+Tiene la imagen de
+Duskull.
+
+ID 207: Tropic Mail -> Carta tropical
+Descripción española enlazada
+Tiene la imagen de
+Bellossom.
+
+ID 208: Dream Mail -> Carta sueño
+Descripción española enlazada
+Carta con un
+dibujo del Pokémon
+que lo sostiene.
+
+ID 209: Fab Mail -> Carta fabulosa
+Descripción española enlazada
+Tiene un dibujo
+fabuloso y muy
+extravagante.
+
+ID 210: Retro Mail -> Carta retro
+Descripción española enlazada
+Carta con dibujos de tres Pokémon.
+
+ID 211: Fire Stone -> Piedra fuego
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 212: Water Stone -> Piedra agua
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 213: Thunder Stone -> Piedra trueno
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 214: Leaf Stone -> Piedra hoja
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 215: Ice Stone -> Piedra hielo
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 216: Sun Stone -> Piedra solar
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 217: Moon Stone -> Piedra lunar
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 218: Shiny Stone -> Piedra día
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 219: Dusk Stone -> Piedra noche
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 220: Dawn Stone -> Piedra alba
+Descripción española enlazada
+Hace evolucionar a
+ciertas especies de Pokémon.
+
+ID 221: Sweet Apple -> Manzana dulce
+Texto inglés distinto; se deja intacta
+
+
+ID 222: Tart Apple -> Manzana ácida
+Texto inglés distinto; se deja intacta
+
+
+ID 223: Cracked Pot -> Tetera agrietada
+Texto inglés distinto; se deja intacta
+
+
+ID 224: Chipped Pot -> Tetera rota
+Texto inglés distinto; se deja intacta
+
+
+ID 225: Galarica Cuff -> Brazal galanuez
+Texto inglés distinto; se deja intacta
+
+
+ID 226: Galarica Wreath -> Corona galanuez
+Texto inglés distinto; se deja intacta
+
+
+ID 227: Dragon Scale -> Escama dragón
+Descripción española enlazada
+Una extraña escama
+sostenida por Pokémon
+de tipo Dragón.
+
+ID 228: Upgrade -> Mejora
+Descripción española enlazada
+Una caja peculiar hecha
+por Silph Co.
+
+ID 229: Protector -> Protector
+Texto inglés distinto; se deja intacta
+
+
+ID 230: Electirizer -> Electrificador
+Texto inglés distinto; se deja intacta
+
+
+ID 231: Magmarizer -> Magmatizador
+Texto inglés distinto; se deja intacta
+
+
+ID 232: Dubious Disc -> Disco extraño
+Texto inglés distinto; se deja intacta
+
+
+ID 233: Reaper Cloth -> Tela terrible
+Texto inglés distinto; se deja intacta
+
+
+ID 234: Prism Scale -> Escama bella
+Texto inglés distinto; se deja intacta
+
+
+ID 235: Whipped Dream -> Dulce de nata
+Descripción española enlazada
+Un dulce suave y
+dulce amado por
+cierto Pokémon.
+
+ID 236: Sachet -> Saquito fragante
+Texto inglés distinto; se deja intacta
+
+
+ID 237: Oval Stone -> Piedra oval
+Texto inglés distinto; se deja intacta
+
+
+ID 238: Strawberry Sweet -> Confite fresa
+Texto inglés distinto; se deja intacta
+
+
+ID 239: Love Sweet -> Confite corazón
+Texto inglés distinto; se deja intacta
+
+
+ID 240: Berry Sweet -> Confite fruto
+Texto inglés distinto; se deja intacta
+
+
+ID 582: TM01 -> MT01
+Prefijo de máquina traducido
+
+
+ID 583: TM02 -> MT02
+Prefijo de máquina traducido
+
+
+ID 584: TM03 -> MT03
+Prefijo de máquina traducido
+
+
+ID 585: TM04 -> MT04
+Prefijo de máquina traducido
+
+
+ID 586: TM05 -> MT05
+Prefijo de máquina traducido
+
+
+ID 587: TM06 -> MT06
+Prefijo de máquina traducido
+
+
+ID 588: TM07 -> MT07
+Prefijo de máquina traducido
+
+
+ID 589: TM08 -> MT08
+Prefijo de máquina traducido
+
+
+ID 590: TM09 -> MT09
+Prefijo de máquina traducido
+
+
+ID 591: TM10 -> MT10
+Prefijo de máquina traducido
+
+
+ID 592: TM11 -> MT11
+Prefijo de máquina traducido
+
+
+ID 593: TM12 -> MT12
+Prefijo de máquina traducido
+
+
+ID 594: TM13 -> MT13
+Prefijo de máquina traducido
+
+
+ID 595: TM14 -> MT14
+Prefijo de máquina traducido
+
+
+ID 596: TM15 -> MT15
+Prefijo de máquina traducido
+
+
+ID 597: TM16 -> MT16
+Prefijo de máquina traducido
+
+
+ID 598: TM17 -> MT17
+Prefijo de máquina traducido
+
+
+ID 599: TM18 -> MT18
+Prefijo de máquina traducido
+
+
+ID 600: TM19 -> MT19
+Prefijo de máquina traducido
+
+
+ID 601: TM20 -> MT20
+Prefijo de máquina traducido
+
+
+ID 602: TM21 -> MT21
+Prefijo de máquina traducido
+
+
+ID 603: TM22 -> MT22
+Prefijo de máquina traducido
+
+
+ID 604: TM23 -> MT23
+Prefijo de máquina traducido
+
+
+ID 605: TM24 -> MT24
+Prefijo de máquina traducido
+
+
+ID 606: TM25 -> MT25
+Prefijo de máquina traducido
+
+
+ID 607: TM26 -> MT26
+Prefijo de máquina traducido
+
+
+ID 608: TM27 -> MT27
+Prefijo de máquina traducido
+
+
+ID 609: TM28 -> MT28
+Prefijo de máquina traducido
+
+
+ID 610: TM29 -> MT29
+Prefijo de máquina traducido
+
+
+ID 611: TM30 -> MT30
+Prefijo de máquina traducido
+
+
+ID 612: TM31 -> MT31
+Prefijo de máquina traducido
+
+
+ID 613: TM32 -> MT32
+Prefijo de máquina traducido
+
+
+ID 614: TM33 -> MT33
+Prefijo de máquina traducido
+
+
+ID 615: TM34 -> MT34
+Prefijo de máquina traducido
+
+
+ID 616: TM35 -> MT35
+Prefijo de máquina traducido
+
+
+ID 617: TM36 -> MT36
+Prefijo de máquina traducido
+
+
+ID 618: TM37 -> MT37
+Prefijo de máquina traducido
+
+
+ID 619: TM38 -> MT38
+Prefijo de máquina traducido
+
+
+ID 620: TM39 -> MT39
+Prefijo de máquina traducido
+
+
+ID 621: TM40 -> MT40
+Prefijo de máquina traducido
+
+
+ID 622: TM41 -> MT41
+Prefijo de máquina traducido
+
+
+ID 623: TM42 -> MT42
+Prefijo de máquina traducido
+
+
+ID 624: TM43 -> MT43
+Prefijo de máquina traducido
+
+
+ID 625: TM44 -> MT44
+Prefijo de máquina traducido
+
+
+ID 626: TM45 -> MT45
+Prefijo de máquina traducido
+
+
+ID 627: TM46 -> MT46
+Prefijo de máquina traducido
+
+
+ID 628: TM47 -> MT47
+Prefijo de máquina traducido
+
+
+ID 629: TM48 -> MT48
+Prefijo de máquina traducido
+
+
+ID 630: TM49 -> MT49
+Prefijo de máquina traducido
+
+
+ID 631: TM50 -> MT50
+Prefijo de máquina traducido
+
+
+ID 632: TM51 -> MT51
+Prefijo de máquina traducido
+
+
+ID 633: TM52 -> MT52
+Prefijo de máquina traducido
+
+
+ID 634: TM53 -> MT53
+Prefijo de máquina traducido
+
+
+ID 635: TM54 -> MT54
+Prefijo de máquina traducido
+
+
+ID 636: TM55 -> MT55
+Prefijo de máquina traducido
+
+
+ID 637: TM56 -> MT56
+Prefijo de máquina traducido
+
+
+ID 638: TM57 -> MT57
+Prefijo de máquina traducido
+
+
+ID 639: TM58 -> MT58
+Prefijo de máquina traducido
+
+
+ID 640: TM59 -> MT59
+Prefijo de máquina traducido
+
+
+ID 641: TM60 -> MT60
+Prefijo de máquina traducido
+
+
+ID 642: TM61 -> MT61
+Prefijo de máquina traducido
+
+
+ID 643: TM62 -> MT62
+Prefijo de máquina traducido
+
+
+ID 644: TM63 -> MT63
+Prefijo de máquina traducido
+
+
+ID 645: TM64 -> MT64
+Prefijo de máquina traducido
+
+
+ID 646: TM65 -> MT65
+Prefijo de máquina traducido
+
+
+ID 647: TM66 -> MT66
+Prefijo de máquina traducido
+
+
+ID 648: TM67 -> MT67
+Prefijo de máquina traducido
+
+
+ID 649: TM68 -> MT68
+Prefijo de máquina traducido
+
+
+ID 650: TM69 -> MT69
+Prefijo de máquina traducido
+
+
+ID 651: TM70 -> MT70
+Prefijo de máquina traducido
+
+
+ID 652: TM71 -> MT71
+Prefijo de máquina traducido
+
+
+ID 653: TM72 -> MT72
+Prefijo de máquina traducido
+
+
+ID 654: TM73 -> MT73
+Prefijo de máquina traducido
+
+
+ID 655: TM74 -> MT74
+Prefijo de máquina traducido
+
+
+ID 656: TM75 -> MT75
+Prefijo de máquina traducido
+
+
+ID 657: TM76 -> MT76
+Prefijo de máquina traducido
+
+
+ID 658: TM77 -> MT77
+Prefijo de máquina traducido
+
+
+ID 659: TM78 -> MT78
+Prefijo de máquina traducido
+
+
+ID 660: TM79 -> MT79
+Prefijo de máquina traducido
+
+
+ID 661: TM80 -> MT80
+Prefijo de máquina traducido
+
+
+ID 662: TM81 -> MT81
+Prefijo de máquina traducido
+
+
+ID 663: TM82 -> MT82
+Prefijo de máquina traducido
+
+
+ID 664: TM83 -> MT83
+Prefijo de máquina traducido
+
+
+ID 665: TM84 -> MT84
+Prefijo de máquina traducido
+
+
+ID 666: TM85 -> MT85
+Prefijo de máquina traducido
+
+
+ID 667: TM86 -> MT86
+Prefijo de máquina traducido
+
+
+ID 668: TM87 -> MT87
+Prefijo de máquina traducido
+
+
+ID 669: TM88 -> MT88
+Prefijo de máquina traducido
+
+
+ID 670: TM89 -> MT89
+Prefijo de máquina traducido
+
+
+ID 671: TM90 -> MT90
+Prefijo de máquina traducido
+
+
+ID 672: TM91 -> MT91
+Prefijo de máquina traducido
+
+
+ID 673: TM92 -> MT92
+Prefijo de máquina traducido
+
+
+ID 674: TM93 -> MT93
+Prefijo de máquina traducido
+
+
+ID 675: TM94 -> MT94
+Prefijo de máquina traducido
+
+
+ID 676: TM95 -> MT95
+Prefijo de máquina traducido
+
+
+ID 677: TM96 -> MT96
+Prefijo de máquina traducido
+
+
+ID 678: TM97 -> MT97
+Prefijo de máquina traducido
+
+
+ID 679: TM98 -> MT98
+Prefijo de máquina traducido
+
+
+ID 680: TM99 -> MT99
+Prefijo de máquina traducido
+
+
+ID 681: TM100 -> MT100
+Prefijo de máquina traducido
+
+
+ID 682: TM101 -> MT101
+Prefijo de máquina traducido
+
+
+ID 683: TM102 -> MT102
+Prefijo de máquina traducido
+
+
+ID 684: TM103 -> MT103
+Prefijo de máquina traducido
+
+
+ID 685: TM104 -> MT104
+Prefijo de máquina traducido
+
+
+ID 686: TM105 -> MT105
+Prefijo de máquina traducido
+
+
+ID 687: TM106 -> MT106
+Prefijo de máquina traducido
+
+
+ID 688: TM107 -> MT107
+Prefijo de máquina traducido
+
+
+ID 689: TM108 -> MT108
+Prefijo de máquina traducido
+
+
+ID 690: TM109 -> MT109
+Prefijo de máquina traducido
+
+
+ID 691: TM110 -> MT110
+Prefijo de máquina traducido
+
+
+ID 692: TM111 -> MT111
+Prefijo de máquina traducido
+
+
+ID 693: TM112 -> MT112
+Prefijo de máquina traducido
+
+
+ID 694: TM113 -> MT113
+Prefijo de máquina traducido
+
+
+ID 695: TM114 -> MT114
+Prefijo de máquina traducido
+
+
+ID 696: TM115 -> MT115
+Prefijo de máquina traducido
+
+
+ID 697: TM116 -> MT116
+Prefijo de máquina traducido
+
+
+ID 698: TM117 -> MT117
+Prefijo de máquina traducido
+
+
+ID 699: TM118 -> MT118
+Prefijo de máquina traducido
+
+
+ID 700: TM119 -> MT119
+Prefijo de máquina traducido
+
+
+ID 701: TM120 -> MT120
+Prefijo de máquina traducido
+
+
+ID 702: TM121 -> MT121
+Prefijo de máquina traducido
+
+
+ID 703: TM122 -> MT122
+Prefijo de máquina traducido
+
+
+ID 704: TM123 -> MT123
+Prefijo de máquina traducido
+
+
+ID 705: TM124 -> MT124
+Prefijo de máquina traducido
+
+
+ID 706: TM125 -> MT125
+Prefijo de máquina traducido
+
+
+ID 707: TM126 -> MT126
+Prefijo de máquina traducido
+
+
+ID 708: TM127 -> MT127
+Prefijo de máquina traducido
+
+
+ID 709: TM128 -> MT128
+Prefijo de máquina traducido
+
+
+ID 710: TM129 -> MT129
+Prefijo de máquina traducido
+
+
+ID 711: TM130 -> MT130
+Prefijo de máquina traducido
+
+
+ID 712: TM131 -> MT131
+Prefijo de máquina traducido
+
+
+ID 713: TM132 -> MT132
+Prefijo de máquina traducido
+
+
+ID 714: TM133 -> MT133
+Prefijo de máquina traducido
+
+
+ID 715: TM134 -> MT134
+Prefijo de máquina traducido
+
+
+ID 716: TM135 -> MT135
+Prefijo de máquina traducido
+
+
+ID 717: TM136 -> MT136
+Prefijo de máquina traducido
+
+
+ID 718: TM137 -> MT137
+Prefijo de máquina traducido
+
+
+ID 719: TM138 -> MT138
+Prefijo de máquina traducido
+
+
+ID 720: TM139 -> MT139
+Prefijo de máquina traducido
+
+
+ID 721: TM140 -> MT140
+Prefijo de máquina traducido
+
+
+ID 722: TM141 -> MT141
+Prefijo de máquina traducido
+
+
+ID 723: TM142 -> MT142
+Prefijo de máquina traducido
+
+
+ID 724: TM143 -> MT143
+Prefijo de máquina traducido
+
+
+ID 725: TM144 -> MT144
+Prefijo de máquina traducido
+
+
+ID 726: TM145 -> MT145
+Prefijo de máquina traducido
+
+
+ID 727: TM146 -> MT146
+Prefijo de máquina traducido
+
+
+ID 728: TM147 -> MT147
+Prefijo de máquina traducido
+
+
+ID 729: TM148 -> MT148
+Prefijo de máquina traducido
+
+
+ID 730: TM149 -> MT149
+Prefijo de máquina traducido
+
+
+ID 731: TM150 -> MT150
+Prefijo de máquina traducido
+
+
+ID 732: TM151 -> MT151
+Prefijo de máquina traducido
+
+
+ID 733: TM152 -> MT152
+Prefijo de máquina traducido
+
+
+ID 734: TM153 -> MT153
+Prefijo de máquina traducido
+
+
+ID 735: TM154 -> MT154
+Prefijo de máquina traducido
+
+
+ID 736: TM155 -> MT155
+Prefijo de máquina traducido
+
+
+ID 737: TM156 -> MT156
+Prefijo de máquina traducido
+
+
+ID 738: TM157 -> MT157
+Prefijo de máquina traducido
+
+
+ID 739: TM158 -> MT158
+Prefijo de máquina traducido
+
+
+ID 740: TM159 -> MT159
+Prefijo de máquina traducido
+
+
+ID 741: TM160 -> MT160
+Prefijo de máquina traducido
+
+
+ID 742: TM161 -> MT161
+Prefijo de máquina traducido
+
+
+ID 743: TM162 -> MT162
+Prefijo de máquina traducido
+
+
+ID 744: TM163 -> MT163
+Prefijo de máquina traducido
+
+
+ID 745: TM164 -> MT164
+Prefijo de máquina traducido
+
+
+ID 746: TM165 -> MT165
+Prefijo de máquina traducido
+
+
+ID 747: TM166 -> MT166
+Prefijo de máquina traducido
+
+
+ID 748: TM167 -> MT167
+Prefijo de máquina traducido
+
+
+ID 749: TM168 -> MT168
+Prefijo de máquina traducido
+
+
+ID 750: TM169 -> MT169
+Prefijo de máquina traducido
+
+
+ID 751: TM170 -> MT170
+Prefijo de máquina traducido
+
+
+ID 752: TM171 -> MT171
+Prefijo de máquina traducido
+
+
+ID 753: TM172 -> MT172
+Prefijo de máquina traducido
+
+
+ID 754: TM173 -> MT173
+Prefijo de máquina traducido
+
+
+ID 755: TM174 -> MT174
+Prefijo de máquina traducido
+
+
+ID 756: TM175 -> MT175
+Prefijo de máquina traducido
+
+
+ID 757: TM176 -> MT176
+Prefijo de máquina traducido
+
+
+ID 758: TM177 -> MT177
+Prefijo de máquina traducido
+
+
+ID 759: TM178 -> MT178
+Prefijo de máquina traducido
+
+
+ID 760: TM179 -> MT179
+Prefijo de máquina traducido
+
+
+ID 761: TM180 -> MT180
+Prefijo de máquina traducido
+
+
+ID 762: TM181 -> MT181
+Prefijo de máquina traducido
+
+
+ID 763: TM182 -> MT182
+Prefijo de máquina traducido
+
+
+ID 764: TM183 -> MT183
+Prefijo de máquina traducido
+
+
+ID 765: TM184 -> MT184
+Prefijo de máquina traducido
+
+
+ID 766: TM185 -> MT185
+Prefijo de máquina traducido
+
+
+ID 767: TM186 -> MT186
+Prefijo de máquina traducido
+
+
+ID 768: TM187 -> MT187
+Prefijo de máquina traducido
+
+
+ID 769: TM188 -> MT188
+Prefijo de máquina traducido
+
+
+ID 770: TM189 -> MT189
+Prefijo de máquina traducido
+
+
+ID 771: TM190 -> MT190
+Prefijo de máquina traducido
+
+
+ID 772: TM191 -> MT191
+Prefijo de máquina traducido
+
+
+ID 773: TM192 -> MT192
+Prefijo de máquina traducido
+
+
+ID 774: TM193 -> MT193
+Prefijo de máquina traducido
+
+
+ID 775: TM194 -> MT194
+Prefijo de máquina traducido
+
+
+ID 776: TM195 -> MT195
+Prefijo de máquina traducido
+
+
+ID 777: TM196 -> MT196
+Prefijo de máquina traducido
+
+
+ID 778: TM197 -> MT197
+Prefijo de máquina traducido
+
+
+ID 779: TM198 -> MT198
+Prefijo de máquina traducido
+
+
+ID 780: TM199 -> MT199
+Prefijo de máquina traducido
+
+
+ID 781: TM200 -> MT200
+Prefijo de máquina traducido
+
+
+ID 782: TM201 -> MT201
+Prefijo de máquina traducido
+
+
+ID 783: TM202 -> MT202
+Prefijo de máquina traducido
+
+
+ID 784: TM203 -> MT203
+Prefijo de máquina traducido
+
+
+ID 785: TM204 -> MT204
+Prefijo de máquina traducido
+
+
+ID 786: TM205 -> MT205
+Prefijo de máquina traducido
+
+
+ID 787: TM206 -> MT206
+Prefijo de máquina traducido
+
+
+ID 788: TM207 -> MT207
+Prefijo de máquina traducido
+
+
+ID 789: TM208 -> MT208
+Prefijo de máquina traducido
+
+
+ID 790: TM209 -> MT209
+Prefijo de máquina traducido
+
+
+ID 791: TM210 -> MT210
+Prefijo de máquina traducido
+
+
+ID 792: TM211 -> MT211
+Prefijo de máquina traducido
+
+
+ID 793: TM212 -> MT212
+Prefijo de máquina traducido
+
+
+ID 794: TM213 -> MT213
+Prefijo de máquina traducido
+
+
+ID 795: TM214 -> MT214
+Prefijo de máquina traducido
+
+
+ID 796: TM215 -> MT215
+Prefijo de máquina traducido
+
+
+ID 797: TM216 -> MT216
+Prefijo de máquina traducido
+
+
+ID 798: TM217 -> MT217
+Prefijo de máquina traducido
+
+
+ID 799: TM218 -> MT218
+Prefijo de máquina traducido
+
+
+ID 800: TM219 -> MT219
+Prefijo de máquina traducido
+
+
+ID 801: TM220 -> MT220
+Prefijo de máquina traducido
+
+
+ID 802: TM221 -> MT221
+Prefijo de máquina traducido
+
+
+ID 803: TM222 -> MT222
+Prefijo de máquina traducido
+
+
+ID 804: TM223 -> MT223
+Prefijo de máquina traducido
+
+
+ID 805: TM224 -> MT224
+Prefijo de máquina traducido
+
+
+ID 806: TM225 -> MT225
+Prefijo de máquina traducido
+
+
+ID 807: TM226 -> MT226
+Prefijo de máquina traducido
+
+
+ID 808: TM227 -> MT227
+Prefijo de máquina traducido
+
+
+ID 809: TM228 -> MT228
+Prefijo de máquina traducido
+
+
+ID 810: TM229 -> MT229
+Prefijo de máquina traducido
+
+
+ID 811: TM230 -> MT230
+Prefijo de máquina traducido
+
+
+ID 812: HM01 -> MO01
+Prefijo de máquina traducido
+
+
+ID 813: HM02 -> MO02
+Prefijo de máquina traducido
+
+
+ID 814: HM03 -> MO03
+Prefijo de máquina traducido
+
+
+ID 815: HM04 -> MO04
+Prefijo de máquina traducido
+
+
+ID 816: HM05 -> MO05
+Prefijo de máquina traducido
+
+
+ID 817: HM06 -> MO06
+Prefijo de máquina traducido
+
+
+ID 818: HM07 -> MO07
+Prefijo de máquina traducido
+
+
+ID 819: HM08 -> MO08
+Prefijo de máquina traducido
+
+
+Revisiones semánticas pendientes:
+ - Las 481 descripciones cuyo texto inglés no coincide exactamente con la referencia siguen sin traducirse. No se fuerza una traducción por el mero hecho de coincidir el nombre.
+
+CONTEXTO DE CONTINUIDAD PARA PRÓXIMAS CONVERSACIONES
+PROYECTO: TRADUCCIÓN INTEGRAL AL ESPAÑOL DE ESPAÑA DE POKÉMON THE PIT GEN9 v2.5.1
+DOCUMENTO DE CONTINUIDAD AUTÓNOMO. Leerlo antes de modificar archivos, generar otra etapa o pedir información al usuario.
+
+1. OBJETIVO FINAL Y ALCANCE
+Crear un único traductor HTML local, sencillo y robusto que cargue la ROM inglesa original de Pokémon The Pit Gen9 v2.5.1 y aplique todos los módulos de traducción estables sobre una sola copia de ROM en memoria. El resultado final debe ser una ROM española completa.
+No se pretende que el usuario edite código, tablas, punteros ni archivos manualmente. El HTML debe funcionar localmente en un navegador, sin Gemini, sin claves, sin APIs de pago y sin facturación. Puede descargar catálogos estáticos públicos cuando sea necesario; la ROM del usuario no debe subirse a internet.
+IMPORTANTE: cada HTML nuevo es una versión mejorada del traductor, NO una ROM que acumula parches. Cada etapa/módulo se prueba de forma independiente siempre sobre la misma ROM inglesa original de The Pit. El HTML integral final combinará todos los módulos estables en una sola ejecución sobre una copia en memoria. No pedir al usuario que aplique ROMs traducidas anteriormente, salvo una prueba aislada expresamente identificada y que no se use como ROM final.
+
+2. PREFERENCIAS Y FORMA DE TRABAJO DEL USUARIO
+- Responder en español de España, de forma directa, precisa y sin frases de gancho, tono vendedor ni afirmaciones inventadas.
+- No afirmar que algo está comprobado si solo se ha comprobado técnicamente. Distinguir siempre entre: (a) análisis de datos/código, (b) escritura y verificación de bytes/punteros, y (c) funcionamiento real comprobado en emulador/juego.
+- El usuario no programa. Entregar herramientas HTML listas para usar y explicar exactamente qué ROM debe seleccionar.
+- Evitar APIs, claves, Gemini, servicios de pago o dependencias innecesarias. Preferir catálogos estáticos y reglas explícitas revisadas.
+- No hacer que el usuario repita datos ya proporcionados ni volver a probar servicios de alojamiento de informes que ya fallaron. El usuario usa GitHub para compartir informes; el conector GitHub está disponible cuando está conectado.
+- El juego tiene textos contextuales, por lo que el usuario no puede comprobar cada línea. Los informes TXT generados por cada ejecución son una fuente importante para auditar el resultado.
+- No decidir todavía el diseño estético o funcional definitivo del traductor. El usuario decidirá qué acabados visuales y funcionales conservar cuando la traducción esté terminada.
+- El usuario pidió expresamente que TODOS los informes TXT incluyan al final este apartado de continuidad, suficientemente detallado para poder retomar el trabajo en un chat nuevo. No quitarlo hasta que el usuario lo solicite expresamente al finalizar el proyecto.
+
+3. ESTADO ACTUAL Y ARCHIVOS
+Último módulo trabajado: Etapa 2, traducción de objetos.
+Última herramienta de referencia:
+Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1.html
+Esta nueva copia incorpora una memoria de continuidad ampliada:
+Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1_corregida_con_memoria.html
+La versión corregida 2.2.1 conserva el traductor, añade la memoria extensa y refuerza el plural manual del ID 956 con verificación de lectura posterior.
+Informe de ejecución 2.2.1 compartido por el usuario:
+https://github.com/0RENN/ThePit-Traduccion/blob/main/Informe_Objetos_The_Pit_Etapa2_2_1.txt (informe compartido actualmente por el usuario; la revisión corregida genera Informe_Objetos_The_Pit_Etapa2_2_1_corregida_con_memoria.txt)
+Repositorio de informes:
+https://github.com/0RENN/ThePit-Traduccion
+El informe publicado de la ejecución anterior mantuvo el aviso de plural del ID 956 pese a existir una regla española manual. La revisión corregida también corrige la causa detectada: la clave manual estaba escrita con guion, mientras que normalizeKey lo convertía en espacio y no encontraba la regla. La clave ahora coincide con la forma normalizada; además, el programa da prioridad explícita a «Rábanos sazonados», comprueba el límite en bytes y vuelve a leer el campo tras escribirlo. La corrección técnica está incorporada en el HTML; queda pendiente que el usuario ejecute esta versión para confirmar el resultado en su ROM.
+ROM de prueba: Pokémon The Pit Gen9 v2.5.1 inglesa, ya parcheada con el BPS oficial de The Pit, 32 MiB (33.554.432 bytes). Es la ROM original inglesa del hack antes de aplicar traducciones. No usar una ROM de salida de fases anteriores como entrada normal.
+Archivos históricos conocidos (verificar siempre ruta y versión antes de abrir o enlazar):
+- Traductor_Pokemon_The_Pit_Gen9.html: traductor de nombres de movimientos; 934 nombres traducidos.
+- Traductor_Combate_Pokemon_The_Pit_Gen9_Etapa1.html: textos de combate.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_por_nombre.html: primer módulo de objetos.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_1_corregida.html: corrección de etapa 2.1.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2.html: versión 2.2.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1.html: etapa 2.2.1.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1_corregida_con_memoria.html: versión con memoria ampliada.
+No inventar que los archivos históricos siguen disponibles en el contenedor. Comprobarlos con `ls` o recuperar de Library/GitHub si es necesario.
+
+4. HISTORIAL DE FASES Y RESULTADOS CONOCIDOS
+FASE DE NOMBRES DE MOVIMIENTOS:
+- Archivo: Traductor_Pokemon_The_Pit_Gen9.html.
+- Resultado reportado: 934 nombres de movimientos traducidos con denominaciones españolas.
+- El usuario indicó que se completó correctamente, pero no se verificó individualmente todo el juego.
+
+ETAPA 1 — TEXTOS DE COMBATE:
+- Archivo: Traductor_Combate_Pokemon_The_Pit_Gen9_Etapa1.html.
+- ROM de prueba histórica: Pokemon_The_Pit_Gen9_v2.5.1_ES_combate_etapa1.gba.
+- Resultado: 39 textos de estados/efectos traducidos (confusión, sueño, veneno, congelación, parálisis y otros).
+- La escritura técnica se comprobó; no se ha afirmado que todas las frases se hayan validado visualmente en emulador.
+
+ETAPA 2 — OBJETOS:
+- Se creó primero un emparejamiento por nombre inglés, no por ID físico.
+- Se descartó la idea de que el usuario tuviera que encadenar ROMs de etapa 2.1 y 2.2. Las versiones del HTML son mejoras del mismo módulo.
+- Fuentes de catálogo usadas:
+  Inglés: https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/master/src/data/items.h
+  Español: https://raw.githubusercontent.com/ivaantxo/Pokeemerald-Base-Hispana/main/src/data/items.h
+- Regla fundamental: un objeto se empareja por su nombre inglés normalizado. La descripción solo se reemplaza si la descripción inglesa que hay en la ROM coincide con la referencia inglesa de catálogo (normalizando saltos/marcadores/espacios) o con una regla manual exacta. Si no coincide, se deja intacta. No forzar traducción solo porque coincida el nombre.
+- Resultados Etapa 2.1: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos; 446 plurales escritos; 283 campos plurales vacíos válidos; 241 descripciones escritas (incluía 8 adaptaciones manuales); 481 descripciones omitidas por falta de coincidencia; 0 descripciones no disponibles en fuente española; 230 máquinas con descripciones provisionales; 0 objetos sin catálogo. Avisos: ID 852 ilegible y plural inglés de Twice-Spiced Radish demasiado largo para el campo.
+- Resultados Etapa 2.2: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos (13 entradas manuales y 238 prefijos MT/MO); 446 plurales escritos; 283 campos plurales vacíos; 240 descripciones escritas y verificadas (6 adaptaciones manuales); 481 descripciones no coincidentes; 1 descripción ausente en fuente española; 238 prefijos TM/HM cambiados a MT/MO; 230 máquinas con descripciones provisionales; 0 objetos sin catálogo. Espacio libre reportado: 0x1F33A98–0x1F36688.
+- Resultados del informe 2.2.1 publicado por el usuario: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos; 446 plurales escritos; 283 campos plurales vacíos; 241 descripciones escritas y verificadas; 481 descripciones omitidas por no coincidir el inglés; 0 descripciones no disponibles; 238 nombres TM/HM cambiados a MT/MO; 230 MT/MO conservan descripciones provisionales; 0 objetos no encontrados; 2 avisos técnicos; espacio libre 0x1F33A98–0x1F367B8. El informe indica como aviso ID 852 ilegible y plural inglés de ID 956 de 22 bytes. La versión corregida usa la clave normalizada «twice spiced radish» para que la regla manual se encuentre, aplica el override y verifica el texto recuperado. El informe anterior no se considera corregido; falta una nueva ejecución con el HTML actualizado.
+
+5. DATOS TÉCNICOS DE LA ROM Y DEL MÓDULO DE OBJETOS
+- ROM original inglesa The Pit Gen9 v2.5.1: 32 MiB = 33.554.432 bytes; basada en Pokémon Emerald USA BPEE01.
+- El BPS de The Pit transforma una ROM Pokémon Emerald USA de 16 MiB a la ROM hack de 32 MiB.
+- Tabla de objetos:
+  ITEM_TABLE_BASE = 0x6C94E8
+  ITEM_STRIDE = 0x50
+  NAME_OFFSET = 0x10
+  PLURAL_OFFSET = 0x24
+  NAME_SIZE = 20 bytes
+  ITEM_MAX_ID = 961
+  FREE_SPACE_START = 0x1F33A98
+- IDs relevantes: ID 852 no decodificable; ID 956 Twice-Spiced Radish; ID 958 Running Shoes; ID 961 Tera Shot.
+- Las descripciones se referencian mediante punteros GBA estándar. El traductor asigna nuevas descripciones en espacio libre, alinea direcciones a 4 bytes, deduplica cadenas y actualiza punteros.
+- El mapa de caracteres es el charmap de Pokémon Esmeralda, con códigos de control. El carácter '%' se codifica como byte 0x5B. Preservar marcadores como {PKMN}, {BR_fa}, {BR_fb}, {BR_fe}, {FC_..} y otros tokens que el módulo reconozca.
+- El HTML debe validar tamaño, cabecera BPEE, nombres de control y punteros antes de escribir.
+- No alterar efectos de objetos, estadísticas, IDs, tablas ajenas, estructuras no relacionadas ni lógica del juego.
+- La verificación posterior a escritura comprueba bytes/cadenas/punteros; no demuestra que la descripción sea adecuada semánticamente ni que el objeto funcione correctamente en el emulador.
+
+6. REGLAS DE LOCALIZACIÓN Y DECISIONES YA PACTADAS
+Usar nombres oficiales/localizados de Pokémon en español de España cuando estén disponibles, no traducciones literales improvisadas.
+Nombres confirmados:
+- Soda Pop → Refresco.
+- Dynamax Candy → Caramelo Dinamax (terminología española «Dinamax», sin y).
+- Poké Doll → Pokémuñeco.
+- Moomoo Milk → Leche Mu-mu.
+- Dire Hit → Crítico X.
+- Running Shoes → Deportivas.
+- Lure → Colonia.
+- Super Lure → Supercolonia.
+- Max Lure → Colonia Máxima.
+- Max Honey → Maxipanal.
+- Twice-Spiced Radish → Rábano sazonado.
+- Bottle Cap → Chapa plateada.
+- Gold Bottle Cap → Chapa dorada.
+- Pearl String → Sarta de perlas.
+- Retro Mail → Carta retro.
+Otros manuales del HTML 2.2.1:
+- Shiny Dust → Polvo irisado; descripción «Polvo brillante que se puede utilizar con un Pokémon.»
+- Enigma Berry → Baya Enigma; descripción manual exacta: «Si la lleva un Pokémon, le restaura los PS cuando le alcanza un ataque supereficaz.»
+- Bicycle → Bici; descripción adaptada «Bicicleta plegable con la que se va más rápido que con las Deportivas.»
+- Rainbow Pearl → Perla arcoíris; descripción «Cambia el sexo de un Pokémon, si es posible.»
+- Max Soup → Maxisopa; descripción «Permite que un Pokémon compatible obtenga el factor Gigamax.»
+- Tera Shot → Disparo Tera; descripción «Recarga el Orbe Teracristal para poder usarlo en el siguiente combate.»
+- Running Shoes → Deportivas; descripción «Permite evolucionar a determinadas especies de Pokémon.»
+- Max Honey → Maxipanal; descripción «Revive a un Pokémon debilitado con todos sus PS.»
+- Twice-Spiced Radish → Rábano sazonado; plural «Rábanos sazonados». El usuario preguntó si había otro objeto con nombre parecido; la inspección de la lista de 960 objetos no encontró otro objeto de rábano. La versión corregida comprueba el plural con el encoder real de Esmeralda: «Rábanos sazonados» ocupa 18 bytes incluyendo el terminador, cabe en el campo de 20 bytes y se verifica mediante lectura posterior. Esta comprobación de codificación no sustituye la ejecución del HTML sobre la ROM real.
+- Caramelo Dinamax: descripción «Aumenta en uno el nivel Dinamax de un Pokémon.»
+- Colonia: «Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 100 pasos.»
+- Supercolonia: misma descripción, 200 pasos.
+- Colonia Máxima: misma descripción, 250 pasos.
+La mecánica de las Colonias aportada por el usuario como referencia de Let's Go: aumentan tasa de aparición de Pokémon salvajes (incluidos raros y variocolor/Shiny), incrementan en 1 el nivel de los encuentros respecto al máximo de la zona y duran 100/200/250 pasos respectivamente. Se considera base de traducción acordada; si se necesita certeza específica de The Pit, distinguir entre mecánica estándar de expansión y validación directa del código de The Pit.
+- Bottle Cap: texto corregido a «Aumenta una estadística de un Pokémon al 100, como si tuviera 31 IV.»
+- Gold Bottle Cap: «Aumenta las estadísticas de un Pokémon al 100, como si tuviera 31 IV.»
+- Pearl String: «Sarta de perlas de gran tamaño que se venden a un precio elevado.»
+- Retro Mail: «Carta con dibujos de tres Pokémon.»
+- Running Shoes: el usuario aportó changelog The Pit v2.2.0: «Add Running Shoes Evo Item To Add On Top of Friendship Evos». La descripción inglesa de ROM es «Makes certain species of Pokémon evolve.»; la traducción aprobada es «Permite evolucionar a determinadas especies de Pokémon». El efecto concreto por especie no está investigado.
+- Max Honey: el usuario confirmó explícitamente que en The Pit se usa sobre un Pokémon debilitado, lo revive y restaura el 100 % de sus PS máximos. The Pit es un roguelite de combates por pisos; Max Honey no se usa para preparar Maxisopa. No volver a marcar como pendiente ni sugerir una descripción temática de Gigamax.
+- No inventar efectos, especies, condiciones de uso ni detalles de objetos no confirmados.
+
+7. PENDIENTES ACTUALES Y SIGUIENTES PASOS
+A. Validación de la revisión 2.2.1 corregida:
+1) Ejecutar el HTML corregido con la ROM inglesa original de 32 MiB.
+2) Guardar y revisar el informe TXT nuevo; para el ID 956 debe indicar que el plural esperado y el leído son «Rábanos sazonados», que ocupa 18 bytes y que la verificación es CORRECTA.
+3) Si la verificación falla, mantener la denominación aprobada y corregir el encoder o el campo técnico; no cambiar el nombre sin consultar al usuario.
+4) Probar en emulador los objetos modificados, especialmente Deportivas, las tres Colonias, Maxipanal, Caramelo Dinamax y Rábano sazonado. No declarar validación de juego hasta que el usuario lo pruebe.
+5) Revisar el resto de las 241 descripciones escritas. No hace falta reescribir todo por sistema; corregir solo errores lingüísticos, terminología incoherente o efecto incorrecto demostrado.
+B. Cerrar etapa de objetos:
+- Las 481 descripciones cuyo inglés no coincide con la referencia no se fuerzan. Revisarlas individualmente solo cuando haya evidencia del texto correcto.
+- El ID 852 no decodificable se conserva intacto hasta disponer de una forma segura de identificarlo.
+- Las 230 descripciones provisionales de MT/MO se dejan para la fase de movimientos.
+- El módulo de objetos se considera cerrado cuando los resultados técnicos e informes sean coherentes y el usuario haya podido probar las cadenas importantes.
+C. Siguiente fase:
+- Continuar con el siguiente módulo del traductor integral (por plan de trabajo, movimientos/descripciones de MT/MO y demás textos pendientes).
+- La fase de movimientos debe mapear cada MT/MO al movimiento real mediante las tablas correspondientes de la ROM, no por el número físico de objeto ni suponiendo coincidencias de ID.
+- Mantener denominaciones oficiales de movimientos en español de España y textos de descripción localizados; comprobar longitudes, marcadores, codificación y punteros.
+- Cada nueva fase vuelve a partir de la ROM original inglesa.
+D. Integración final:
+- Integrar todos los módulos estables en un único HTML traductor que cargue la ROM original una sola vez y aplique todos los cambios a una sola copia en memoria.
+- Evitar módulos duplicados que sobrescriban el mismo texto/puntero.
+- Ejecutar verificaciones cruzadas para asegurar que los módulos no pisan datos entre sí ni consumen espacio libre incompatible.
+- El diseño estético/funcional definitivo queda aplazado hasta que la traducción esté terminada y el usuario decida los acabados.
+
+8. CRITERIOS DE CALIDAD Y SEGURIDAD QUE NO SE DEBEN CAMBIAR
+- No inventar traducciones ni mecánicas. Si no hay evidencia, marcar como pendiente y explicar qué falta.
+- No forzar descripciones cuando el texto inglés de ROM no coincide con el de referencia.
+- No asumir que los IDs de catálogo y los IDs físicos de The Pit son iguales.
+- No tocar código de efectos, stats, estructuras, datos no relacionados o direcciones fuera del módulo.
+- No aplicar una ROM de fase previa como base de la siguiente.
+- No dar por hecho que la ROM funciona en emulador porque el script haya escrito y releído correctamente.
+- Conservar los tokens de control y la codificación de Esmeralda.
+- No eliminar este bloque de continuidad de los informes TXT ni de las herramientas futuras hasta que el usuario lo autorice expresamente al final del proyecto.
+- En cada nueva versión, registrar nombre exacto del archivo, etapa, cambios, entradas esperadas, resultados de ejecución, verificaciones y pendientes.
+- Si se genera un informe TXT, este bloque debe ir al final del archivo, no al principio ni como un documento separado que el usuario pueda olvidar.
+- Si el usuario comparte un informe mediante GitHub, leerlo desde el repositorio y tratarlo como fuente de resultados de ejecución. No confundir un resumen de memoria con el informe real.
+- Mantener separación entre hechos aportados por el usuario, datos leídos de código/fuentes, hipótesis y verificaciones reales.
+
+9. INSTRUCCIÓN PARA EL ASISTENTE QUE RETOME EL PROYECTO
+Antes de responder o modificar el proyecto:
+1) Leer íntegramente este contexto.
+2) Identificar la última herramienta e informe realmente disponibles; no asumir que la última versión de la memoria coincide con la última versión del HTML.
+3) Recuperar del repositorio GitHub el informe más reciente que el usuario indique o que conste como última ejecución.
+4) Verificar los archivos de trabajo existentes antes de crear enlaces o afirmar que un archivo existe.
+5) No pedir al usuario que repita decisiones incluidas aquí.
+6) Continuar desde el siguiente paso concreto pendiente y avisar claramente si falta un archivo o dato.
+7) Si hay una contradicción entre este contexto y un informe de ejecución más reciente, conservar ambos datos, señalar la contradicción y resolverla; no borrar el historial.
+10) Al terminar cualquier nueva etapa, actualizar este bloque con el estado real y volver a incluirlo al final del informe TXT generado.
+
+FIN DEL CONTEXTO DE CONTINUIDAD. No retirar ni resumir este bloque hasta que el usuario lo pida expresamente al terminar el proyecto.
