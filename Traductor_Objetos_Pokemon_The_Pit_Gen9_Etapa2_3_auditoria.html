@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traductor de objetos · Pokémon The Pit Gen9 · Etapa 2.3 · auditoría lingüística</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#10151d;color:#eef2f8;padding:22px;display:grid;place-items:center}main{width:min(980px,100%);background:#192230;border:1px solid #344255;border-radius:18px;padding:clamp(18px,4vw,32px);box-shadow:0 18px 55px #0006}h1{font-size:clamp(22px,4vw,30px);margin:0 0 6px}.sub{color:#9fb0c5;margin-top:0}.step{margin-top:18px;padding:17px;border:1px solid #3b4b60;border-radius:13px;background:#111a26}label{display:block;font-weight:650;margin-bottom:9px}input[type=file]{display:block;width:100%;padding:11px;color:#dce5ef;background:#202c3b;border:1px solid #52647a;border-radius:9px;margin:6px 0 14px}button{margin-top:12px;padding:12px 16px;border:0;border-radius:10px;background:#d7e5f7;color:#111a26;font-weight:750;font-size:15px;cursor:pointer}button:disabled{opacity:.48;cursor:not-allowed}.status{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:15px;padding:14px;border-radius:10px;background:#101720;border:1px solid #354354;color:#c8d5e5;min-height:55px;line-height:1.5}.good{color:#9fe3bb}.bad{color:#ffb1a7}.small{font-size:13px;color:#91a2b8;line-height:1.55}.note{border-left:3px solid #d5b66b;padding:9px 12px;color:#d7c89e;background:#2a2519;border-radius:5px;line-height:1.5}.ok{border-left-color:#61bf8a;color:#c1e8ce;background:#182a22}ul{line-height:1.65;color:#c0cad8;padding-left:22px}a{color:#9bc5ff}table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}th,td{text-align:left;padding:8px;border-bottom:1px solid #344255;vertical-align:top}th{color:#9fb0c5}td{overflow-wrap:anywhere}.tablewrap{max-height:420px;overflow:auto;border:1px solid #344255;border-radius:9px;margin-top:10px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button.secondary{background:#344255;color:#e4edf7}.check{display:flex;align-items:center;gap:9px;margin:8px 0;color:#d6e0ed}.check input{width:17px;height:17px}.metric{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:12px}.metric div{padding:10px;border:1px solid #344255;border-radius:9px;background:#141e2b}.metric strong{display:block;font-size:22px}.metric span{font-size:12px;color:#9fb0c5}.warning{border-left:3px solid #d5b66b;padding:9px 12px;color:#e7d5a5;background:#2a2519;border-radius:5px;line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+<h1>Traductor de objetos y descripciones · Etapa 2.3 · auditoría lingüística</h1>
+<p class="sub">Pokémon The Pit Gen9 v2.5.1 · Inglés → español de España · Etapa 2.3 · correcciones lingüísticas y auditoría completa</p>
+<div class="note ok"><strong>Revisión 2.3:</strong> conserva la arquitectura y las comprobaciones técnicas de la 2.2; incorpora las descripciones confirmadas de Deportivas y las tres Colonias, corrige varias descripciones del catálogo español y fuerza el plural aprobado «Rábanos sazonados» y corrige varios errores detectados en la auditoría de nombres y plurales. Añade además un inventario completo de los objetos y sus descripciones al informe TXT para poder revisar el resto sin que tengas que hacerlo tú. La ROM se sigue procesando localmente, sin Gemini, API ni pagos. <br><br><strong>Sin Gemini, sin API y sin pagos.</strong> La ROM se procesa localmente en tu navegador. Solo se descargan dos archivos de texto públicos de GitHub para consultar los nombres y descripciones ingleses y españoles; tu ROM nunca se sube a internet.</div>
+<section class="step">
+<label for="rom">1. Selecciona tu ROM de Pokémon The Pit Gen9 v2.5.1 (.gba)</label>
+<input id="rom" type="file" accept=".gba,.bin,application/octet-stream">
+<p class="small">Selecciona siempre la ROM inglesa original de Pokémon The Pit Gen9 v2.5.1 (la ROM ya parcheada con el BPS oficial, antes de aplicar traducciones). Esta etapa se prueba de forma independiente y no necesita la ROM de ninguna etapa anterior.</p>
+<div class="check"><input type="checkbox" id="names" checked><label for="names" style="margin:0;font-weight:500">Traducir nombres de objetos y plurales cuando exista coincidencia por nombre inglés</label></div>
+<div class="check"><input type="checkbox" id="descs" checked><label for="descs" style="margin:0;font-weight:500">Traducir descripciones solo si coincide la descripción inglesa de referencia</label></div>
+<div class="check"><input type="checkbox" id="machines" checked><label for="machines" style="margin:0;font-weight:500">Cambiar TM → MT y HM → MO, conservando el número</label></div>
+<button id="go" disabled>Analizar, traducir objetos y descargar ROM</button>
+<div id="status" class="status">Selecciona la ROM. No necesitas el archivo BPS ni la ROM original de Esmeralda.</div>
+<div id="metrics" class="metric" hidden></div>
+</section>
+<section class="step">
+<h3 style="margin-top:0">Catálogos de referencia</h3>
+<p class="small">La herramienta cruza el catálogo inglés del motor <a href="https://github.com/rh-hideout/pokeemerald-expansion" target="_blank" rel="noopener">pokeemerald-expansion</a> con su localización comunitaria <a href="https://github.com/ivaantxo/Pokeemerald-Base-Hispana" target="_blank" rel="noopener">Pokeemerald Base Hispana</a>. La unión se realiza usando el nombre inglés de cada objeto como clave de búsqueda; los identificadores del catálogo solo sirven para relacionar las dos versiones del código fuente, nunca para suponer que el número de objeto coincide con The Pit.
+</p>
+<ul class="small">
+<li><a href="https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/master/src/data/items.h" target="_blank" rel="noopener">Catálogo inglés: items.h</a></li>
+<li><a href="https://raw.githubusercontent.com/ivaantxo/Pokeemerald-Base-Hispana/main/src/data/items.h" target="_blank" rel="noopener">Catálogo español: items.h</a></li>
+</ul>
+<p class="small">Si la descarga automática de GitHub falla, descarga los dos archivos desde los enlaces anteriores y selecciónalos aquí:</p>
+<label for="englishSource">Catálogo inglés items.h (opcional)</label><input id="englishSource" type="file" accept=".h,.txt,text/plain">
+<label for="spanishSource">Catálogo español items.h (opcional)</label><input id="spanishSource" type="file" accept=".h,.txt,text/plain">
+</section>
+<section class="step">
+<h3 style="margin-top:0">Qué se traduce en esta etapa 2.3</h3>
+<ul>
+<li>Nombres y nombres plurales de objetos que tengan equivalencia por nombre inglés.</li>
+<li>Descripciones de objetos cuando el texto inglés de tu ROM coincide con el texto del catálogo. Así se evita aplicar una descripción a un objeto con el mismo nombre pero un efecto distinto.</li>
+<li>Los nombres de máquinas pasan de TM a MT y de HM a MO, manteniendo su numeración exacta.</li>
+<li>Los objetos exclusivos de The Pit y textos no identificados se traducen solo cuando existe una equivalencia clara o una adaptación marcada; las entradas dudosas se conservan y aparecen en el informe.</li>
+</ul>
+<div class="warning"><strong>Las MT/MO quedan parcialmente pendientes:</strong> en tu ROM las 230 MT tienen «Placeholder string» como descripción, y las máquinas se relacionan con movimientos mediante otra tabla. No se asignará una descripción genérica ni se cruzarán por número. En una fase específica se leerá el movimiento que enseña cada máquina, se identificará por su nombre inglés y se le asignará su descripción localizada en español. Las descripciones de movimientos normales también se tratarán en esa fase.</div>
+<p class="small">La fuente española principal es un proyecto comunitario de localización. Esta revisión corrige textos concretos del catálogo y añade adaptaciones para objetos exclusivos o modificados en The Pit. Las descripciones manuales solo se aplican cuando el texto inglés de la ROM coincide con la cadena de referencia indicada; los textos no verificables permanecen intactos.</p>
+</section>
+<section class="step">
+<h3 style="margin-top:0">Cambios de la revisión 2.3</h3>
+<ul>
+<li>Correcciones de nombres: Soda Pop → Refresco; Dynamax Candy → Caramelo Dinamax; Poké Doll → Pokémuñeco; Moomoo Milk → Leche Mu-mu; Dire Hit → Crítico X.</li>
+<li>Se corrigen también los plurales «Caramelos Dinamax» y «Leches Mu-mu», que el catálogo comunitario mantenía en inglés.</li>
+<li>Correcciones contrastadas con la localización española: Escape Rope → Cuerda Huida; Guard Spec. → Protección X; los nombres Ataque Especial X y Defensa Especial X conservan su forma oficial.</li>
+<li>Se corrigen los plurales «Ataques Especiales X», «Defensas Especiales X», «Protecciones X» y «Discos eléctricos» (el catálogo tenía una errata: «elécrico»).</li>
+<li>Se mantiene el emparejamiento por nombre inglés y la comprobación estricta del texto inglés antes de reemplazar una descripción.</li>
+<li>Se añade la descripción de Running Shoes/Deportivas tras confirmar el changelog v2.2.0: permite evolucionar a determinadas especies.</li>
+<li>Se actualizan Lure, Super Lure y Max Lure con el aumento de encuentros salvajes, el incremento de nivel y sus duraciones de 100, 200 y 250 pasos.</li>
+<li>Max Honey/Maxipanal conserva «Revive a un Pokémon debilitado con todos sus PS», confirmado como su efecto real en The Pit.</li>
+<li>Se corrigen las descripciones de Caramelo Dinamax, Chapa plateada, Chapa dorada, Sarta de perlas y Carta retro.</li>
+<li>Twice-Spiced Radish pasa a «Rábano sazonado» y su plural a «Rábanos sazonados», que cabe en el campo de 20 bytes.</li>
+<li>El plural manual «Rábanos sazonados» tiene prioridad explícita sobre el plural del catálogo.</li>
+<li>Los plurales escritos se vuelven a leer desde la ROM y se comparan con el texto esperado; el informe registra el texto previsto, el recuperado y el resultado.</li>
+<li>El informe incorpora una auditoría completa de los objetos legibles y de sus descripciones originales y de catálogo. Así puedo revisar el contenido automáticamente sin que tengas que leer o corregir cientos de entradas.</li>
+</ul>
+<p class="small">Esta versión corrige la escritura y verificación del plural del ID 956. No acumula una ROM traducida anteriormente. Para probarla, vuelve a seleccionar la ROM inglesa original de The Pit.</p>
+</section>
+<section class="step" id="continuityMemory">
+<h3 style="margin-top:0">Memoria de continuidad del proyecto</h3>
+<p class="small">Este bloque está pensado para recuperar el contexto si el proyecto continúa en otro chat. Se incluye también al final del informe TXT generado por el traductor. No lo elimines hasta que el usuario lo pida expresamente al finalizar el proyecto.</p>
+<details>
+<summary style="cursor:pointer;font-weight:700;color:#dce8f7;padding:8px 0">Abrir memoria completa para próximas conversaciones</summary>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:620px;overflow:auto;background:#101720;border:1px solid #354354;border-radius:9px;padding:14px;color:#c8d5e5;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace">CONTEXTO DE CONTINUIDAD PARA PRÓXIMAS CONVERSACIONES
+PROYECTO: TRADUCCIÓN INTEGRAL AL ESPAÑOL DE ESPAÑA DE POKÉMON THE PIT GEN9 v2.5.1
+DOCUMENTO DE CONTINUIDAD AUTÓNOMO. Leerlo antes de modificar archivos, generar otra etapa o pedir información al usuario.
+
+1. OBJETIVO FINAL Y ALCANCE
+Crear un único traductor HTML local, sencillo y robusto que cargue la ROM inglesa original de Pokémon The Pit Gen9 v2.5.1 y aplique todos los módulos de traducción estables sobre una sola copia de ROM en memoria. El resultado final debe ser una ROM española completa.
+No se pretende que el usuario edite código, tablas, punteros ni archivos manualmente. El HTML debe funcionar localmente en un navegador, sin Gemini, sin claves, sin APIs de pago y sin facturación. Puede descargar catálogos estáticos públicos cuando sea necesario; la ROM del usuario no debe subirse a internet.
+IMPORTANTE: cada HTML nuevo es una versión mejorada del traductor, NO una ROM que acumula parches. Cada etapa/módulo se prueba de forma independiente siempre sobre la misma ROM inglesa original de The Pit. El HTML integral final combinará todos los módulos estables en una sola ejecución sobre una copia en memoria. No pedir al usuario que aplique ROMs traducidas anteriormente, salvo una prueba aislada expresamente identificada y que no se use como ROM final.
+
+2. PREFERENCIAS Y FORMA DE TRABAJO DEL USUARIO
+- Responder en español de España, de forma directa, precisa y sin frases de gancho, tono vendedor ni afirmaciones inventadas.
+- No afirmar que algo está comprobado si solo se ha comprobado técnicamente. Distinguir siempre entre: (a) análisis de datos/código, (b) escritura y verificación de bytes/punteros, y (c) funcionamiento real comprobado en emulador/juego.
+- El usuario no programa. Entregar herramientas HTML listas para usar y explicar exactamente qué ROM debe seleccionar.
+- Evitar APIs, claves, Gemini, servicios de pago o dependencias innecesarias. Preferir catálogos estáticos y reglas explícitas revisadas.
+- No hacer que el usuario repita datos ya proporcionados ni volver a probar servicios de alojamiento de informes que ya fallaron. El usuario usa GitHub para compartir informes; el conector GitHub está disponible cuando está conectado.
+- El juego tiene textos contextuales, por lo que el usuario no puede comprobar cada línea. Los informes TXT generados por cada ejecución son una fuente importante para auditar el resultado.
+- No decidir todavía el diseño estético o funcional definitivo del traductor. El usuario decidirá qué acabados visuales y funcionales conservar cuando la traducción esté terminada.
+- El usuario pidió expresamente que TODOS los informes TXT incluyan al final este apartado de continuidad, suficientemente detallado para poder retomar el trabajo en un chat nuevo. No quitarlo hasta que el usuario lo solicite expresamente al finalizar el proyecto.
+
+3. ESTADO ACTUAL Y ARCHIVOS
+Último módulo trabajado: Etapa 2, traducción de objetos.
+Última revisión técnica: Etapa 2.2.1 corregida. Se detectó que la clave manual «twice-spiced radish» no coincidía con la clave normalizada «twice spiced radish»; se corrigió y se añadió prioridad explícita para el plural manual del ID 956 y verificación de lectura posterior a la escritura. El usuario ejecutó la versión corregida sobre su ROM original y compartió el informe: ID 956, plural esperado/leído «Rábanos sazonados», 18 bytes, CORRECTO. La incidencia queda cerrada técnicamente; no equivale a validación visual en emulador.
+Última herramienta de referencia:
+Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_3_auditoria.html
+Esta nueva copia incorpora una memoria de continuidad ampliada:
+Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1_corregida_con_memoria.html
+La versión 2.2.1 corregida se ejecutó y el informe confirmó el plural del ID 956. La versión actual 2.3 añade correcciones lingüísticas y un inventario completo para auditoría automática.
+Informe de ejecución 2.2.1 compartido por el usuario:
+https://github.com/0RENN/ThePit-Traduccion/blob/main/Informe_Objetos_The_Pit_Etapa2_2_1.txt (informe compartido actualmente por el usuario; la revisión corregida genera Informe_Objetos_The_Pit_Etapa2_3_auditoria.txt)
+Repositorio de informes:
+https://github.com/0RENN/ThePit-Traduccion
+El informe publicado de la ejecución anterior mantuvo el aviso de plural del ID 956 pese a existir una regla española manual. La revisión corregida también corrige la causa detectada: la clave manual estaba escrita con guion, mientras que normalizeKey lo convertía en espacio y no encontraba la regla. La clave ahora coincide con la forma normalizada; además, el programa da prioridad explícita a «Rábanos sazonados», comprueba el límite en bytes y vuelve a leer el campo tras escribirlo. La corrección técnica está incorporada en el HTML; queda pendiente que el usuario ejecute esta versión para confirmar el resultado en su ROM.
+ROM de prueba: Pokémon The Pit Gen9 v2.5.1 inglesa, ya parcheada con el BPS oficial de The Pit, 32 MiB (33.554.432 bytes). Es la ROM original inglesa del hack antes de aplicar traducciones. No usar una ROM de salida de fases anteriores como entrada normal.
+Archivos históricos conocidos (verificar siempre ruta y versión antes de abrir o enlazar):
+- Traductor_Pokemon_The_Pit_Gen9.html: traductor de nombres de movimientos; 934 nombres traducidos.
+- Traductor_Combate_Pokemon_The_Pit_Gen9_Etapa1.html: textos de combate.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_por_nombre.html: primer módulo de objetos.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_1_corregida.html: corrección de etapa 2.1.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2.html: versión 2.2.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1.html: etapa 2.2.1.
+- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1_corregida_con_memoria.html: versión con memoria ampliada.
+No inventar que los archivos históricos siguen disponibles en el contenedor. Comprobarlos con `ls` o recuperar de Library/GitHub si es necesario.
+
+4. HISTORIAL DE FASES Y RESULTADOS CONOCIDOS
+FASE DE NOMBRES DE MOVIMIENTOS:
+- Archivo: Traductor_Pokemon_The_Pit_Gen9.html.
+- Resultado reportado: 934 nombres de movimientos traducidos con denominaciones españolas.
+- El usuario indicó que se completó correctamente, pero no se verificó individualmente todo el juego.
+
+ETAPA 1 — TEXTOS DE COMBATE:
+- Archivo: Traductor_Combate_Pokemon_The_Pit_Gen9_Etapa1.html.
+- ROM de prueba histórica: Pokemon_The_Pit_Gen9_v2.5.1_ES_combate_etapa1.gba.
+- Resultado: 39 textos de estados/efectos traducidos (confusión, sueño, veneno, congelación, parálisis y otros).
+- La escritura técnica se comprobó; no se ha afirmado que todas las frases se hayan validado visualmente en emulador.
+
+ETAPA 2 — OBJETOS:
+- Se creó primero un emparejamiento por nombre inglés, no por ID físico.
+- Se descartó la idea de que el usuario tuviera que encadenar ROMs de etapa 2.1 y 2.2. Las versiones del HTML son mejoras del mismo módulo.
+- Fuentes de catálogo usadas:
+  Inglés: https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/master/src/data/items.h
+  Español: https://raw.githubusercontent.com/ivaantxo/Pokeemerald-Base-Hispana/main/src/data/items.h
+- Regla fundamental: un objeto se empareja por su nombre inglés normalizado. La descripción solo se reemplaza si la descripción inglesa que hay en la ROM coincide con la referencia inglesa de catálogo (normalizando saltos/marcadores/espacios) o con una regla manual exacta. Si no coincide, se deja intacta. No forzar traducción solo porque coincida el nombre.
+- Resultados Etapa 2.1: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos; 446 plurales escritos; 283 campos plurales vacíos válidos; 241 descripciones escritas (incluía 8 adaptaciones manuales); 481 descripciones omitidas por falta de coincidencia; 0 descripciones no disponibles en fuente española; 230 máquinas con descripciones provisionales; 0 objetos sin catálogo. Avisos: ID 852 ilegible y plural inglés de Twice-Spiced Radish demasiado largo para el campo.
+- Resultados Etapa 2.2: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos (13 entradas manuales y 238 prefijos MT/MO); 446 plurales escritos; 283 campos plurales vacíos; 240 descripciones escritas y verificadas (6 adaptaciones manuales); 481 descripciones no coincidentes; 1 descripción ausente en fuente española; 238 prefijos TM/HM cambiados a MT/MO; 230 máquinas con descripciones provisionales; 0 objetos sin catálogo. Espacio libre reportado: 0x1F33A98–0x1F36688.
+- Resultados del informe 2.2.1 publicado por el usuario: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos; 446 plurales escritos; 283 campos plurales vacíos; 241 descripciones escritas y verificadas; 481 descripciones omitidas por no coincidir el inglés; 0 descripciones no disponibles; 238 nombres TM/HM cambiados a MT/MO; 230 MT/MO conservan descripciones provisionales; 0 objetos no encontrados; 2 avisos técnicos; espacio libre 0x1F33A98–0x1F367B8. El informe indica como aviso ID 852 ilegible y plural inglés de ID 956 de 22 bytes. La versión corregida usa la clave normalizada «twice spiced radish» para que la regla manual se encuentre, aplica el override y verifica el texto recuperado. El informe anterior no se considera corregido; falta una nueva ejecución con el HTML actualizado.
+
+5. DATOS TÉCNICOS DE LA ROM Y DEL MÓDULO DE OBJETOS
+- ROM original inglesa The Pit Gen9 v2.5.1: 32 MiB = 33.554.432 bytes; basada en Pokémon Emerald USA BPEE01.
+- El BPS de The Pit transforma una ROM Pokémon Emerald USA de 16 MiB a la ROM hack de 32 MiB.
+- Tabla de objetos:
+  ITEM_TABLE_BASE = 0x6C94E8
+  ITEM_STRIDE = 0x50
+  NAME_OFFSET = 0x10
+  PLURAL_OFFSET = 0x24
+  NAME_SIZE = 20 bytes
+  ITEM_MAX_ID = 961
+  FREE_SPACE_START = 0x1F33A98
+- IDs relevantes: ID 852 no decodificable; ID 956 Twice-Spiced Radish; ID 958 Running Shoes; ID 961 Tera Shot.
+- Las descripciones se referencian mediante punteros GBA estándar. El traductor asigna nuevas descripciones en espacio libre, alinea direcciones a 4 bytes, deduplica cadenas y actualiza punteros.
+- El mapa de caracteres es el charmap de Pokémon Esmeralda, con códigos de control. El carácter '%' se codifica como byte 0x5B. Preservar marcadores como {PKMN}, {BR_fa}, {BR_fb}, {BR_fe}, {FC_..} y otros tokens que el módulo reconozca.
+- El HTML debe validar tamaño, cabecera BPEE, nombres de control y punteros antes de escribir.
+- No alterar efectos de objetos, estadísticas, IDs, tablas ajenas, estructuras no relacionadas ni lógica del juego.
+- La verificación posterior a escritura comprueba bytes/cadenas/punteros; no demuestra que la descripción sea adecuada semánticamente ni que el objeto funcione correctamente en el emulador.
+
+6. REGLAS DE LOCALIZACIÓN Y DECISIONES YA PACTADAS
+Usar nombres oficiales/localizados de Pokémon en español de España cuando estén disponibles, no traducciones literales improvisadas.
+Nombres confirmados:
+- Soda Pop → Refresco.
+- Dynamax Candy → Caramelo Dinamax (terminología española «Dinamax», sin y).
+- Poké Doll → Pokémuñeco.
+- Moomoo Milk → Leche Mu-mu.
+- Dire Hit → Crítico X.
+- Running Shoes → Deportivas.
+- Lure → Colonia.
+- Super Lure → Supercolonia.
+- Max Lure → Colonia Máxima.
+- Max Honey → Maxipanal.
+- Twice-Spiced Radish → Rábano sazonado.
+- Bottle Cap → Chapa plateada.
+- Gold Bottle Cap → Chapa dorada.
+- Pearl String → Sarta de perlas.
+- Retro Mail → Carta retro.
+Otros manuales del HTML 2.2.1:
+- Shiny Dust → Polvo irisado; descripción «Polvo brillante que se puede utilizar con un Pokémon.»
+- Enigma Berry → Baya Enigma; descripción manual exacta: «Si la lleva un Pokémon, le restaura los PS cuando le alcanza un ataque supereficaz.»
+- Bicycle → Bici; descripción adaptada «Bicicleta plegable con la que se va más rápido que con las Deportivas.»
+- Rainbow Pearl → Perla arcoíris; descripción «Cambia el sexo de un Pokémon, si es posible.»
+- Max Soup → Maxisopa; descripción «Permite que un Pokémon compatible obtenga el factor Gigamax.»
+- Tera Shot → Disparo Tera; descripción «Recarga el Orbe Teracristal para poder usarlo en el siguiente combate.»
+- Running Shoes → Deportivas; descripción «Permite evolucionar a determinadas especies de Pokémon.»
+- Max Honey → Maxipanal; descripción «Revive a un Pokémon debilitado con todos sus PS.»
+- Twice-Spiced Radish → Rábano sazonado; plural «Rábanos sazonados». El usuario preguntó si había otro objeto con nombre parecido; la inspección de la lista de 960 objetos no encontró otro objeto de rábano. La versión corregida comprueba el plural con el encoder real de Esmeralda: «Rábanos sazonados» ocupa 18 bytes incluyendo el terminador, cabe en el campo de 20 bytes y se verifica mediante lectura posterior. Esta comprobación de codificación no sustituye la ejecución del HTML sobre la ROM real.
+- Caramelo Dinamax: descripción «Aumenta en uno el nivel Dinamax de un Pokémon.»
+- Colonia: «Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 100 pasos.»
+- Supercolonia: misma descripción, 200 pasos.
+- Colonia Máxima: misma descripción, 250 pasos.
+La mecánica de las Colonias aportada por el usuario como referencia de Let's Go: aumentan tasa de aparición de Pokémon salvajes (incluidos raros y variocolor/Shiny), incrementan en 1 el nivel de los encuentros respecto al máximo de la zona y duran 100/200/250 pasos respectivamente. Se considera base de traducción acordada; si se necesita certeza específica de The Pit, distinguir entre mecánica estándar de expansión y validación directa del código de The Pit.
+- Bottle Cap: texto corregido a «Aumenta una estadística de un Pokémon al 100, como si tuviera 31 IV.»
+- Gold Bottle Cap: «Aumenta las estadísticas de un Pokémon al 100, como si tuviera 31 IV.»
+- Pearl String: «Sarta de perlas de gran tamaño que se venden a un precio elevado.»
+- Retro Mail: «Carta con dibujos de tres Pokémon.»
+- Running Shoes: el usuario aportó changelog The Pit v2.2.0: «Add Running Shoes Evo Item To Add On Top of Friendship Evos». La descripción inglesa de ROM es «Makes certain species of Pokémon evolve.»; la traducción aprobada es «Permite evolucionar a determinadas especies de Pokémon». El efecto concreto por especie no está investigado.
+- Max Honey: el usuario confirmó explícitamente que en The Pit se usa sobre un Pokémon debilitado, lo revive y restaura el 100 % de sus PS máximos. The Pit es un roguelite de combates por pisos; Max Honey no se usa para preparar Maxisopa. No volver a marcar como pendiente ni sugerir una descripción temática de Gigamax.
+- No inventar efectos, especies, condiciones de uso ni detalles de objetos no confirmados.
+
+7. PENDIENTES ACTUALES Y SIGUIENTES PASOS
+A. Validación de la revisión 2.2.1 corregida:
+1) Ejecutar el HTML corregido con la ROM inglesa original de 32 MiB.
+2) Guardar y revisar el informe TXT nuevo; debe indicar para el ID 956 que el plural esperado y el leído son «Rábanos sazonados», que ocupa el número de bytes informado y que la verificación es CORRECTA.
+3) Si la verificación falla, conservar «Rábano sazonado» / «Rábanos sazonados» como denominación aprobada y corregir el encoder o el campo técnico; no cambiar el nombre sin consultar al usuario.
+4) Probar en emulador los objetos modificados, especialmente Deportivas, las tres Colonias, Maxipanal, Caramelo Dinamax y Rábano sazonado. No declarar validación de juego hasta que el usuario lo pruebe.
+5) Revisar el resto de las 241 descripciones escritas. No hace falta reescribir todo por sistema; corregir solo errores lingüísticos, terminología incoherente o efecto incorrecto demostrado.
+B. Cerrar etapa de objetos:
+- Las 481 descripciones cuyo inglés no coincide con la referencia no se fuerzan. Revisarlas individualmente solo cuando haya evidencia del texto correcto.
+- El ID 852 no decodificable se conserva intacto hasta disponer de una forma segura de identificarlo.
+- Las 230 descripciones provisionales de MT/MO se dejan para la fase de movimientos.
+- El módulo de objetos se considera cerrado cuando los resultados técnicos e informes sean coherentes y el usuario haya podido probar las cadenas importantes.
+C. Siguiente fase:
+- Continuar con el siguiente módulo del traductor integral (por plan de trabajo, movimientos/descripciones de MT/MO y demás textos pendientes).
+- La fase de movimientos debe mapear cada MT/MO al movimiento real mediante las tablas correspondientes de la ROM, no por el número físico de objeto ni suponiendo coincidencias de ID.
+- Mantener denominaciones oficiales de movimientos en español de España y textos de descripción localizados; comprobar longitudes, marcadores, codificación y punteros.
+- Cada nueva fase vuelve a partir de la ROM original inglesa.
+D. Integración final:
+- Integrar todos los módulos estables en un único HTML traductor que cargue la ROM original una sola vez y aplique todos los cambios a una sola copia en memoria.
+- Evitar módulos duplicados que sobrescriban el mismo texto/puntero.
+- Ejecutar verificaciones cruzadas para asegurar que los módulos no pisan datos entre sí ni consumen espacio libre incompatible.
+- El diseño estético/funcional definitivo queda aplazado hasta que la traducción esté terminada y el usuario decida los acabados.
+
+8. CRITERIOS DE CALIDAD Y SEGURIDAD QUE NO SE DEBEN CAMBIAR
+- No inventar traducciones ni mecánicas. Si no hay evidencia, marcar como pendiente y explicar qué falta.
+- No forzar descripciones cuando el texto inglés de ROM no coincide con el de referencia.
+- No asumir que los IDs de catálogo y los IDs físicos de The Pit son iguales.
+- No tocar código de efectos, stats, estructuras, datos no relacionados o direcciones fuera del módulo.
+- No aplicar una ROM de fase previa como base de la siguiente.
+- No dar por hecho que la ROM funciona en emulador porque el script haya escrito y releído correctamente.
+- Conservar los tokens de control y la codificación de Esmeralda.
+- No eliminar este bloque de continuidad de los informes TXT ni de las herramientas futuras hasta que el usuario lo autorice expresamente al final del proyecto.
+- En cada nueva versión, registrar nombre exacto del archivo, etapa, cambios, entradas esperadas, resultados de ejecución, verificaciones y pendientes.
+- Si se genera un informe TXT, este bloque debe ir al final del archivo, no al principio ni como un documento separado que el usuario pueda olvidar.
+- Si el usuario comparte un informe mediante GitHub, leerlo desde el repositorio y tratarlo como fuente de resultados de ejecución. No confundir un resumen de memoria con el informe real.
+- Mantener separación entre hechos aportados por el usuario, datos leídos de código/fuentes, hipótesis y verificaciones reales.
+
+9. INSTRUCCIÓN PARA EL ASISTENTE QUE RETOME EL PROYECTO
+Antes de responder o modificar el proyecto:
+1) Leer íntegramente este contexto.
+2) Identificar la última herramienta e informe realmente disponibles; no asumir que la última versión de la memoria coincide con la última versión del HTML.
+3) Recuperar del repositorio GitHub el informe más reciente que el usuario indique o que conste como última ejecución.
+4) Verificar los archivos de trabajo existentes antes de crear enlaces o afirmar que un archivo existe.
+5) No pedir al usuario que repita decisiones incluidas aquí.
+6) Continuar desde el siguiente paso concreto pendiente y avisar claramente si falta un archivo o dato.
+7) Si hay una contradicción entre este contexto y un informe de ejecución más reciente, conservar ambos datos, señalar la contradicción y resolverla; no borrar el historial.
+10) Al terminar cualquier nueva etapa, actualizar este bloque con el estado real y volver a incluirlo al final del informe TXT generado.
+
+FIN DEL CONTEXTO DE CONTINUIDAD. No retirar ni resumir este bloque hasta que el usuario lo pida expresamente al terminar el proyecto.
+</pre>
+</details>
+</section>
+<section class="step" id="previewSection" hidden>
+<h3 style="margin-top:0">Resultado y vista previa</h3>
+<p class="small" id="summary"></p>
+<div class="tablewrap"><table><thead><tr><th>ID físico en ROM</th><th>Nombre inglés detectado</th><th>Nombre español</th><th>Descripción española</th><th>Resultado</th></tr></thead><tbody id="preview"></tbody></table></div>
+<div class="actions"><button class="secondary" id="reportBtn">Descargar informe completo</button></div>
+</section>
+</main>
+<script>
+(() => {
+'use strict';
+const EXPECTED_SIZE=0x02000000;
+const ITEM_TABLE_BASE=0x6C94E8;
+const ITEM_STRIDE=0x50;
+const NAME_OFFSET=0x10;
+const PLURAL_OFFSET=0x24;
+const NAME_SIZE=20;
+const ITEM_MAX_ID=961;
+const FREE_SPACE_START=0x1F33A98;
+const MIN_FREE_RUN=0x10000;
+const EN_URL='https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/master/src/data/items.h';
+const ES_URL='https://raw.githubusercontent.com/ivaantxo/Pokeemerald-Base-Hispana/main/src/data/items.h';
+const decodeMap=new Map([[0x00,' ']]);
+const accented={0x01:'À',0x02:'Á',0x03:'Â',0x04:'Ç',0x05:'È',0x06:'É',0x07:'Ê',0x08:'Ë',0x09:'Ì',0x0B:'Î',0x0C:'Ï',0x0D:'Ò',0x0E:'Ó',0x0F:'Ô',0x10:'Œ',0x11:'Ù',0x12:'Ú',0x13:'Û',0x14:'Ñ',0x15:'ß',0x16:'à',0x17:'á',0x19:'ç',0x1A:'è',0x1B:'é',0x1C:'ê',0x1D:'ë',0x1E:'ì',0x20:'î',0x21:'ï',0x22:'ò',0x23:'ó',0x24:'ô',0x25:'œ',0x26:'ù',0x27:'ú',0x28:'û',0x29:'ñ',0x2A:'º',0x2B:'ª',0x2D:'&',0x2E:'+',0x35:'=',0x36:';',0x51:'¿',0x52:'¡',0x5A:'Í',0x68:'â',0x6F:'í',0xA1:'0',0xA2:'1',0xA3:'2',0xA4:'3',0xA5:'4',0xA6:'5',0xA7:'6',0xA8:'7',0xA9:'8',0xAA:'9',0xAB:'!',0xAC:'?',0xAD:'.',0xAE:'-',0xB0:'…',0xB1:'“',0xB2:'”',0xB3:'‘',0xB4:'’',0xB5:'♂',0xB6:'♀',0xB7:'¥',0xB8:',',0xB9:'×',0xBA:'/',0xF0:':',0xF1:'Ä',0xF2:'Ö',0xF3:'Ü',0xF4:'ä',0xF5:'ö',0xF6:'ü'};
+for(const [k,v] of Object.entries(accented))decodeMap.set(Number(k),v);
+for(let i=0;i<26;i++){decodeMap.set(0xBB+i,String.fromCharCode(65+i));decodeMap.set(0xD5+i,String.fromCharCode(97+i));}
+const encodeMap=new Map();for(const [k,v] of decodeMap)if(!encodeMap.has(v))encodeMap.set(v,k);
+decodeMap.set(0x5B,'%');encodeMap.set('%',0x5B); // '%' is 0x5B in the Pokémon Emerald charmap.
+encodeMap.set("'",0xB4);encodeMap.set('’',0xB4);encodeMap.set('–',0xAE);encodeMap.set('—',0xAE);
+const fcLen={1:1,2:1,3:1,4:3,5:1,6:1,7:0,8:1,9:0,10:0,11:2,12:1,13:1,14:1,15:0,16:2,17:0,18:0,19:1,20:1,21:0,22:0,23:0,24:1,25:1,26:1,27:1,28:1,29:1,30:0,31:0};
+const tokenRegex=/\{(?:FC_[0-9a-fA-F]{2}_[0-9a-fA-F]*|FD_[0-9a-fA-F]{2}|BR_(?:fa|fb|fe)|PKMN|CHAR_[0-9a-fA-F]{2})\}/g;
+function tokens(s){return (s.match(tokenRegex)||[]).sort();}
+function decodeText(rom,off){let out='',p=off;for(let n=0;n<512&&p<rom.length;n++){const x=rom[p];if(x===0xFF)return out;if(x===0xFA||x===0xFB||x===0xFE){out+=`{BR_${x.toString(16).padStart(2,'0')}}`;p++;continue;}if(x===0xFD){if(p+1>=rom.length)throw Error('Marcador FD truncado.');out+=`{FD_${rom[p+1].toString(16).padStart(2,'0')}}`;p+=2;continue;}if(x===0xFC){if(p+1>=rom.length)throw Error('Marcador FC truncado.');const cmd=rom[p+1],len=fcLen[cmd];if(len===undefined)throw Error(`Comando de texto FC desconocido: ${cmd.toString(16)}.`);if(p+2+len>rom.length)throw Error('Marcador FC incompleto.');let args='';for(let j=0;j<len;j++)args+=rom[p+2+j].toString(16).padStart(2,'0');out+=`{FC_${cmd.toString(16).padStart(2,'0')}_${args}}`;p+=2+len;continue;}if(x===0x53&&rom[p+1]===0x54){out+='{PKMN}';p+=2;continue;}if(!decodeMap.has(x))throw Error(`Carácter interno no reconocido 0x${x.toString(16)} en ${p.toString(16)}.`);out+=decodeMap.get(x);p++;}throw Error(`No se encontró el final del texto en ${off.toString(16)}.`);}
+function encodeText(s){const out=[];let p=0,m;tokenRegex.lastIndex=0;while((m=tokenRegex.exec(s))){encodeTextPart(s.slice(p,m.index),out);const t=m[0];if(t==='{PKMN}')out.push(0x53,0x54);else if(t.startsWith('{BR_'))out.push(parseInt(t.slice(4,6),16));else if(t.startsWith('{FD_'))out.push(0xFD,parseInt(t.slice(4,6),16));else if(t.startsWith('{CHAR_'))out.push(parseInt(t.slice(6,8),16));else{const parts=t.slice(1,-1).split('_'),cmd=parseInt(parts[1],16),arg=parts[2]||'';out.push(0xFC,cmd);for(let i=0;i<arg.length;i+=2)out.push(parseInt(arg.slice(i,i+2),16));}p=tokenRegex.lastIndex;}encodeTextPart(s.slice(p),out);out.push(0xFF);return out;}
+function encodeTextPart(s,out){for(const char of s){if(!encodeMap.has(char))throw Error(`El carácter «${char}» no existe en el alfabeto de Pokémon Esmeralda.`);out.push(encodeMap.get(char));}}
+function findFreeSpace(rom,start,minLen){let i=start;while(i<=rom.length-minLen){if(rom[i]===0xFF){let j=i+1;while(j<rom.length&&rom[j]===0xFF)j++;if(j-i>=minLen)return i;i=j;}else i++;}throw Error('No se encontró un bloque de espacio libre suficiente. No se ha modificado la ROM.');}
+function align4(n){return (n+3)&~3;}
+const $=id=>document.getElementById(id);
+const fileInput=$('rom'),goButton=$('go'),statusBox=$('status');
+let selectedFile=null,lastReport='';
+function status(s,kind=''){statusBox.className='status'+(kind?' '+kind:'');statusBox.textContent=s;}
+fileInput.addEventListener('change',()=>{selectedFile=fileInput.files?.[0]||null;goButton.disabled=!selectedFile;if(selectedFile)status(`Archivo seleccionado: ${selectedFile.name}\nTamaño: ${(selectedFile.size/1048576).toFixed(2)} MiB.\nPulsa el botón para comprobar la ROM.`);});
+function decodeBounded(rom,off,max){let out='',p=off;for(let n=0;n<max&&p<rom.length;n++){const x=rom[p];if(x===0xFF)return out;if(x===0xFA||x===0xFB||x===0xFE){out+=`{BR_${x.toString(16).padStart(2,'0')}}`;p++;continue;}if(x===0xFD){if(p+1>=rom.length)throw Error('Marcador FD truncado.');out+=`{FD_${rom[p+1].toString(16).padStart(2,'0')}}`;p+=2;continue;}if(x===0xFC){if(p+1>=rom.length)throw Error('Marcador FC truncado.');const cmd=rom[p+1],len=fcLen[cmd];if(len===undefined||p+2+len>rom.length)throw Error('Comando de texto FC inválido.');let args='';for(let j=0;j<len;j++)args+=rom[p+2+j].toString(16).padStart(2,'0');out+=`{FC_${cmd.toString(16).padStart(2,'0')}_${args}}`;p+=2+len;continue;}if(x===0x53&&rom[p+1]===0x54){out+='{PKMN}';p+=2;continue;}if(!decodeMap.has(x))throw Error(`Carácter interno 0x${x.toString(16)} no reconocido.`);out+=decodeMap.get(x);p++;}throw Error(`No se encontró el terminador en ${off.toString(16)}.`);}
+function readFixedField(rom,off,max){return decodeBounded(rom,off,max).replace(/\s+$/,'');}
+function readOptionalFixedField(rom,off,max){const field=rom.subarray(off,off+max);if(field.length!==max)throw Error('Campo fijo fuera de la ROM.');if(field.every(x=>x===0))return '';return readFixedField(rom,off,max);}
+function writeFixedField(rom,off,text,max){const bytes=encodeText(text);if(bytes.length>max)throw Error(`«${text}» ocupa ${bytes.length} bytes y el campo solo admite ${max}.`);const out=new Uint8Array(max);out.fill(0);out.set(bytes);rom.set(out,off);}
+function readCString(raw){return raw.replace(/\\\\/g,'\\').replace(/\\n/g,'\n').replace(/\\r/g,'\r').replace(/\\t/g,'\t').replace(/\\"/g,'"').replace(/\\'/g,"'").replace(/\\x([0-9a-fA-F]{1,2})/g,(_,h)=>String.fromCharCode(parseInt(h,16))).replace(/\\([0-7]{1,3})/g,(_,o)=>String.fromCharCode(parseInt(o,8))).replace(/\\\n/g,'');}
+function extractCStrings(expr){const out=[];const re=/"((?:\\.|[^"\\])*)"/gs;let m;while((m=re.exec(expr))!==null)out.push(readCString(m[1]));return out;}
+function stripCComments(s){return s.replace(/\/\*[\s\S]*?\*\//g,' ').replace(/\/\/[^\n]*/g,'');}
+function selectFirstConditionalBranch(s){const lines=s.split(/\r?\n/),out=[],stack=[];let active=true;for(const line of lines){const t=line.trim();if(/^#\s*(if|ifdef|ifndef)\b/.test(t)){stack.push({parent:active,firstTaken:true});active=active;continue;}if(/^#\s*(elif|else)\b/.test(t)){const f=stack[stack.length-1];if(f){active=f.parent&&!f.firstTaken;f.firstTaken=true;}continue;}if(/^#\s*endif\b/.test(t)){const f=stack.pop();if(f)active=f.parent;continue;}if(active)out.push(line);}return out.join('\n');}
+function readUntil(src,start,stopAtComma){let i=start,depth=0,quote=false,esc=false,lineComment=false,blockComment=false;for(;i<src.length;i++){const c=src[i],n=src[i+1];if(lineComment){if(c==='\n')lineComment=false;continue;}if(blockComment){if(c==='*'&&n==='/'){blockComment=false;i++;}continue;}if(quote){if(esc){esc=false;continue;}if(c==='\\'){esc=true;continue;}if(c==='"')quote=false;continue;}if(c==='/'&&n==='/'){lineComment=true;i++;continue;}if(c==='/'&&n==='*'){blockComment=true;i++;continue;}if(c==='"'){quote=true;continue;}if(c==='('||c==='['||c==='{'){depth++;continue;}if(c===')'||c===']'||c==='}'){if(depth>0)depth--;continue;}if(stopAtComma&&c===','&&depth===0)break;if(!stopAtComma&&c===';'&&depth===0)break;}return src.slice(start,i).trim();}
+function fieldExpression(block,field){const re=new RegExp('\\.'+field+'\\s*=');const m=re.exec(block);if(!m)return null;return readUntil(block,m.index+m[0].length,true);}
+function parseGlobalDescriptions(source){const defs=new Map();const tableAt=source.indexOf('const struct ItemInfo gItemsInfo');const prefix=tableAt>=0?source.slice(0,tableAt):source;const re=/(?:static\s+)?const\s+u8\s+([A-Za-z0-9_]+)\s*\[\s*\]\s*=\s*/g;let m;while((m=re.exec(prefix))!==null){const expr=readUntil(prefix,re.lastIndex,false);defs.set(m[1],expr);re.lastIndex+=expr.length+1;}return defs;}
+function resolveTextExpression(expr,defs,seen=new Set()){if(!expr)return null;let cleaned=stripCComments(expr).trim();cleaned=selectFirstConditionalBranch(cleaned).trim();if(/^[A-Za-z_][A-Za-z0-9_]*$/.test(cleaned)&&defs.has(cleaned)&&!seen.has(cleaned)){seen.add(cleaned);return resolveTextExpression(defs.get(cleaned),defs,seen);}const parts=extractCStrings(cleaned);if(!parts.length)return null;return parts.join('').replace(/\r/g,'').trim();}
+function findBraceEnd(src,open){let depth=1,quote=false,esc=false,line=false,block=false;for(let i=open+1;i<src.length;i++){const c=src[i],n=src[i+1];if(line){if(c==='\n')line=false;continue;}if(block){if(c==='*'&&n==='/'){block=false;i++;}continue;}if(quote){if(esc){esc=false;continue;}if(c==='\\'){esc=true;continue;}if(c==='"')quote=false;continue;}if(c==='/'&&n==='/'){line=true;i++;continue;}if(c==='/'&&n==='*'){block=true;i++;continue;}if(c==='"'){quote=true;continue;}if(c==='{')depth++;else if(c==='}'&&--depth===0)return i;}return -1;}
+function parseItemDefinitions(source,label){const tableAt=source.indexOf('const struct ItemInfo gItemsInfo');if(tableAt<0)throw Error(`No se encontró gItemsInfo en el catálogo ${label}.`);const defs=parseGlobalDescriptions(source),part=source.slice(tableAt),re=/\[(ITEM_[A-Z0-9_]+)\]\s*=\s*\{/g,out=new Map();let m;while((m=re.exec(part))!==null){const symbol=m[1],open=part.indexOf('{',m.index),end=findBraceEnd(part,open);if(end<0)continue;const block=part.slice(open+1,end);re.lastIndex=end+1;const nameExpr=fieldExpression(block,'name');const name=resolveTextExpression(nameExpr,defs);if(!name)continue;const plural=resolveTextExpression(fieldExpression(block,'pluralName'),defs);const description=resolveTextExpression(fieldExpression(block,'description'),defs);out.set(symbol,{symbol,name,plural,description});}if(out.size<100)throw Error(`El catálogo ${label} solo produjo ${out.size} objetos. No parece ser el archivo items.h esperado.`);return out;}
+function normalizeKey(s){return String(s||'').replace(/\{PKMN\}/gi,'Pokemon').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`]/g,"'").toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');}
+function normalizeDescription(s){return normalizeKey(String(s||'').replace(/\{BR_(?:fa|fb|fe)\}/gi,' ').replace(/\{PKMN\}/gi,' Pokemon ').replace(/\{FC_[^}]+\}|\{FD_[^}]+\}/gi,' '));}
+function tokens(s){const re=/\{(?:FC_[0-9a-fA-F]{2}_[0-9a-fA-F]*|FD_[0-9a-fA-F]{2}|BR_(?:fa|fb|fe)|PKMN|CHAR_[0-9a-fA-F]{2})\}/g;return (String(s||'').match(re)||[]).sort();}
+function hasLikelyEnglish(s){return /\b(the|and|with|when|this|that|for|from|used|your|its|one|all|hold|held|may|can|will|have|has|raises|restores|increases|boosts|prevents|reduces|more|less|than|under|during|while|after|before|upon|causes|allows|makes|gives|becomes|found|certain|species|chance|power|heals|healed|revives|fainted|catching|without|higher|lower|better|works|well|type|move|moves|damage|user|target|battle)\b/i.test(String(s||''));}
+const MANUAL_OBJECTS=new Map([
+ ['shiny dust',{spanishName:'Polvo irisado',spanishPlural:'Polvos irisados',descriptions:[{en:'A shiny powder. Can be used on a Pokemon.',es:'Polvo brillante que se puede utilizar con un Pokémon.',kind:'adaptación para objeto exclusivo del hack'}]}],
+ ['enigma berry',{spanishName:'Baya Enigma',spanishPlural:'Bayas Enigma',descriptions:[{en:'A hold item that heals from super effective moves.',es:'Si la lleva un Pokémon, le restaura los PS cuando le alcanza un ataque supereficaz.',kind:'localización española'}]}],
+ ['bicycle',{spanishName:'Bici',descriptions:[{en:'A folding bicycle that is faster than the Running Shoes.',es:'Bicicleta plegable con la que se va más rápido que con las Deportivas.',kind:'adaptación fiel al texto del hack'}]}],
+ ['running shoes',{spanishName:'Deportivas',descriptions:[{en:'Makes certain species of Pokémon evolve.',es:'Permite evolucionar a determinadas especies de Pokémon.',kind:'adaptación confirmada por el changelog de The Pit v2.2.0'}]}],
+ ['twice spiced radish',{spanishName:'Rábano sazonado',spanishPlural:'Rábanos sazonados'}], // La clave ya está normalizada: normalizeKey sustituye el guion por un espacio.
+ ['rainbow pearl',{spanishName:'Perla arcoíris',spanishPlural:'Perlas arcoíris',descriptions:[{en:'Swaps the gender of a Pokémon if possible.',es:'Cambia el sexo de un Pokémon, si es posible.',kind:'adaptación para objeto exclusivo del hack'}]}],
+ ['max soup',{spanishName:'Maxisopa',descriptions:[{en:'Enables a Pokémon to gigantamax if possible.',es:'Permite que un Pokémon compatible obtenga el factor Gigamax.',kind:'terminología oficial adaptada al efecto del hack'}]}],
+ ['tera shot',{spanishName:'Disparo Tera',descriptions:[{en:'Recharges the Tera Orb to use it in the next battle.',es:'Recarga el Orbe Teracristal para poder usarlo en el siguiente combate.',kind:'adaptación de objeto exclusivo del hack'}]}],
+ // Correcciones de denominación para español de España, verificadas en la localización oficial.
+ ['soda pop',{spanishName:'Refresco'}],
+ ['dynamax candy',{spanishName:'Caramelo Dinamax',spanishPlural:'Caramelos Dinamax'}],
+ ['poke doll',{spanishName:'Pokémuñeco'}],
+ ['moomoo milk',{spanishName:'Leche Mu-mu',spanishPlural:'Leches Mu-mu'}],
+ ['dire hit',{spanishName:'Crítico X'}],
+ // Correcciones verificadas en la localización española de Pokémon y en la revisión de los plurales del catálogo.
+ ['escape rope',{spanishName:'Cuerda Huida',spanishPlural:'Cuerdas Huida'}],
+ ['x sp atk',{spanishName:'Ataque Especial X',spanishPlural:'Ataques Especiales X'}],
+ ['x sp def',{spanishName:'Defensa Especial X',spanishPlural:'Defensas Especiales X'}],
+ ['guard spec',{spanishName:'Protección X',spanishPlural:'Protecciones X'}],
+ ['electric memory',{spanishName:'Disco eléctrico',spanishPlural:'Discos eléctricos'}]
+]);
+const SPANISH_DESCRIPTION_FIXES=new Map([
+ ['dynamax candy','Aumenta en uno el nivel Dinamax de un Pokémon.'],
+ ['lure','Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 100 pasos.'],
+ ['super lure','Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 200 pasos.'],
+ ['max lure','Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 250 pasos.'],
+ ['bottle cap','Aumenta una estadística de un Pokémon al 100, como si tuviera 31 IV.'],
+ ['gold bottle cap','Aumenta las estadísticas de un Pokémon al 100, como si tuviera 31 IV.'],
+ ['pearl string','Sarta de perlas de gran tamaño que se venden a un precio elevado.'],
+ ['retro mail','Carta con dibujos de tres Pokémon.']
+]);
+const CONTINUITY_CONTEXT="CONTEXTO DE CONTINUIDAD PARA PRÓXIMAS CONVERSACIONES\nPROYECTO: TRADUCCIÓN INTEGRAL AL ESPAÑOL DE ESPAÑA DE POKÉMON THE PIT GEN9 v2.5.1\nDOCUMENTO DE CONTINUIDAD AUTÓNOMO. Leerlo antes de modificar archivos, generar otra etapa o pedir información al usuario.\n\n1. OBJETIVO FINAL Y ALCANCE\nCrear un único traductor HTML local, sencillo y robusto que cargue la ROM inglesa original de Pokémon The Pit Gen9 v2.5.1 y aplique todos los módulos de traducción estables sobre una sola copia de ROM en memoria. El resultado final debe ser una ROM española completa.\nNo se pretende que el usuario edite código, tablas, punteros ni archivos manualmente. El HTML debe funcionar localmente en un navegador, sin Gemini, sin claves, sin APIs de pago y sin facturación. Puede descargar catálogos estáticos públicos cuando sea necesario; la ROM del usuario no debe subirse a internet.\nIMPORTANTE: cada HTML nuevo es una versión mejorada del traductor, NO una ROM que acumula parches. Cada etapa/módulo se prueba de forma independiente siempre sobre la misma ROM inglesa original de The Pit. El HTML integral final combinará todos los módulos estables en una sola ejecución sobre una copia en memoria. No pedir al usuario que aplique ROMs traducidas anteriormente, salvo una prueba aislada expresamente identificada y que no se use como ROM final.\n\n2. PREFERENCIAS Y FORMA DE TRABAJO DEL USUARIO\n- Responder en español de España, de forma directa, precisa y sin frases de gancho, tono vendedor ni afirmaciones inventadas.\n- No afirmar que algo está comprobado si solo se ha comprobado técnicamente. Distinguir siempre entre: (a) análisis de datos/código, (b) escritura y verificación de bytes/punteros, y (c) funcionamiento real comprobado en emulador/juego.\n- El usuario no programa. Entregar herramientas HTML listas para usar y explicar exactamente qué ROM debe seleccionar.\n- Evitar APIs, claves, Gemini, servicios de pago o dependencias innecesarias. Preferir catálogos estáticos y reglas explícitas revisadas.\n- No hacer que el usuario repita datos ya proporcionados ni volver a probar servicios de alojamiento de informes que ya fallaron. El usuario usa GitHub para compartir informes; el conector GitHub está disponible cuando está conectado.\n- El juego tiene textos contextuales, por lo que el usuario no puede comprobar cada línea. Los informes TXT generados por cada ejecución son una fuente importante para auditar el resultado.\n- No decidir todavía el diseño estético o funcional definitivo del traductor. El usuario decidirá qué acabados visuales y funcionales conservar cuando la traducción esté terminada.\n- El usuario pidió expresamente que TODOS los informes TXT incluyan al final este apartado de continuidad, suficientemente detallado para poder retomar el trabajo en un chat nuevo. No quitarlo hasta que el usuario lo solicite expresamente al finalizar el proyecto.\n\n3. ESTADO ACTUAL Y ARCHIVOS\nÚltimo módulo trabajado: Etapa 2, traducción de objetos.\nÚltima herramienta de referencia:\nTraductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1.html\nEsta nueva copia incorpora una memoria de continuidad ampliada:\nTraductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1_corregida_con_memoria.html\nLa versión 2.2.1 corregida se ejecutó y el informe confirmó el plural del ID 956. La versión actual 2.3 añade correcciones lingüísticas y un inventario completo para auditoría automática.\nInforme de ejecución 2.2.1 compartido por el usuario:\nhttps://github.com/0RENN/ThePit-Traduccion/blob/main/Informe_Objetos_The_Pit_Etapa2_2_1.txt (informe compartido actualmente por el usuario; la revisión corregida genera Informe_Objetos_The_Pit_Etapa2_3_auditoria.txt)\nRepositorio de informes:\nhttps://github.com/0RENN/ThePit-Traduccion\nEl informe publicado de la ejecución anterior mantuvo el aviso de plural del ID 956 pese a existir una regla española manual. La revisión corregida también corrige la causa detectada: la clave manual estaba escrita con guion, mientras que normalizeKey lo convertía en espacio y no encontraba la regla. La clave ahora coincide con la forma normalizada; además, el programa da prioridad explícita a «Rábanos sazonados», comprueba el límite en bytes y vuelve a leer el campo tras escribirlo. La corrección técnica está incorporada en el HTML; queda pendiente que el usuario ejecute esta versión para confirmar el resultado en su ROM.\nROM de prueba: Pokémon The Pit Gen9 v2.5.1 inglesa, ya parcheada con el BPS oficial de The Pit, 32 MiB (33.554.432 bytes). Es la ROM original inglesa del hack antes de aplicar traducciones. No usar una ROM de salida de fases anteriores como entrada normal.\nArchivos históricos conocidos (verificar siempre ruta y versión antes de abrir o enlazar):\n- Traductor_Pokemon_The_Pit_Gen9.html: traductor de nombres de movimientos; 934 nombres traducidos.\n- Traductor_Combate_Pokemon_The_Pit_Gen9_Etapa1.html: textos de combate.\n- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_por_nombre.html: primer módulo de objetos.\n- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_1_corregida.html: corrección de etapa 2.1.\n- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2.html: versión 2.2.\n- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1.html: etapa 2.2.1.\n- Traductor_Objetos_Pokemon_The_Pit_Gen9_Etapa2_2_1_corregida_con_memoria.html: versión con memoria ampliada.\nNo inventar que los archivos históricos siguen disponibles en el contenedor. Comprobarlos con `ls` o recuperar de Library/GitHub si es necesario.\n\n4. HISTORIAL DE FASES Y RESULTADOS CONOCIDOS\nFASE DE NOMBRES DE MOVIMIENTOS:\n- Archivo: Traductor_Pokemon_The_Pit_Gen9.html.\n- Resultado reportado: 934 nombres de movimientos traducidos con denominaciones españolas.\n- El usuario indicó que se completó correctamente, pero no se verificó individualmente todo el juego.\n\nETAPA 1 — TEXTOS DE COMBATE:\n- Archivo: Traductor_Combate_Pokemon_The_Pit_Gen9_Etapa1.html.\n- ROM de prueba histórica: Pokemon_The_Pit_Gen9_v2.5.1_ES_combate_etapa1.gba.\n- Resultado: 39 textos de estados/efectos traducidos (confusión, sueño, veneno, congelación, parálisis y otros).\n- La escritura técnica se comprobó; no se ha afirmado que todas las frases se hayan validado visualmente en emulador.\n\nETAPA 2 — OBJETOS:\n- Se creó primero un emparejamiento por nombre inglés, no por ID físico.\n- Se descartó la idea de que el usuario tuviera que encadenar ROMs de etapa 2.1 y 2.2. Las versiones del HTML son mejoras del mismo módulo.\n- Fuentes de catálogo usadas:\n  Inglés: https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/master/src/data/items.h\n  Español: https://raw.githubusercontent.com/ivaantxo/Pokeemerald-Base-Hispana/main/src/data/items.h\n- Regla fundamental: un objeto se empareja por su nombre inglés normalizado. La descripción solo se reemplaza si la descripción inglesa que hay en la ROM coincide con la referencia inglesa de catálogo (normalizando saltos/marcadores/espacios) o con una regla manual exacta. Si no coincide, se deja intacta. No forzar traducción solo porque coincida el nombre.\n- Resultados Etapa 2.1: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos; 446 plurales escritos; 283 campos plurales vacíos válidos; 241 descripciones escritas (incluía 8 adaptaciones manuales); 481 descripciones omitidas por falta de coincidencia; 0 descripciones no disponibles en fuente española; 230 máquinas con descripciones provisionales; 0 objetos sin catálogo. Avisos: ID 852 ilegible y plural inglés de Twice-Spiced Radish demasiado largo para el campo.\n- Resultados Etapa 2.2: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos (13 entradas manuales y 238 prefijos MT/MO); 446 plurales escritos; 283 campos plurales vacíos; 240 descripciones escritas y verificadas (6 adaptaciones manuales); 481 descripciones no coincidentes; 1 descripción ausente en fuente española; 238 prefijos TM/HM cambiados a MT/MO; 230 máquinas con descripciones provisionales; 0 objetos sin catálogo. Espacio libre reportado: 0x1F33A98–0x1F36688.\n- Resultados del informe 2.2.1 publicado por el usuario: 960 objetos legibles; 722 asociados a catálogo; 952 nombres traducidos/corregidos; 446 plurales escritos; 283 campos plurales vacíos; 241 descripciones escritas y verificadas; 481 descripciones omitidas por no coincidir el inglés; 0 descripciones no disponibles; 238 nombres TM/HM cambiados a MT/MO; 230 MT/MO conservan descripciones provisionales; 0 objetos no encontrados; 2 avisos técnicos; espacio libre 0x1F33A98–0x1F367B8. El informe indica como aviso ID 852 ilegible y plural inglés de ID 956 de 22 bytes. La versión corregida usa la clave normalizada «twice spiced radish» para que la regla manual se encuentre, aplica el override y verifica el texto recuperado. El informe anterior no se considera corregido; falta una nueva ejecución con el HTML actualizado.\n\n5. DATOS TÉCNICOS DE LA ROM Y DEL MÓDULO DE OBJETOS\n- ROM original inglesa The Pit Gen9 v2.5.1: 32 MiB = 33.554.432 bytes; basada en Pokémon Emerald USA BPEE01.\n- El BPS de The Pit transforma una ROM Pokémon Emerald USA de 16 MiB a la ROM hack de 32 MiB.\n- Tabla de objetos:\n  ITEM_TABLE_BASE = 0x6C94E8\n  ITEM_STRIDE = 0x50\n  NAME_OFFSET = 0x10\n  PLURAL_OFFSET = 0x24\n  NAME_SIZE = 20 bytes\n  ITEM_MAX_ID = 961\n  FREE_SPACE_START = 0x1F33A98\n- IDs relevantes: ID 852 no decodificable; ID 956 Twice-Spiced Radish; ID 958 Running Shoes; ID 961 Tera Shot.\n- Las descripciones se referencian mediante punteros GBA estándar. El traductor asigna nuevas descripciones en espacio libre, alinea direcciones a 4 bytes, deduplica cadenas y actualiza punteros.\n- El mapa de caracteres es el charmap de Pokémon Esmeralda, con códigos de control. El carácter '%' se codifica como byte 0x5B. Preservar marcadores como {PKMN}, {BR_fa}, {BR_fb}, {BR_fe}, {FC_..} y otros tokens que el módulo reconozca.\n- El HTML debe validar tamaño, cabecera BPEE, nombres de control y punteros antes de escribir.\n- No alterar efectos de objetos, estadísticas, IDs, tablas ajenas, estructuras no relacionadas ni lógica del juego.\n- La verificación posterior a escritura comprueba bytes/cadenas/punteros; no demuestra que la descripción sea adecuada semánticamente ni que el objeto funcione correctamente en el emulador.\n\n6. REGLAS DE LOCALIZACIÓN Y DECISIONES YA PACTADAS\nUsar nombres oficiales/localizados de Pokémon en español de España cuando estén disponibles, no traducciones literales improvisadas.\nNombres confirmados:\n- Soda Pop → Refresco.\n- Dynamax Candy → Caramelo Dinamax (terminología española «Dinamax», sin y).\n- Poké Doll → Pokémuñeco.\n- Moomoo Milk → Leche Mu-mu.\n- Dire Hit → Crítico X.\n- Running Shoes → Deportivas.\n- Lure → Colonia.\n- Super Lure → Supercolonia.\n- Max Lure → Colonia Máxima.\n- Max Honey → Maxipanal.\n- Twice-Spiced Radish → Rábano sazonado.\n- Bottle Cap → Chapa plateada.\n- Gold Bottle Cap → Chapa dorada.\n- Pearl String → Sarta de perlas.\n- Retro Mail → Carta retro.\nOtros manuales del HTML 2.2.1:\n- Shiny Dust → Polvo irisado; descripción «Polvo brillante que se puede utilizar con un Pokémon.»\n- Enigma Berry → Baya Enigma; descripción manual exacta: «Si la lleva un Pokémon, le restaura los PS cuando le alcanza un ataque supereficaz.»\n- Bicycle → Bici; descripción adaptada «Bicicleta plegable con la que se va más rápido que con las Deportivas.»\n- Rainbow Pearl → Perla arcoíris; descripción «Cambia el sexo de un Pokémon, si es posible.»\n- Max Soup → Maxisopa; descripción «Permite que un Pokémon compatible obtenga el factor Gigamax.»\n- Tera Shot → Disparo Tera; descripción «Recarga el Orbe Teracristal para poder usarlo en el siguiente combate.»\n- Running Shoes → Deportivas; descripción «Permite evolucionar a determinadas especies de Pokémon.»\n- Max Honey → Maxipanal; descripción «Revive a un Pokémon debilitado con todos sus PS.»\n- Twice-Spiced Radish → Rábano sazonado; plural «Rábanos sazonados». El usuario preguntó si había otro objeto con nombre parecido; la inspección de la lista de 960 objetos no encontró otro objeto de rábano. La versión corregida comprueba el plural con el encoder real de Esmeralda: «Rábanos sazonados» ocupa 18 bytes incluyendo el terminador, cabe en el campo de 20 bytes y se verifica mediante lectura posterior. Esta comprobación de codificación no sustituye la ejecución del HTML sobre la ROM real.\n- Caramelo Dinamax: descripción «Aumenta en uno el nivel Dinamax de un Pokémon.»\n- Colonia: «Aumenta los encuentros con Pokémon salvajes, incluidos los raros y variocolor, y sube su nivel en 1 durante 100 pasos.»\n- Supercolonia: misma descripción, 200 pasos.\n- Colonia Máxima: misma descripción, 250 pasos.\nLa mecánica de las Colonias aportada por el usuario como referencia de Let's Go: aumentan tasa de aparición de Pokémon salvajes (incluidos raros y variocolor/Shiny), incrementan en 1 el nivel de los encuentros respecto al máximo de la zona y duran 100/200/250 pasos respectivamente. Se considera base de traducción acordada; si se necesita certeza específica de The Pit, distinguir entre mecánica estándar de expansión y validación directa del código de The Pit.\n- Bottle Cap: texto corregido a «Aumenta una estadística de un Pokémon al 100, como si tuviera 31 IV.»\n- Gold Bottle Cap: «Aumenta las estadísticas de un Pokémon al 100, como si tuviera 31 IV.»\n- Pearl String: «Sarta de perlas de gran tamaño que se venden a un precio elevado.»\n- Retro Mail: «Carta con dibujos de tres Pokémon.»\n- Running Shoes: el usuario aportó changelog The Pit v2.2.0: «Add Running Shoes Evo Item To Add On Top of Friendship Evos». La descripción inglesa de ROM es «Makes certain species of Pokémon evolve.»; la traducción aprobada es «Permite evolucionar a determinadas especies de Pokémon». El efecto concreto por especie no está investigado.\n- Max Honey: el usuario confirmó explícitamente que en The Pit se usa sobre un Pokémon debilitado, lo revive y restaura el 100 % de sus PS máximos. The Pit es un roguelite de combates por pisos; Max Honey no se usa para preparar Maxisopa. No volver a marcar como pendiente ni sugerir una descripción temática de Gigamax.\n- No inventar efectos, especies, condiciones de uso ni detalles de objetos no confirmados.\n\n7. PENDIENTES ACTUALES Y SIGUIENTES PASOS\nA. Validación de la revisión 2.2.1 corregida:\n1) Ejecutar el HTML corregido con la ROM inglesa original de 32 MiB.\n2) Guardar y revisar el informe TXT nuevo; para el ID 956 debe indicar que el plural esperado y el leído son «Rábanos sazonados», que ocupa 18 bytes y que la verificación es CORRECTA.\n3) Si la verificación falla, mantener la denominación aprobada y corregir el encoder o el campo técnico; no cambiar el nombre sin consultar al usuario.\n4) Probar en emulador los objetos modificados, especialmente Deportivas, las tres Colonias, Maxipanal, Caramelo Dinamax y Rábano sazonado. No declarar validación de juego hasta que el usuario lo pruebe.\n5) Revisar el resto de las 241 descripciones escritas. No hace falta reescribir todo por sistema; corregir solo errores lingüísticos, terminología incoherente o efecto incorrecto demostrado.\nB. Cerrar etapa de objetos:\n- Las 481 descripciones cuyo inglés no coincide con la referencia no se fuerzan. Revisarlas individualmente solo cuando haya evidencia del texto correcto.\n- El ID 852 no decodificable se conserva intacto hasta disponer de una forma segura de identificarlo.\n- Las 230 descripciones provisionales de MT/MO se dejan para la fase de movimientos.\n- El módulo de objetos se considera cerrado cuando los resultados técnicos e informes sean coherentes y el usuario haya podido probar las cadenas importantes.\nC. Siguiente fase:\n- Continuar con el siguiente módulo del traductor integral (por plan de trabajo, movimientos/descripciones de MT/MO y demás textos pendientes).\n- La fase de movimientos debe mapear cada MT/MO al movimiento real mediante las tablas correspondientes de la ROM, no por el número físico de objeto ni suponiendo coincidencias de ID.\n- Mantener denominaciones oficiales de movimientos en español de España y textos de descripción localizados; comprobar longitudes, marcadores, codificación y punteros.\n- Cada nueva fase vuelve a partir de la ROM original inglesa.\nD. Integración final:\n- Integrar todos los módulos estables en un único HTML traductor que cargue la ROM original una sola vez y aplique todos los cambios a una sola copia en memoria.\n- Evitar módulos duplicados que sobrescriban el mismo texto/puntero.\n- Ejecutar verificaciones cruzadas para asegurar que los módulos no pisan datos entre sí ni consumen espacio libre incompatible.\n- El diseño estético/funcional definitivo queda aplazado hasta que la traducción esté terminada y el usuario decida los acabados.\n\n8. CRITERIOS DE CALIDAD Y SEGURIDAD QUE NO SE DEBEN CAMBIAR\n- No inventar traducciones ni mecánicas. Si no hay evidencia, marcar como pendiente y explicar qué falta.\n- No forzar descripciones cuando el texto inglés de ROM no coincide con el de referencia.\n- No asumir que los IDs de catálogo y los IDs físicos de The Pit son iguales.\n- No tocar código de efectos, stats, estructuras, datos no relacionados o direcciones fuera del módulo.\n- No aplicar una ROM de fase previa como base de la siguiente.\n- No dar por hecho que la ROM funciona en emulador porque el script haya escrito y releído correctamente.\n- Conservar los tokens de control y la codificación de Esmeralda.\n- No eliminar este bloque de continuidad de los informes TXT ni de las herramientas futuras hasta que el usuario lo autorice expresamente al final del proyecto.\n- En cada nueva versión, registrar nombre exacto del archivo, etapa, cambios, entradas esperadas, resultados de ejecución, verificaciones y pendientes.\n- Si se genera un informe TXT, este bloque debe ir al final del archivo, no al principio ni como un documento separado que el usuario pueda olvidar.\n- Si el usuario comparte un informe mediante GitHub, leerlo desde el repositorio y tratarlo como fuente de resultados de ejecución. No confundir un resumen de memoria con el informe real.\n- Mantener separación entre hechos aportados por el usuario, datos leídos de código/fuentes, hipótesis y verificaciones reales.\n\n9. INSTRUCCIÓN PARA EL ASISTENTE QUE RETOME EL PROYECTO\nAntes de responder o modificar el proyecto:\n1) Leer íntegramente este contexto.\n2) Identificar la última herramienta e informe realmente disponibles; no asumir que la última versión de la memoria coincide con la última versión del HTML.\n3) Recuperar del repositorio GitHub el informe más reciente que el usuario indique o que conste como última ejecución.\n4) Verificar los archivos de trabajo existentes antes de crear enlaces o afirmar que un archivo existe.\n5) No pedir al usuario que repita decisiones incluidas aquí.\n6) Continuar desde el siguiente paso concreto pendiente y avisar claramente si falta un archivo o dato.\n7) Si hay una contradicción entre este contexto y un informe de ejecución más reciente, conservar ambos datos, señalar la contradicción y resolverla; no borrar el historial.\n10) Al terminar cualquier nueva etapa, actualizar este bloque con el estado real y volver a incluirlo al final del informe TXT generado.\n\n11. ACTUALIZACIÓN DE AUDITORÍA LINGÜÍSTICA — ETAPA 2.3\nLa auditoría inicial de los catálogos inglés/español detectó y corrigió estos casos en el HTML 2.3:\n- Dynamax Candy: nombre «Caramelo Dinamax» y plural manual «Caramelos Dinamax» (el catálogo español escribía Dynamax con y).\n- Moomoo Milk: nombre «Leche Mu-mu» y plural manual «Leches Mu-mu» (el catálogo español conservaba Moomoo).\n- Escape Rope: «Cuerda Huida» / «Cuerdas Huida», denominación de España documentada en WikiDex.\n- X Sp. Atk: «Ataque Especial X» / «Ataques Especiales X»; se corrige la concordancia del adjetivo en plural.\n- X Sp. Def: «Defensa Especial X» / «Defensas Especiales X»; se corrige la concordancia del adjetivo en plural.\n- Guard Spec.: «Protección X» / «Protecciones X»; el catálogo «Guardia especial» no corresponde al nombre localizado español.\n- Electric Memory: «Disco eléctrico» / «Discos eléctricos»; el plural del catálogo contenía el error tipográfico «elécrico».\nLa comparación de plural ahora exige coincidencia exacta de texto, no solo coincidencia normalizada, para corregir también mayúsculas y tildes.\nEl HTML 2.3 amplía el informe TXT con un inventario de todos los objetos legibles: ID físico, nombre inglés, nombre español propuesto, plural de catálogo/regla, plural original de ROM, descripción original de ROM, descripción inglesa/española de catálogo y estado. Esto permite que el asistente revise el contenido sin pedir al usuario que lea cientos de entradas.\nFuentes de terminología consultadas: WikiDex para Cuerda Huida, Ataque Especial X, Defensa Especial X y Protección X; los catálogos públicos items.h de pokeemerald-expansion y Pokeemerald-Base-Hispana para el resto. Referencias consultadas en la conversación: https://www.wikidex.net/wiki/Cuerda_de_huida ; https://www.wikidex.net/wiki/Ataque_especial_X ; https://www.wikidex.net/wiki/Def._Esp._X ; https://www.wikidex.net/wiki/Protecci%C3%B3n_X ; https://www.wikidex.net/wiki/Disco_El%C3%A9ctrico ; https://www.wikidex.net/wiki/Leche_mu-mu .\nPendiente: el usuario debe ejecutar el HTML 2.3 sobre la ROM inglesa original de 32 MiB y compartir Informe_Objetos_The_Pit_Etapa2_3_auditoria.txt. Con ese inventario se revisarán automáticamente todos los nombres/plurales y las 481 descripciones discrepantes. No necesita inspeccionar manualmente el TXT. La ejecución y escritura técnica aún no se han realizado con esta versión; tampoco hay validación de emulador de estos cambios.\n\nFIN DEL CONTEXTO DE CONTINUIDAD. No retirar ni resumir este bloque hasta que el usuario lo pida expresamente al terminar el proyecto.\n";
+const MANUAL_DESCRIPTION_OVERRIDES=new Map([]); // Las correcciones del catálogo se aplican solo después de validar la coincidencia inglesa.
+function buildEnglishNameLookup(enDefs,esDefs){const byName=new Map(),stats={paired:0,missingSpanish:0,ambiguous:0};for(const [symbol,en] of enDefs){const es=esDefs.get(symbol);if(!es||!es.name){stats.missingSpanish++;continue;}const key=normalizeKey(en.name);if(!key)continue;const candidate={symbol,englishName:en.name,spanishName:es.name,englishPlural:en.plural,spanishPlural:es.plural,englishDescription:en.description,spanishDescription:SPANISH_DESCRIPTION_FIXES.get(normalizeKey(en.name))||es.description};if(!byName.has(key))byName.set(key,[]);byName.get(key).push(candidate);stats.paired++;}for(const [k,v] of byName){if(v.length>1){const signatures=new Set(v.map(x=>[x.spanishName,x.spanishDescription].join('\0')));if(signatures.size===1)byName.set(k,[v[0]]);else{byName.delete(k);stats.ambiguous++;}}}return {byName,stats};}
+function findFreeSpace(rom,start,minLen){let i=start;while(i<=rom.length-minLen){if(rom[i]===0xFF){let j=i+1;while(j<rom.length&&rom[j]===0xFF)j++;if(j-i>=minLen)return i;i=j;}else i++;}throw Error('No se encontró un bloque libre de al menos 64 KiB para alojar las nuevas descripciones. No se ha modificado la ROM.');}
+function align4(n){return (n+3)&~3;}
+function verifyRom(rom){if(rom.length!==EXPECTED_SIZE)throw Error(`Tamaño no válido: ${rom.length} bytes. Se esperan 32 MiB.`);const title=new TextDecoder('ascii').decode(rom.slice(0xA0,0xAC)),code=new TextDecoder('ascii').decode(rom.slice(0xAC,0xB0));if(!title.startsWith('POKEMON EMER')||code!=='BPEE')throw Error('La cabecera no corresponde a Pokémon Esmeralda USA usado como base de The Pit.');const sample=(id)=>readFixedField(rom,ITEM_TABLE_BASE+id*ITEM_STRIDE+NAME_OFFSET,NAME_SIZE);const checks=[[1,['Poké Ball']],[582,['TM01','MT01']],[811,['TM230','MT230']],[812,['HM01','MO01']],[961,['Tera Shot']]];for(const [id,accepted] of checks){let found='';try{found=sample(id);}catch{}if(!accepted.includes(found))throw Error(`La tabla de objetos no coincide con esta revisión del hack: en la posición de control ${id} se encontró «${found}». No se ha modificado la ROM.`);}return true;}
+function readDescription(rom,entry){const ptr=new DataView(rom.buffer).getUint32(entry+8,true),off=ptr-0x08000000;if(ptr<0x08000000||off<0||off>=rom.length)throw Error('Puntero de descripción fuera de la ROM.');return {ptr,off,text:decodeBounded(rom,off,700)};}
+function allocateDescriptions(rom,view,entries,report){if(!entries.length)return;let cursor=findFreeSpace(rom,FREE_SPACE_START,MIN_FREE_RUN);report.freeStart=cursor;const dedup=new Map();for(const e of entries){const encoded=encodeText(e.text.replace(/\r/g,'').replace(/\n/g,'{BR_fe}'));const key=Array.from(encoded).join(',');let target=dedup.get(key);if(target===undefined){if(cursor+encoded.length>=rom.length)throw Error('Se ha agotado el espacio libre de la ROM.');target=cursor;rom.set(encoded,cursor);cursor=align4(cursor+encoded.length);dedup.set(key,target);}view.setUint32(e.entry+8,0x08000000+target,true);}report.freeEnd=cursor;report.descriptionPointers=entries.length;}
+function recalcHeader(rom){let sum=0;for(let i=0xA0;i<=0xBC;i++)sum=(sum+rom[i])&0xFF;rom[0xBD]=(-sum-0x19)&0xFF;}
+function applyTranslation(rom,lookup){
+const view=new DataView(rom.buffer),report={scanCount:0,matched:0,nameWrites:0,pluralWrites:0,descriptionWrites:0,manualDescriptionWrites:0,descriptionMismatch:0,sourceDescriptionMissing:0,unmatched:[],unmatchedCount:0,ambiguous:[],skipped:[],machineNames:0,machinePlaceholders:0,preview:[],freeStart:0,freeEnd:0,descriptionPointers:0,manualNameWrites:0,emptyPluralFields:0,pluralChecks:[],auditEntries:[],reviewNotes:[
+'Las descripciones cuyo texto inglés no coincide exactamente con la referencia siguen sin traducirse. Se incluirán sus textos originales y las referencias de catálogo en la auditoría completa para poder revisarlas sin forzar traducciones.',
+'El ID físico 852 no se puede decodificar con seguridad y se deja intacto.'
+]};
+const pending=[];const dedupePreview=new Set();
+for(let id=1;id<=ITEM_MAX_ID;id++){
+ const entry=ITEM_TABLE_BASE+id*ITEM_STRIDE;if(entry+ITEM_STRIDE>rom.length)break;
+ let englishName;try{englishName=readFixedField(rom,entry+NAME_OFFSET,NAME_SIZE);}catch{report.skipped.push(`ID físico ${id}: nombre no decodificable; se deja intacto.`);continue;}
+ if(!englishName)continue;report.scanCount++;
+ const machine=englishName.match(/^(TM|HM)(\d{1,3})$/i);
+ if(machine){if($('machines').checked){const prefix=machine[1].toUpperCase()==='TM'?'MT':'MO';const translated=prefix+machine[2];if(translated!==englishName){try{writeFixedField(rom,entry+NAME_OFFSET,translated,NAME_SIZE);report.machineNames++;report.nameWrites++;report.preview.push({id,englishName,spanishName:translated,desc:'',result:'Prefijo de máquina traducido'});}catch(e){report.skipped.push(`ID ${id} ${englishName}: no se pudo escribir ${translated}: ${e.message}`);}}}const d=readDescription(rom,entry);if(d.text.toLowerCase().includes('placeholder'))report.machinePlaceholders++;report.auditEntries.push({id,englishName,spanishName:machine[1].toUpperCase()==='TM'?'MT'+machine[2]:'MO'+machine[2],spanishPlural:'',romPlural:'',romDescription:d.text,englishDescription:'',spanishDescription:'',status:'Máquina: descripción reservada para la fase de movimientos'});continue;}
+ const key=normalizeKey(englishName),candidates=lookup.byName.get(key),manual=MANUAL_OBJECTS.get(key);
+ if(!candidates&&!manual){report.unmatchedCount++;if(report.unmatched.length<300)report.unmatched.push({id,name:englishName});let d='';let pl='';try{d=readDescription(rom,entry).text;}catch{}try{pl=readOptionalFixedField(rom,entry+PLURAL_OFFSET,NAME_SIZE);}catch{}report.auditEntries.push({id,englishName,spanishName:'(sin catálogo)',spanishPlural:'',romPlural:pl,romDescription:d,englishDescription:'',spanishDescription:'',status:'Sin coincidencia de catálogo'});continue;}
+ const baseItem=candidates?.[0]||{englishName,spanishName:manual.spanishName||englishName,englishPlural:null,spanishPlural:manual.spanishPlural||null,englishDescription:null,spanishDescription:null};
+ const item={...baseItem};if(manual?.spanishName)item.spanishName=manual.spanishName;if(manual&&Object.prototype.hasOwnProperty.call(manual,'spanishPlural'))item.spanishPlural=manual.spanishPlural;
+ report.matched++;
+ let auditOriginalPlural='',auditOriginalDescription='';try{auditOriginalPlural=readOptionalFixedField(rom,entry+PLURAL_OFFSET,NAME_SIZE);}catch{}try{auditOriginalDescription=readDescription(rom,entry).text;}catch{}
+ let newName=(item.spanishName||englishName).replace(/Pokémon/gi,'{PKMN}');
+ if($('names').checked&&newName&&englishName!==newName){
+  try{writeFixedField(rom,entry+NAME_OFFSET,newName,NAME_SIZE);report.nameWrites++;if(manual?.spanishName)report.manualNameWrites++;}
+  catch(e){report.skipped.push(`ID físico ${id} «${englishName}»: nombre español «${newName}» omitido: ${e.message}`);}
+ }
+ if($('names').checked&&item.spanishPlural){
+  const expectedPlural=item.spanishPlural.replace(/Pokémon/gi,'{PKMN}');
+  try{
+   const oldPlural=readOptionalFixedField(rom,entry+PLURAL_OFFSET,NAME_SIZE);
+   if(!oldPlural)report.emptyPluralFields++;
+   if(key==='twice spiced radish'&&expectedPlural!=='Rábanos sazonados')throw Error(`La regla manual del ID ${id} no contiene el plural aprobado «Rábanos sazonados».`);
+   if(oldPlural!==expectedPlural){
+    const encodedPlural=encodeText(expectedPlural);
+    if(encodedPlural.length>NAME_SIZE)throw Error(`El plural español «${expectedPlural}» ocupa ${encodedPlural.length} bytes y el campo solo admite ${NAME_SIZE}.`);
+    writeFixedField(rom,entry+PLURAL_OFFSET,expectedPlural,NAME_SIZE);
+   }
+   const writtenPlural=readOptionalFixedField(rom,entry+PLURAL_OFFSET,NAME_SIZE);
+   if(writtenPlural!==expectedPlural)throw Error(`Verificación fallida: se esperaba «${expectedPlural}» y se leyó «${writtenPlural}».`);
+   report.pluralChecks.push({id,expected:expectedPlural,actual:writtenPlural,bytes:encodeText(expectedPlural).length,verified:true});
+   if(oldPlural!==expectedPlural)report.pluralWrites++;
+  }catch(e){
+   report.pluralChecks.push({id,expected:expectedPlural,actual:(()=>{try{return readOptionalFixedField(rom,entry+PLURAL_OFFSET,NAME_SIZE)}catch{return '(no legible)'}})(),verified:false,error:e.message});
+   report.skipped.push(`ID físico ${id} «${englishName}»: plural español «${expectedPlural}» omitido: ${e.message}`);
+  }
+ }
+ let descResult='Sin referencia de descripción';let descPreview='';let descKind='';
+ if($('descs').checked){
+  let existing;try{existing=readDescription(rom,entry).text;}catch(e){report.descriptionMismatch++;descResult='Puntero no verificable';}
+  if(existing!==undefined){
+   const manualRules=[...(MANUAL_DESCRIPTION_OVERRIDES.get(key)||[]),...(manual?.descriptions||[])];
+   const manualRule=manualRules.find(rule=>normalizeDescription(existing)===normalizeDescription(rule.en));
+   let targetDescription=null;
+   if(manualRule){targetDescription=manualRule.es;descKind=manualRule.kind||'adaptación manual';}
+   else if(item.englishDescription&&item.spanishDescription&&normalizeDescription(existing)===normalizeDescription(item.englishDescription)){
+    const enTokens=tokens(item.englishDescription).join('|'),esTokens=tokens(item.spanishDescription).join('|');
+    if(enTokens!==esTokens){report.descriptionMismatch++;descResult='Marcadores distintos; se deja intacta';}
+    else{targetDescription=item.spanishDescription;descKind='catálogo español';}
+   }else if(!item.englishDescription||!item.spanishDescription){report.sourceDescriptionMissing++;descResult='Descripción no disponible en la fuente';}
+   else{report.descriptionMismatch++;descResult='Texto inglés distinto; se deja intacta';}
+   if(targetDescription!==null){
+    try{const normalizedTarget=targetDescription.replace(/Pokémon/gi,'{PKMN}').replace(/\r/g,'').replace(/\n/g,'{BR_fe}');const encoded=encodeText(normalizedTarget);if(encoded.length>0x1000)throw Error('La descripción supera el límite preventivo de 4096 bytes.');pending.push({entry,text:normalizedTarget,id,key,kind:descKind});report.descriptionWrites++;if(manualRule)report.manualDescriptionWrites++;descResult=manualRule?`Descripción española enlazada (${descKind})`:'Descripción española enlazada';descPreview=targetDescription;}
+    catch(e){report.skipped.push(`ID físico ${id} «${englishName}»: descripción omitida: ${e.message}`);report.descriptionMismatch++;descResult='Caracteres o longitud no compatibles';}
+   }
+  }
+ }
+ report.auditEntries.push({id,englishName,spanishName:newName||item.spanishName||englishName,spanishPlural:item.spanishPlural||'',romPlural:auditOriginalPlural,romDescription:auditOriginalDescription,englishDescription:item.englishDescription||'',spanishDescription:item.spanishDescription||'',status:descResult});
+ if(report.preview.length<240&&!dedupePreview.has(id)){dedupePreview.add(id);report.preview.push({id,englishName,spanishName:newName||item.spanishName,desc:descPreview,result:descResult});}
+}
+if($('descs').checked&&pending.length)allocateDescriptions(rom,view,pending,report);
+recalcHeader(rom);
+let verifiedDescriptions=0;for(const e of pending){const ptr=view.getUint32(e.entry+8,true),off=ptr-0x08000000;if(ptr<0x08000000||off<0||off>=rom.length||decodeBounded(rom,off,1200)!==e.text)throw Error(`La verificación de la descripción del objeto ID ${e.id} ha fallado. No se descargará la ROM.`);verifiedDescriptions++;}
+report.verifiedDescriptions=verifiedDescriptions;return report;
+}
+async function loadSources(){const enFile=$('englishSource').files?.[0],esFile=$('spanishSource').files?.[0];if(enFile&&esFile)return {enText:await enFile.text(),esText:await esFile.text()};if(enFile||esFile)throw Error('Para cargar los catálogos manualmente debes seleccionar tanto el archivo inglés como el español.');status('Descargando los dos catálogos públicos de referencia…\nLa ROM permanece en tu ordenador; solo se descargan archivos .h.');const [enRes,esRes]=await Promise.all([fetch(EN_URL,{cache:'no-store'}),fetch(ES_URL,{cache:'no-store'})]);if(!enRes.ok||!esRes.ok)throw Error('No se han podido descargar los catálogos de GitHub. Descarga los dos archivos items.h desde los enlaces de esta página y selecciónalos en los campos.');const [enText,esText]=await Promise.all([enRes.text(),esRes.text()]);return {enText,esText};}
+function download(name,content,type='text/plain'){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+$('reportBtn').addEventListener('click',()=>{if(lastReport)download('Informe_Objetos_The_Pit_Etapa2_3_auditoria.txt',lastReport);});
+goButton.addEventListener('click',async()=>{if(!selectedFile)return;goButton.disabled=true;fileInput.disabled=true;$('previewSection').hidden=true;$('metrics').hidden=true;try{status('Leyendo y verificando la ROM…');const rom=new Uint8Array(await selectedFile.arrayBuffer());verifyRom(rom);status('ROM reconocida.\nLeyendo catálogos inglés y español…');const {enText,esText}=await loadSources();status('Analizando catálogos. Se cruzarán por el nombre inglés de cada objeto…');const enDefs=parseItemDefinitions(enText,'inglés'),esDefs=parseItemDefinitions(esText,'español');const lookup=buildEnglishNameLookup(enDefs,esDefs);if(lookup.byName.size<100)throw Error(`Solo se han podido relacionar ${lookup.byName.size} nombres ingleses con su localización española. Se cancela para no producir una traducción parcial.`);status(`Catálogos leídos.\nDefiniciones inglesas: ${enDefs.size}\nDefiniciones españolas: ${esDefs.size}\nNombres ingleses emparejados: ${lookup.byName.size}\nAhora se inspeccionarán los nombres que realmente contiene The Pit…`);const report=applyTranslation(rom,lookup);const base=selectedFile.name.replace(/\.(gba|bin)$/i,'');download(`${base}_ES_objetos_etapa2_3_auditoria.gba`,rom,'application/octet-stream');const summary=`ROM analizada: ${report.scanCount} objetos con nombre legible
+Nombres de catálogo asociados por nombre inglés: ${report.matched}
+Nombres traducidos/corregidos: ${report.nameWrites} (incluye ${report.manualNameWrites} entradas manuales y ${report.machineNames} prefijos MT/MO)
+Nombres plurales escritos: ${report.pluralWrites}
+Campos plurales vacíos válidos detectados: ${report.emptyPluralFields}
+Verificación de plurales manuales: ${report.pluralChecks.length?report.pluralChecks.map(x=>`ID ${x.id}: esperado «${x.expected}»; leído «${x.actual}»; ${x.verified?'CORRECTO':('ERROR: '+x.error)}${x.bytes?`; ${x.bytes} bytes`:''}`).join(' | '):'no se han comprobado plurales manuales'}
+Descripciones españolas escritas: ${report.descriptionWrites} (incluye ${report.manualDescriptionWrites} adaptaciones manuales)
+Descripciones omitidas porque el inglés no coincide: ${report.descriptionMismatch}
+Descripciones no disponibles en la fuente española: ${report.sourceDescriptionMissing}
+Nombres TM/HM cambiados a MT/MO: ${report.machineNames}
+MT/MO que conservan descripciones provisionales: ${report.machinePlaceholders}
+Objetos no encontrados en los catálogos: ${report.unmatchedCount}${report.unmatchedCount>report.unmatched.length?' (se muestran los primeros 300 en el informe)':''}
+Avisos técnicos reales: ${report.skipped.length}
+Descripciones verificadas tras escribir: ${report.verifiedDescriptions}
+Revisiones semánticas pendientes: ${report.reviewNotes.length}
+Espacio libre utilizado: ${report.freeStart?('0x'+report.freeStart.toString(16).toUpperCase()+'–0x'+report.freeEnd.toString(16).toUpperCase()):'ninguno'}
+
+La unión se ha hecho por el nombre inglés del objeto, no por el ID físico.
+Las descripciones solo se sustituyen cuando coincide el texto inglés de referencia o existe una regla manual específica. Los objetos no reconocidos y los textos no verificables permanecen intactos.`;status('¡Etapa 2.3 terminada (auditoría lingüística)!\n'+summary+'\n\nLa descarga de la ROM ha comenzado.','good');const metrics=[['Nombres',report.nameWrites],['Plurales',report.pluralWrites],['Descripciones',report.descriptionWrites],['MT/MO',report.machineNames],['Sin coincidencia',report.unmatched.length]];$('metrics').innerHTML=metrics.map(([k,v])=>`<div><strong>${v}</strong><span>${k}</span></div>`).join('');$('metrics').hidden=false;$('summary').textContent=summary;$('preview').innerHTML=report.preview.map(p=>`<tr><td>${p.id}</td><td>${escapeHtml(p.englishName)}</td><td>${escapeHtml(p.spanishName)}</td><td>${escapeHtml(p.desc)}</td><td>${escapeHtml(p.result)}</td></tr>`).join('');$('previewSection').hidden=false;lastReport=summary+'\n\nObjetos sin coincidencia:\n'+report.unmatched.map(x=>`ID físico ${x.id}: ${x.name}`).join('\n')+'\n\nAvisos técnicos:\n'+report.skipped.join('\n')+'\n\nVista previa:\n'+report.preview.map(p=>`ID ${p.id}: ${p.englishName} -> ${p.spanishName}\n${p.result}\n${p.desc}`).join('\n\n')+'\n\nAUDITORÍA COMPLETA DE OBJETOS (datos para revisión automática posterior):\n'+report.auditEntries.map(x=>`ID ${x.id} | EN: ${x.englishName} | ES propuesto: ${x.spanishName} | Plural ES catálogo/regla: ${x.spanishPlural} | Plural ROM original: ${x.romPlural} | Estado: ${x.status}\nDescripción ROM original: ${x.romDescription}\nDescripción catálogo EN: ${x.englishDescription}\nDescripción catálogo ES: ${x.spanishDescription}`).join('\n\n')+'\n\nRevisiones semánticas pendientes:\n'+report.reviewNotes.map(x=>' - '+x).join('\n')+'\n\n'+CONTINUITY_CONTEXT;}catch(e){status('No se ha generado ninguna ROM.\n'+(e&&e.message?e.message:String(e)),'bad');}finally{fileInput.disabled=false;goButton.disabled=!selectedFile;}});
+})();
+</script>
+</body>
+</html>
